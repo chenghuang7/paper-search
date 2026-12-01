@@ -2,6 +2,230 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2611.38217",
+      "title": "Online Conformal Prediction Methods for Sequential Loss Minimization",
+      "abstract": "In many online or sequential decision-making problems, the goal is to minimize a sum of loss functions by taking actions sequentially based on newly revealed features. We consider such a setting, where the loss depends on a class label that is revealed after the action, and where a probabilistic classifier is available. A natural approach is to consider a best response action that calculates the expected loss of each action and then chooses the optimal one. However, when the predictor is miscalibrated, this approach can lead to costly actions. Motivated by advances in conformal prediction, we instead consider a different approach, which is less sensitive to the accuracy of the probabilistic predictions. We propose Decision-Aware Online Conformal Prediction (DCP), a method to construct a sequence of prediction sets for the outcomes, and then choose actions robustly based on these sets. While there are many existing methods for online conformal prediction, these do not take the downstream actions and losses into consideration. We show that our methods satisfy long-term empirical coverage and certain bounded regret guarantees. On four time series problems, where even powerful probabilistic classifiers can sometimes be inaccurate, DCP compares favorably in terms of decision loss to several baselines.",
+      "authors": [
+        "Tao Wang, Tony Zhou, Edgar Dobriban"
+      ],
+      "published": "2026-11-27T19:38:15Z",
+      "updated": "2026-11-27T19:38:15Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.38217",
+      "pdf_url": "https://arxiv.org/pdf/2611.38217",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.37724",
+      "title": "Spatial Generalization of Satellite Image Time Series Foundation Models: Role of Auxiliary Variables as Inputs or Targets in Vegetation Type Mapping",
+      "abstract": "Large-scale tree species and crop type mapping is strongly limited by the scarcity of labeled data. Foundation models (FMs) for Satellite Image Time Series (SITS) offer new opportunities by providing easy-to-use representations. However, whether these representations generalize geographically well enough for large-scale vegetation map production has not been sufficiently evaluated. In addition, a growing number of models integrate auxiliary variables, which could partly inform them about intra-class spatial variability, yet their use as inputs and as pre-training targets has rarely been compared. In this study, we introduce a benchmark that assesses spatial generalization over Europe on crop type and tree species mapping, and covers 18 transfers between spatial domains. On this benchmark, we first compare four existing SITS FMs in a realistic spatial generalization setting, where the pre-trained encoders are kept frozen. Second, we propose SEMIS, a reference backbone used to evaluate the integration of auxiliary variables as inputs or as pre-training targets. Our results show that all models exhibit a large performance drop when tested on an unseen region and that, for crop types, this drop increases with the distance between regions. They also suggest that auxiliary variables used as inputs tend to give the best in-domain scores, whereas, when used as pretraining targets, they tend to give the best cross-domain scores. However, our in-depth analysis shows that these results vary with the auxiliary variables used and with the pair of source and target regions considered.",
+      "authors": [
+        "Sarah Brood (DI-ENS), Iris Dumeur (ENS Paris Saclay), J\\'er\\'emy Anger (ENS Paris Saclay), Aur\\'elien de Truchis, Philippe Ciais (LSCE, CEA), Alexandre d'Aspremont (CNRS, DI-ENS)"
+      ],
+      "published": "2026-11-27T16:40:29Z",
+      "updated": "2026-11-27T16:40:29Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.37724",
+      "pdf_url": "https://arxiv.org/pdf/2611.37724",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2611.37305",
+      "title": "Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback",
+      "abstract": "Online time series forecasting (OTSF) needs to adapt to concept drift under delayed feedback, where complete labels for an $H$-step forecast become available only after $H$ time steps. Existing proactive methods such as PROCEED reduce this adaptation lag by comparing global representations of the current input and the latest historical reference. However, early aggregation may obscure component-level current-historical discrepancies and limit the resulting adaptation signal. To this end, we propose Unmix Drift, a proactive adaptation framework with component-wise drift construction. It follows a decompose-compare-aggregate strategy that preserves component-level discrepancies until final aggregation, combining normalized component-wise residuals with salience derived from pre-normalization response changes to form a compact drift representation for lightweight parameter modulation. Because component decomposition depends on the learned representation while parameter generation consumes the resulting drift signal, jointly training all modules from the outset exposes downstream modules to continuously changing intermediate representations. We therefore adopt a stage-wise warm-up strategy that sequentially refines the projection, decomposition, and generation modules in dependency order, providing more stable inputs to downstream stages. Experiments across three forecasting backbones, five real-world datasets, and three forecasting horizons show that Unmix Drift achieves lower MSE than PROCEED in 44 of 45 configurations and ranks first or second in all configurations on both MSE and MAE, while maintaining comparable per-step latency and GPU memory. The code is available at https://github.com/unmixd/unmix-drift.",
+      "authors": [
+        "Jierui Li, Zhuodong Liu, Weidong Tang, Jixian Liu, Shuning Zhang, Zhi Zheng, Lingxing Kong"
+      ],
+      "published": "2026-11-27T11:34:55Z",
+      "updated": "2026-11-27T11:34:55Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.37305",
+      "pdf_url": "https://arxiv.org/pdf/2611.37305",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.37214",
+      "title": "RiverFormer: Attention Based Operational Streamflow Forecasting",
+      "abstract": "Operational streamflow forecasting requires models to translate historical meteorological conditions and future weather forecasts into discharge predictions. An important distinction from conventional time-series forecasting is that observed discharge is unavailable as an initial condition at inference time. Models must instead infer the evolving catchment state from historical meteorological forcings and static attributes by learning rainfall--runoff dynamics rather than extrapolating the observed target series. We introduce RiverFormer, an end-to-end, fully parallel Transformer architecture for this task. RiverFormer uses temporal patch tokenization to encode 365 days of historical meteorological forcings and conditions on seven days of numerical weather forecasts. It predicts the initial and complete seven-day discharge trajectory in a single forward pass, without recurrent state updates or autoregressive feedback between forecast leads. We train RiverFormer using a global set of gauges and compare it against published global operational baselines. RiverFormer matches or outperforms the recurrent baselines across forecast leads and geographic regions, demonstrating that fully parallel attention is a practical alternative for large-scale operational forecasting. By reducing temporal sequence length through patching and eliminating sequential decoding, RiverFormer provides a scalable foundation for future spatially distributed models operating directly on full meteorological grids.",
+      "authors": [
+        "Atahan Ozer, Lennart Papp, Noelia Otero, and Jackie Ma"
+      ],
+      "published": "2026-11-27T10:31:25Z",
+      "updated": "2026-11-27T10:31:25Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.37214",
+      "pdf_url": "https://arxiv.org/pdf/2611.37214",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36686",
+      "title": "Prediction of the Initial Magnetic Field Properties of the CMEs Based on Simulated L1 Dynamics",
+      "abstract": "Coronal Mass Ejections (CMEs) are among the primary drivers of space weather impacts, but physics-based forecasting of their terrestrial effects depends on a magnetic field structure that is not directly observable routinely and must be prescribed at initialization. Analytical flux rope models such as the Gibson-Low (GL) formulation reduce this structure to a set of physical parameters: field strength (Bpar), topology/morphology (TOPMORPH), orientation, and chirality. Nevertheless, constraining these parameters for a given event still relies on iterative, computationally expensive forward modeling. This work poses the inverse problem instead: given the CME's in-situ time series at L1, its kinematic properties, and background solar wind conditions, can its initial GL parameters be recovered directly? We train and compare a range of predictive models (from time-series-forest and recurrent (LSTM-based) architectures to Transformers) on a grid of over 23,000 GAMERA-GL MHD simulations spanning the GL parameter space, mapping L1 time series and background solar wind spherical harmonic context to the GL parameters. The Transformer architecture was selected as the final one because it outperformed the other approaches on every target, while the comparison across architectures showed that chirality cannot be predicted above chance level, which led the final model to focus on the three continuous flux-rope parameters. Prediction accuracy proved strongly dependent on CME magnetic imprints at L1, reaching R2 values of 0.967, 0.860, and 0.833 for the CME TOPMORPH, Bpar, and orientation, correspondingly for the CMEs delivering peak |B| > 20 nT impact. These results show L1 in-situ dynamics carry substantial, recoverable information about a CME's initial magnetic structure in case of CMEs with strong magnetic field, offering a fast, data-driven complement to trial-and-error forward-model fitting.",
+      "authors": [
+        "Djalil Sawadogo, Dustin Kempton, Viacheslav M Sadykov, Elena Provornikova"
+      ],
+      "published": "2026-11-26T22:07:18Z",
+      "updated": "2026-11-26T22:07:18Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36686",
+      "pdf_url": "https://arxiv.org/pdf/2611.36686",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36536",
+      "title": "MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series",
+      "abstract": "Earth Observation (EO) satellites continuously collect image time series, capturing changes and context at multiple temporal and spatial scales, from multi-year growth across whole forests, through seasonal cycles in individual crop fields, to sudden floods along a single riverbank. Current models encode these inputs at a single, fixed spatiotemporal resolution. One size does not fit all tasks: high resolution may be inefficient, low resolution may be inaccurate, and in reality the level of detail needed varies across space and time. We thus propose Mixed Spatiotemporal Resolution (MiSTR) for accurate and efficient adaptive computation of transformers for EO. First, a full low-resolution pass provides coarse features and predictions, and selects where and when higher resolution is needed. Then, a sparse high-resolution pass adds tokens at the selected spatiotemporal points to refine the predictions. Across five datasets spanning crop-type segmentation (PASTIS, PLANTEUR), biomass (BioMassters) and yield regression (YieldSAT), and flood detection (GEOID-Flood), MiSTR achieves a better computation--performance tradeoff than fixed-resolution processing, and outperforms token merging, adaptive tokenization, and feature upsampling methods developed for RGB images and videos. On long-series flood tracking, MiSTR outperforms fixed-resolution processing with $7\\times$ less computation. Code is available at https://github.com/timgzhou/MiSTR.",
+      "authors": [
+        "Tim G. Zhou, Anthony Fuller, Avery Ma, Geoff Pleiss, Evan Shelhamer"
+      ],
+      "published": "2026-11-26T18:37:37Z",
+      "updated": "2026-11-26T18:37:37Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36536",
+      "pdf_url": "https://arxiv.org/pdf/2611.36536",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36441",
+      "title": "CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum",
+      "abstract": "Accurate forecasting of Virtual Network Function (VNF) performance indicators is essential for proactive resource management in Network Function Virtualization (NFV) environments. However, existing approaches typically model each VNF as an isolated time series and treat performance metrics as independent channels, and assume failure-free operation. These three simplifications limit their applicability to real-world Service Function Chains (SFCs). This paper proposes CEFIRA, a VNF resource demand forecasting model that jointly captures Intra-VNF performance metrics correlation, Inter-VNF topological dependency, and heterogeneous temporal dynamics. CEFIRA is composed of three dedicated modules. A residual module learns Intra-VNF correlations within each VNF. A topology-aware gated message-passing module propagates latent VNF states across the SFC graph while gating on a binary crash indicator to suppress corrupted signals from crashing or recovering neighbors. Finally, a heterogeneous temporal forecasting module produces the final forecast. The model is evaluated on a containerized SFC testbed comprising two different topologies under non-shared and shared-VNF configurations. The evaluation results show that CEFIRA achieves an average R2 of up to 0.98 and crash-aware gating achieves error reductions of up to 22% on high-crash-rate VNFs. CEFIRA achieves measurable and consistent gains in forecasting accuracy, supporting reliable resource management in real-world and large-scale cloud-native SFC deployments.",
+      "authors": [
+        "Milad Rafiee, Andres Ocampo-Palacio, Amir Taherkordi, Ozgu Alay"
+      ],
+      "published": "2026-11-26T17:32:36Z",
+      "updated": "2026-11-26T17:32:36Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36441",
+      "pdf_url": "https://arxiv.org/pdf/2611.36441",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36174",
+      "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+      "abstract": "Forecasting systems increasingly let LLMs write programs and revise them from validation feedback, a loop of recursive self-improvement (RSI). We introduce TS-RSI, a pre-registered testbed on long-term time series forecasting that pairs every loop with a trivial competitor encoding the same structure by hand. TS-RSI-Code uses one LLM-written program per dataset as a feature generator for a ridge correction to a closed-form CycleNet-style learner, with gap-matched fitting and a per-horizon fallback against drift. Relative to the CycleNet cycle, it lowers error by 14-27% on the held-out PEMS datasets and costs at most 1% on the other held-out datasets. The PEMS gain is a weekly cycle: choosing a daily or weekly cycle on validation does at least as well without an LLM, and iterating on the program improves the median by at most 0.8% while validation overstates its gains. TS-RSI-Struct instead lets the LLM search the cycle length from validation feedback. Starting from a one-day prior on every dataset, it reaches the weekly cycle within three evaluations, beats random search by 4-7% with three LLMs and ties the trivial competitor, for 0.24 CNY. When the prior is wrong on two structural choices, the loop falls behind random search.",
+      "authors": [
+        "Xinhua Miao, Bowei Yang, Zhengong Cai"
+      ],
+      "published": "2026-11-26T14:38:21Z",
+      "updated": "2026-11-26T14:38:21Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36174",
+      "pdf_url": "https://arxiv.org/pdf/2611.36174",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36079",
+      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
+      "abstract": "Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. Existing defences assume clean reference data, class labels, attack knowledge, or a trained model, none of which a forecasting-data trainer may have. We observe that the attacker must supply training supervision from which the victim can learn the trigger-dependent forecast. In the published attacks we study, this supervision leaves target-side evidence that exceeds phase-matched natural dynamics, and it continues to do so when an adaptive attacker diversifies individual target shapes. \\textsc{SafeTime} tests candidate target intervals against same-phase natural references and relabels the targets of suspicious channels before victim training. It requires no clean data, reference model, trigger or target specification, poisoning labels, or attacked-channel list. Experiments across five datasets, six forecasting architectures, and four published attacks show that \\textsc{SafeTime} reduces implanted effects (attack success with the trigger minus without it) of up to 0.998 to at most 0.096, while lowering clean forecasting error in most configurations. Under a budgeted adaptive white-box search, full multichannel fixed-goal and outcome-goal poisons retain implanted effects of 0.73 to 0.95 before defence, but only 0.003 to 0.015 after relabelling and retraining.",
+      "authors": [
+        "Chibueze Peace Obioma, Youcheng Sun, Edoardo Manino, Mustafa A. Mustafa"
+      ],
+      "published": "2026-11-26T13:27:44Z",
+      "updated": "2026-11-26T13:27:44Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36079",
+      "pdf_url": "https://arxiv.org/pdf/2611.36079",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.36076",
+      "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
+      "abstract": "Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine will fail and enables planning ahead, yet it requires run-to-failure histories that production assets rarely provide. Preventive maintenance truncates degradation before failure, and industrial fleets are small, so labeled degradation data remain scarce at any single site. Recent studies therefore repurpose time-series foundation models for prognostics, while pretraining on degradation processes remains largely unexplored. This paper presents RULix, a prognostic foundation model pretrained exclusively on synthetic run-to-failure data. A synthetic prior generates sensor data from degradation processes based on stochastic differential equations (SDEs) and observed through structural causal graphs unrolled over time. An extended long short-term memory (xLSTM) encoder embeds sliding sensor windows in a latent space that represents machine dynamics, from which we predict the machine's health state, degradation dynamics, and RUL. The pretrained model is evaluated without fine-tuning on nine run-to-failure benchmarks, including the C-MAPSS turbofan benchmarks, and outperforms trained models when only two to four run-to-failure units are available. The approach is a step toward prognostic foundation models for assets with few recorded failure histories.",
+      "authors": [
+        "Felix Saretzky, Andreas Pauly, Thomas Engel, Jakob Rehof"
+      ],
+      "published": "2026-11-26T13:23:42Z",
+      "updated": "2026-11-26T13:23:42Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36076",
+      "pdf_url": "https://arxiv.org/pdf/2611.36076",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2611.36063",
+      "title": "pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series",
+      "abstract": "Conformal prediction is used for its guarantee: if calibration and test data are exchangeable, a 90% split-conformal interval covers at least 90% of the time, for any model and any calibration size. That guarantee belongs to an exact procedure, and software loses it through small choices. We audited thirteen Python and R packages on data where the guarantee must hold, reading five conformal libraries module by module, and found about thirty faults. Two forecasting libraries cover 63% at a 90% target with their default of two calibration windows. One library's prediction sets cover 45% when rows are predicted one at a time. Two implementations of adaptive conformal inference clip the working level and lose the guarantee that defines the method. The basic split-conformal routines of the main libraries met their level in every test. We present pyconformal, an MIT-licensed package that implements about thirty conformal methods for regression, classification, probability calibration, predictive distributions, time series and panel data behind one interface. Every method is tested against its definition, against reference code where it exists, and against its guarantee. The package also contains algorithmic improvements: an exact Venn-Abers kernel in integer arithmetic, rank trees for online methods, closed forms for conformal predictive distributions, CV+ in 3 megabytes where MAPIE needs 3 gigabytes, and a repaired rule for conformal interquantile regression. With identical output, Venn-Abers calibration on a million points takes 0.37 seconds against 75 in the reference implementation, and conformal predictive intervals for a million test points take 0.01 seconds against 79 in crepes. We describe the design, the algorithms and what each gains in time and memory, the verification method, the audit and the benchmarks.",
+      "authors": [
+        "Valery Manokhin"
+      ],
+      "published": "2026-11-26T13:15:48Z",
+      "updated": "2026-11-26T13:15:48Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.36063",
+      "pdf_url": "https://arxiv.org/pdf/2611.36063",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.35695",
+      "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters",
+      "abstract": "Deep learning has substantially advanced time series (TS) forecasting, yet many state-of-the-art deep TS models do not naturally quantify predictive uncertainty. Existing probabilistic forecasting approaches typically address this limitation through parametric likelihoods, quantile-based objectives, or post-hoc conformal calibration. However, parametric methods rely on distributional assumptions that may be misspecified, quantile regression requires explicitly estimating selected conditional quantiles, and conformal approaches often introduce an additional calibration stage. We introduce EngressionTS, a general framework that integrates engression (a distributional learning method) with deep TS architectures. By formulating engression as a model-intrinsic yet architecture-agnostic framework, EngressionTS enables standard deep learning models to directly output probabilistic intervals. We empirically evaluate the engression-augmented models against established probabilistic techniques across three standard multivariate benchmarks. Our Python package, EngressionTS, facilitates seamless, plug-and-play training and inference and outputs reliable probabilistic forecasts.",
+      "authors": [
+        "Anusha Tomar, Rajdeep Pathak, Tanujit Chakraborty"
+      ],
+      "published": "2026-11-26T07:40:32Z",
+      "updated": "2026-11-26T07:40:32Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.35695",
+      "pdf_url": "https://arxiv.org/pdf/2611.35695",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.35071",
+      "title": "How much does pretraining contamination help time series foundation models?",
+      "abstract": "Time series foundation models are judged by their zero-shot accuracy on benchmark data, but their pretraining corpora come from the same public archives as the benchmarks. A benchmark series may have been seen in training (direct leakage), or series closely related to it may have been (indirect leakage). We ask how large a score difference either is associated with. Comparing with certainly unseen data does not answer this, since such data postdates the model and differs for other reasons, so we take two other routes. First, on daily rain-gauge records whose presence in the released Chronos training files we verify value by value, we compare in-corpus gauges with out-of-corpus gauges from the same network and years. Across four Chronos checkpoints the in-corpus windows are harder, not easier. After adjusting for a difference in intrinsic difficulty, the membership-associated gap is below 5.2% of token cross-entropy when stations are resampled and below 5.7% when nearby gauges are resampled together (one-sided 97.5% limits). Five checkpoints from three families that never listed these gauges show the same gap and, as a covariate-free control, bound it at 5.8%. Four loss-based membership scores and an adaptation probe detect nothing on this benchmark. Second, we plant windows in a training corpus at known doses and continue training six checkpoints from four families. Planted exact copies become detectable after 8 to 80 exposures, depending on the checkpoint and its training schedule, and not at all in Moirai; by our estimate from the published sampler, Chronos pretraining shows each day of these records in about one training crop and almost never a whole window. TimesFM is the only family whose planted near-duplicates and blends both pass the share test, and Chronos shows a weak blend signal at 320 exposures. On the benchmark we could audit, the membership-associated gap is small.",
+      "authors": [
+        "Runshi Yang, Jyotsna Sehgal, Khashayar Bayati"
+      ],
+      "published": "2026-11-25T16:54:32Z",
+      "updated": "2026-11-25T16:54:32Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.35071",
+      "pdf_url": "https://arxiv.org/pdf/2611.35071",
+      "first_seen": "2026-12-01T02:07:47.968733Z",
+      "topics": [
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
       "id": "2611.34527",
       "title": "Resilience Analysis Through Automated Stage Identification and Quantitative Assessment",
       "abstract": "This paper introduced an ML-based approach, designed to be domain- and threat-agnostic, for automated recognition of PARA (Plan/Prepare, Absorb, Recover, Adapt) resilience stages in system-performance time series, enabling subsequent quantitative resilience analysis across different systems. We investigate four ML models for resilience stage recognition: Random Forest (RF), Support Vector Machine (SVM), Light Gradient Boosting Machine (LightGBM), and Extreme Gradient Boosting (XGBoost). We then use the ML models' predictions to quantify system resilience by computing corresponding resilience metrics from system-performance data observed before, during, and after disruptive events. We evaluate the proposed approach using datasets from two distinct operational domain network systems and an airport transportation system, demonstrating its domain-agnostic applicability to resilience assessment. The results demonstrate the effectiveness of resilience stage classification, with the best F1-scores ranging from 74.3% to 99.4% across all resilience stages. The overall resilience metrics R_t and RL are estimated, with the best models' MAPE ranging from 0.35-0.82% on IEEE 802.11 and LTE to 1.65-9.56% for the airport. These results provide a basis for threat-agnostic resilience analysis of complex engineering systems, enabling further assessment of how effectively a system withstands, absorbs, and recovers from disruptive events and stress conditions.",
@@ -4361,13 +4585,13 @@
     {
       "id": "2610.22358",
       "title": "PathFM: Fast Generative Forecasting of Multivariate Trajectories",
-      "abstract": "Time series foundation models are becoming increasingly popular for general-purpose forecasting. However, most leading models predict marginal quantiles, leaving the dependence structure of future trajectories unspecified. This distinction matters for trajectory-dependent quantities such as cumulative demand, peak load, and event timing, yet point and marginal scores do not reveal it. To model this dependence, we introduce PathFM, a trajectory-based forecasting model that uses flow matching to generate complete future paths. We further distill the model to one or two steps and share history attention cache across draws. Together, these enable PathFM to generate multiple paths for a single series in roughly the time needed for one query to a quantile model. The distilled sampler also makes it practical to optimize a calibration loss directly. PathFM achieves competitive marginal accuracy on the established forecasting benchmarks fev-bench and TIME. To complement these evaluations, we introduce Forecast Path Score Bench (fps-bench), which augments fev-bench tasks with energy and variogram scores and downstream metrics. PathFM achieves a higher aggregate path score on fps-bench than all evaluated external baselines. Experiments on chaotic systems further show that our flow model sustains long-run variability, while strong baselines rapidly collapse. PathFM makes generative time series forecasting both competitive and practical, enabling diverse downstream applications.",
+      "abstract": "Time series foundation models are becoming increasingly popular for general-purpose forecasting. However, most leading models predict marginal quantiles, leaving the dependence structure of future trajectories unspecified. This distinction matters for trajectory-dependent quantities such as cumulative demand, peak load, and event timing, yet point and marginal scores do not reveal it. To model this dependence, we introduce PathFM, a trajectory-based forecasting model that uses flow matching to generate complete future paths. We further distill the model to one or two steps and reduce computation by sharing the history attention cache. Together, these enable PathFM to generate multiple paths for a single series in roughly the time needed for one query to a quantile model. The distilled sampler also makes it practical to optimize a calibration loss directly. PathFM achieves top marginal accuracy on the established forecasting benchmarks fev-bench and TIME. To complement these evaluations, we introduce Forecast Path Score Bench (fps-bench), which augments fev-bench tasks with energy and variogram scores and downstream metrics. PathFM achieves the highest aggregate path score on fps-bench. Experiments on chaotic systems further show that our flow model achieves the best short-term prediction accuracy and sustains long-run variability, while strong baselines rapidly collapse. PathFM makes generative time series forecasting both competitive and practical, enabling diverse downstream applications. Code and weights are available at https://github.com/autogluon/PathFM",
       "authors": [
         "Jiachen Yao, Xiyuan Zhang, Annan Yu, Boran Han, Abdul Fatir Ansari, Shuai Zhang, Michael Bohlke-Schneider, Bernie Wang"
       ],
       "published": "2026-10-15T17:58:45Z",
-      "updated": "2026-10-15T17:58:45Z",
-      "metadata_updated": "2026-10-16T00:00:00Z",
+      "updated": "2026-11-27T18:50:25Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.22358",
       "pdf_url": "https://arxiv.org/pdf/2610.22358",
       "first_seen": "2026-10-16T21:10:59.310573Z",
@@ -5261,11 +5485,11 @@
       "title": "PPG-Bench: A Unified Benchmark for PPG Foundation Models",
       "abstract": "Photoplethysmography (PPG) is increasingly recorded by wearable and clinical devices at enormous scale, and a growing number of PPG foundation models (FMs) have been developed to compute reusable representations for various downstream tasks. These models are difficult to compare: different evaluations use different datasets, task definitions, preprocessing, downstream heads, hyperparameter tuning, and baselines. We present PPG-Bench, a unifying open-source benchmark evaluating five public PPG FMs across nine open-access datasets and 26 tasks spanning cardiovascular state estimation, activity, sleep, screening, and identification. We evaluate models under four downstream regimes of increasing adaptability (linear probing, random forests, frozen MLP probes, and end-to-end finetuning), with model-specific hyperparameter optimization and subject-disjoint cross-validation. We also evaluate against three controls: random/constant baseline, a deterministic pulse-rate-variability (PRV) feature set, and a generic time-series FM (MOMENT). Across all 68 task-regime combinations, 35.3% show no meaningful FM advantage over the random/constant baseline, and in 83.8% no PPG-specific FM outperforms both PRV and MOMENT. We also find that added downstream head capacity generally improves performance, but can cause significant degradation if the model is performing at chance/constant level. Current PPG FMs therefore cannot yet claim to provide generalised and transferrable representations of PPG signals, and future evaluation in this field should include checks against simple, non-learned controls. Code for the benchmark and instructions to evaluate more models can be found here - https://github.com/mannas-ai/ppg-bench.",
       "authors": [
-        "Arvasu Kulkarni, Mahir Jain, Aditya Ray Mishra, Sandeep Singh, Siddharth Panwar"
+        "Arvasu Kulkarni, Mahir Jain, Raj Singh Bani, Aditya Ray Mishra, Sandeep Singh, Siddharth Panwar"
       ],
       "published": "2026-10-09T11:34:45Z",
-      "updated": "2026-10-09T11:34:45Z",
-      "metadata_updated": "2026-10-12T00:00:00Z",
+      "updated": "2026-11-26T08:06:29Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.13435",
       "pdf_url": "https://arxiv.org/pdf/2610.13435",
       "first_seen": "2026-10-13T00:41:59.455791Z",
@@ -6835,13 +7059,13 @@
     {
       "id": "2610.01831",
       "title": "Pooling Helps, Learned Weighting Hurts In-Context: Decomposing Group Attention",
-      "abstract": "Group attention, introduced by the time series forecasting model Chronos-2, attends over the variates of a group at a fixed patch index and serves both multivariate (MV) and in-context learning (ICL) forecasting. Rather than evaluating this cross-variate attention design as a whole, we ask which part of the mechanism earns the benefit and probe its applicability to both MV and ICL regimes. By editing the attention matrix $\\alpha$ at inference we separate the two pathways a head comprises: V/O, which projects a weighted summary of the group, and Q/K, which decides the weights. Uniform pooling (V/O without any Q/K weighting) is positive on 18 of our 20 sensor-network configurations, while the learned weighting (Q/K) splits by group type: its contribution is positive or negligible for MV, but materially degrades 8 of the 10 sensor-network ICL configurations, leaving 4 of them worse than univariate inference. By isolating the impact of different layers, we find that uniforming $\\alpha$ in the first block alone improves every ICL configuration we test.",
+      "abstract": "Group attention, introduced by the time series forecasting model Chronos-2, attends over the variates of a group at a fixed patch index and serves both multivariate (MV) and in-context learning (ICL) forecasting. Rather than evaluating this cross-variate attention design as a whole, we ask which part of the mechanism earns the benefit and probe its applicability to both MV and ICL regimes. By editing the attention matrix $\\alpha$ at inference we separate the two pathways a head comprises: V/O, which projects a weighted summary of the group, and Q/K, which decides the weights. Uniform pooling (V/O without any Q/K weighting) is positive on 18 of our 20 sensor-network configurations, while the learned weighting (Q/K) splits by group type: its contribution is positive or negligible for MV, but materially degrades 8 of the 10 sensor-network ICL configurations, leaving 4 of them worse than univariate inference. Ensuring ICL groups are phase aligned removes most of the harm. Where examples cannot be aligned, forcing $\\alpha$ uniform in the first block alone improves every ICL configuration we test.",
       "authors": [
         "Michael Fore, James Mason Inder, Mrishika Nair, Praneetha Vaddamanu, Sharlina Keshava"
       ],
       "published": "2026-10-01T15:05:41Z",
-      "updated": "2026-10-01T15:05:41Z",
-      "metadata_updated": "2026-10-02T00:00:00Z",
+      "updated": "2026-11-25T20:23:01Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.01831",
       "pdf_url": "https://arxiv.org/pdf/2610.01831",
       "first_seen": "2026-10-02T18:25:48.298952Z",
@@ -8787,8 +9011,8 @@
         "Ruotong Yang, Hongdong Zhu, Qi Gao, Yin Ma, Hai Wei, Kai Wen"
       ],
       "published": "2026-09-21T03:16:37Z",
-      "updated": "2026-09-21T03:16:37Z",
-      "metadata_updated": "2026-09-22T00:00:00Z",
+      "updated": "2026-11-26T07:17:10Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.24042",
       "pdf_url": "https://arxiv.org/pdf/2609.24042",
       "first_seen": "2026-09-23T01:03:01.516195Z",
@@ -9515,8 +9739,8 @@
         "Benjamin J\\\"ager, Nick Erickson, L\\'eo Grinsztajn, Felix Birkel, Klemens Fl\\\"oge, Oscar Key, K\\\"ur\\c{s}at Kaya, Jonas K\\\"ubler, Ad\\`ele Frankel, Tobias Schr\\\"oder, Anurag Garg, Jan Hendrik Metzen, David Salinas, Simon Bing, Kristina Collins, Tuana \\c{C}elik, Vahid Balazadeh, Lydia Sidhoum, Tom\\'as Pereda, Brendan Roof, Andrej Tschalzev, Siyuan Guo, Philipp Singer, Lennart Purucker, Jake Robertson, Marie Salmon, Philipp Jund, Jerry Chen, Diana Kriuchkova, Arthur Cahu, Eliott Kalfon, Adrian Hayler, Georg Grab, Vitor Monteiro, Lilly Wehrhahn, Dominik Safaric, Clara Cornu, Alan Arazi, Rylee Grace, Simone Alessi, Mihir Manium, Bernhard Sch\\\"olkopf, Yann LeCun, Madelon Hulsebos, Sauraj Gambhir, Noah Hollmann, Frank Hutter"
       ],
       "published": "2026-09-15T22:38:29Z",
-      "updated": "2026-11-03T05:36:50Z",
-      "metadata_updated": "2026-11-04T00:00:00Z",
+      "updated": "2026-11-26T07:25:41Z",
+      "metadata_updated": "2026-11-30T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.17895",
       "pdf_url": "https://arxiv.org/pdf/2609.17895",
       "first_seen": "2026-09-23T01:03:01.516195Z",
@@ -13563,17 +13787,31 @@
       ]
     }
   ],
-  "last_success": "2026-11-29T19:14:58.095054Z",
-  "last_attempt": "2026-11-29T19:14:58.095054Z",
-  "last_new_ids": [],
+  "last_success": "2026-12-01T02:07:47.968733Z",
+  "last_attempt": "2026-12-01T02:07:47.968733Z",
+  "last_new_ids": [
+    "2611.35071",
+    "2611.35695",
+    "2611.36063",
+    "2611.36076",
+    "2611.36079",
+    "2611.36174",
+    "2611.36441",
+    "2611.36536",
+    "2611.36686",
+    "2611.37214",
+    "2611.37305",
+    "2611.37724",
+    "2611.38217"
+  ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
   "error_detail": null,
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 1,
-    "records": 10,
+    "pages": 5,
+    "records": 6010,
     "duplicates": 0
   }
 }
