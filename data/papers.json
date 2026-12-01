@@ -2,6 +2,252 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2611.41767",
+      "title": "Tensor network structured neural networks",
+      "abstract": "We construct neural networks that learn maps between tensor networks on general graphs, and demonstrate scalable, accurate, and efficient prediction in the tensor train (TT) setting. Each layer updates the tensor cores through learned contractions and nonlinear maps, and the resulting cores form the next hidden state. Tensor network interaction networks (TNIN) combine local core interactions with tensor core attention (t-attention) to connect distant cores. In high-dimensional operator learning tests, an instantiation called the tensor train interaction network (TTIN) achieves mean relative test errors of $0.077\\%$ for 36-dimensional Hamilton-Jacobi-Bellman (HJB) evolution, and $0.1555\\%$ for 100-spin Glauber probability evolution. For the 256-spin Ising chain, density matrix renormalization group (DMRG) initialized by TTIN and followed by even-parity projection reaches $99.50\\%$ mean test fidelity. At comparable accuracy, TTIN-based pipelines have significantly lower end-to-end latency than numerical solvers for HJB, Ising, and Glauber. For example, for 256-spin Ising at batch size 32, the TTIN-initialized pipeline achieves a $185\\times$ speedup over a product state counterpart. We also present a tensor train CNN (TT-CNN) as another instantiation of our framework. On a benchmark for cross-subject activity recognition from multichannel time series data, TT-CNN achieves state-of-the-art mean test accuracy under source-domain validation, surpassing a comparably sized traditional CNN by 7.53 percentage points.",
+      "authors": [
+        "Rizheng Huang, Joe Kileel"
+      ],
+      "published": "2026-11-30T18:05:29Z",
+      "updated": "2026-11-30T18:05:29Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.41767",
+      "pdf_url": "https://arxiv.org/pdf/2611.41767",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.41639",
+      "title": "Distributional Holt-Winters",
+      "abstract": "Forecasting time series of probability distributions requires methods that accommodate changes in both location and shape while preserving valid distributions. We develop distributional Holt-Winters (DHW), a recursive method for time series of univariate distributions with level, trend and seasonality. The level is a probability distribution, and trend and seasonal effects are represented by monotone transport maps. This construction extends Wasserstein exponential smoothing and recovers classical additive Holt-Winters smoothing in the point-mass translation case. We give conditions under which the updates preserve valid distributions, and derive an exact transport-based error-correction representation. Parameters are estimated by minimising one-step squared Wasserstein prediction loss. Under conditionally centred innovations, we establish one-step conditional optimality and an excess-risk decomposition. A separate finite-horizon result identifies the smoothing parameters conditional on a common pre-update state, under regularity and non-degeneracy conditions. Simulations isolate the contributions of trend and adaptive seasonality, showing the value of updating seasonal maps when seasonality evolves. Applications to subway ridership, electricity use and retail turnover yield lower mean one-step loss than the considered distributional and seasonal benchmarks. Fitted component maps illustrate how trend and seasonal transformations can affect different parts of a distribution.",
+      "authors": [
+        "Peiwen Jiang, Wilson Ye Chen, Takuo Matsubara, Minh-Ngoc Tran"
+      ],
+      "published": "2026-11-30T17:02:56Z",
+      "updated": "2026-11-30T17:02:56Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.41639",
+      "pdf_url": "https://arxiv.org/pdf/2611.41639",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.41588",
+      "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
+      "abstract": "Current time-series foundation models forecast in value space, following the language-modelling recipe of next-token prediction. Because the observed series is one realisation of a stochastic process, a value-space loss trains the model against targets that carry intrinsic noise that no model can predict. We propose Latent Forecasting, a training framework in which a patch embedding, an encoder and a causal forecaster are trained jointly to predict the next patch in latent space. The forecasts align with the latents of an EMA teacher, a contrastive loss separates the latents of different patches and series, and the SIGReg regulariser prevents the collapse of the latents. The framework is decoupled from the choice of encoder and forecaster architecture. A small head, trained on the frozen model, maps the latent forecasts back to values. We train and evaluate on GIFT-Eval. We demonstrate the feasibility of training a forecasting model in latent space only. The downstream forecast in value space matches the performance of a value-space model trained with the rest of our recipe. After training on about 20% of the GIFT-Eval pretraining corpus, our model scores a GM-MASE of 0.93. A Moirai-style value-space model of a similar size scores 0.94.",
+      "authors": [
+        "Jeremy Sylvain Cochoy"
+      ],
+      "published": "2026-11-30T16:39:58Z",
+      "updated": "2026-11-30T16:39:58Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.41588",
+      "pdf_url": "https://arxiv.org/pdf/2611.41588",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2611.41214",
+      "title": "Decoy: Preserving Predictive Utility While Limiting Adversarial Reconstruction",
+      "abstract": "Data owners conveniently outsource their machine learning tasks to third-party providers, risking the exposure of sensitive data. A common solution is to encode data to preserve useful patterns while concealing the original values. However, the same patterns that are preserved for learning may still allow the provider to estimate the original values accurately. We mitigate this reconstruction risk through the following contributions: (i) we demonstrate the fragility of existing encodings through attacks that reconstruct confidential targets using only their value range; (ii) we propose Decoy, a framework enabling data owners to transform data with worst-case reconstruction-error guarantees under ideal Gaussian encoding, even when the adversary knows the full target distribution; (iii) we quantify the adversary's reconstruction capabilities and derive worst-case reconstruction-error lower bounds under Decoy. The core of Decoy is to reshape and secretly rotate the data so that it is uniformly distributed on a high-dimensional sphere, obscuring the original geometry while preserving the patterns required for machine learning. Across four time-series datasets, attacks on existing privacy methods achieve up to 95% lower reconstruction error than simply guessing the midpoint of the known target range, while our strongest Decoy variants prevent any improvement over this guess. Models trained on Decoy's encoded targets can match or exceed the accuracy of models trained on the original, unprotected targets, or incur a moderate cost.",
+      "authors": [
+        "Giulio Segalini, Zhi Wen Soi, Aditya Shankar, Andrea Bertazzi, Lydia Y. Chen"
+      ],
+      "published": "2026-11-30T13:54:43Z",
+      "updated": "2026-11-30T13:54:43Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.41214",
+      "pdf_url": "https://arxiv.org/pdf/2611.41214",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.41148",
+      "title": "Zero-Shot Long-Term Forecasting in Foundation Models for Non-Autonomous Dynamical Systems",
+      "abstract": "Most real world time series (TS) originate from some underlying dynamical system (DS), often with known external drivers or modulating factors like solar cycles or specific events. TS foundation models (TSFMs) can incorporate these drivers as covariates, but they are optimized for short-range forecasts and do not preserve a DS' long-term dynamical properties. By contrast, DS reconstruction (DSR) FMs learn and infer the TS-generating dynamical process, thereby predicting their long-term behavior. Existing DSRFMs are essentially autonomous, however, and do not naturally account for covariate information. Here we show that they can be enhanced by covariates through a simple trick, treating them as additional, driving state variables as in a skew-product conceptualization of non-autonomous DS. With this control-theory-inspired approach, we demonstrate that across multiple covariate TS forecasting tasks, our method matches or sometimes surpasses state-of-the-art TSFMs, without any further modification of the architecture or retraining of the model. We also show that it can recover the limiting behavior (attractors) and forced dynamical regime changes that TSFMs miss. On motion-capture data, only DSRFMs, but not TSFMs, maintain realistic behavior over long time horizons.",
+      "authors": [
+        "Christoph J\\\"urgen Hemmer, Florian Plaswig, Daniel Durstewitz"
+      ],
+      "published": "2026-11-30T13:16:08Z",
+      "updated": "2026-11-30T13:16:08Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.41148",
+      "pdf_url": "https://arxiv.org/pdf/2611.41148",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2611.40960",
+      "title": "LACE: LLM-Anchored Compact Experts for Irregular Time-Series Forecasting",
+      "abstract": "Measurements in a multivariate time series often arrive on different schedules. A forecaster must decide how much to learn from each channel's history and when observations of another channel can help. We propose LACE (LLM-Anchored Compact Experts), which shares a small set of temporal forecasting bases across channels. A frozen large language model (LLM) encodes training-history summaries and available channel metadata into low-rank coordinates. The forecaster uses these coordinates to adapt expert coefficients and to exchange standardized forecast changes across channels. Both operations are gated by the observed history. The LLM runs during offline compilation. The resulting forecaster has 1,992--6,867 trainable parameters. Compared with thirteen baselines, LACE has the lowest mean squared error (MSE) on all four benchmarks and the lowest mean absolute error (MAE) on three, averaged over five seeds. It ranks second on USHCN MAE. Relative to APN, mean MSE falls by 4.01% on HumanActivity, 2.64% on USHCN, 2.87% on PhysioNet, and 5.33% on MIMIC-III.",
+      "authors": [
+        "Shusen Ma, Xudong Zuo, Yangchun Xie and Yun-Bo Zhao"
+      ],
+      "published": "2026-11-30T11:39:50Z",
+      "updated": "2026-11-30T11:39:50Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.40960",
+      "pdf_url": "https://arxiv.org/pdf/2611.40960",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.40616",
+      "title": "Future-distilled Spectral Enhancement for Long-term Time Series Forecasting",
+      "abstract": "Long-term time series forecasting models often suffer from over-smoothed predictions, especially at long horizons, where local fluctuations and informative mid- to high-frequency components are suppressed. Existing fixes either typically redesign the forecasting backbone or try to address distribution shifts in the time domain via plug-in normalization. We propose Future-distilled Spectral Enhancement (FSE), a lightweight, model-agnostic post-hoc framework that refines prediction from a pre-trained forecaster by correcting the spectral bias. During training, a teacher branch encodes the ground-truth future spectrum as privileged information, while a student branch learns to infer a corresponding latent representation from the historical input alone. To transfer this training-only future knowledge without explicit negative samples, we derive a non-contrastive dual-alignment objective that combines matched-pair cosine alignment with an EMA-based marginal regularizer. At inference time, the teacher branch is removed, and the student representation guides a bounded spectral correction network applied to the baseline prediction. Experiments on seven benchmarks and six forecasting backbones show that FSE improves accuracy in most settings, reduces high-frequency errors, and adds only small inference overhead. These results support future-distilled post-hoc correction as a practical way to recover predictable spectral residuals in long-term forecasting.",
+      "authors": [
+        "Jingjing Bai, Hiroshi Morioka, Yoshinobu Kawahara"
+      ],
+      "published": "2026-11-30T07:45:37Z",
+      "updated": "2026-11-30T07:45:37Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.40616",
+      "pdf_url": "https://arxiv.org/pdf/2611.40616",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.40260",
+      "title": "Short-Term Solar Proton Event Prediction with Energetic Electrons: Comparing Multivariate Interval-Based Ensembles and Neural Transformers",
+      "abstract": "Solar proton events (SPEs) pose substantial radiation risks to spacecraft and human exploration missions. Sub-relativistic electrons propagate faster than ~10-50 MeV protons and typically arrive at L1 earlier, making them a potential precursor for short-term SPE forecasting. We compare a Sliding Window Multivariate Time Series Forest (Slim-TSF) and a neural Transformer, using ACE/EPAM and SOHO/EPHIN electron fluxes with GOES relativistic electron and soft X-ray (SXR) data, to forecast S1-level SPEs (>=10 pfu at >=10 MeV) from 3-, 6- and 12-hour observation windows at 15-, 30- and 60-minute lead times. Each configuration is evaluated on seven walk-forward folds spanning the 1997-2020 record, with 30 runs per fold, and reported as median +/- median absolute deviation (MAD) of the true skill statistic (TSS). Across nine baseline (no-SXR) configurations, Slim-TSF achieves median TSS of 0.702-0.897, while the Transformer achieves 0.586-0.873. At 3-hour windows the two are comparable, with the Transformer ahead at 15- and 30-minute lead times, but Slim-TSF leads at 6 and 12 hours (0.773-0.897 against 0.586-0.684). An ablation shows that the Transformer's decline with window length stems mainly from averaging its encoder output over the window: using the last time step raises its 12-hour TSS from 0.59 to 0.87. SXR integration produces no consistent change, and skill depends only weakly on lead time. Both models achieve F1 scores comparable to, and often exceeding, those reported by A. Posner (2007) and J. Torres et al. (2025), although differences in evaluation period, event definition and base rate make this comparison indicative rather than a direct ranking.",
+      "authors": [
+        "Aatiya Ali, Viacheslav Sadykov, Berkay Aydin, Benedict Mervyn"
+      ],
+      "published": "2026-11-30T01:45:03Z",
+      "updated": "2026-11-30T01:45:03Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.40260",
+      "pdf_url": "https://arxiv.org/pdf/2611.40260",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.40217",
+      "title": "CLS-Gaia. I. Expected Results from a Joint Analysis of Time Series Radial Velocities from the California Legacy Survey and Astrometry from Gaia-DR4",
+      "abstract": "Most of the known giant planets orbiting within ~30 au of their host stars were discovered by Doppler surveys. The California Legacy Survey (CLS) is a benchmark planet survey, given its large sample size (719 nearby bright stars with 178 detected planets), long observational baseline (~20 years), and relatively high precision (~2 m/s). Radial velocities (RVs) measure many orbital quantities precisely but are insensitive to orbital inclination (iorb) and place only lower limits on planet masses (m sin iorb). These shortcomings can be overcome by combining the CLS RVs with time-series astrometry from the fourth data release (DR4) of the Gaia mission. In this paper, we describe a methodology for simultaneously fitting astrometry and RVs and forecast the measurement of full 3D orbits for ~80 known giant planets from CLS, double the expected yield of an astrometry-only search for those stars, with masses and orbital inclinations measured to ~10 percent precision. The sample is especially valuable because the planets are well-studied, independently verified, and their masses extend below a Jupiter mass, whereas most Gaia discoveries will be super-Jupiters and brown dwarfs. Among the most interesting planetary systems in CLS are those with two or more giant planets. We forecast that 16 of these multi-giant systems will have measurable planet-planet mutual inclinations, while an astrometry-only analysis would yield no such measurements for the CLS stars. The simulated data are sufficient to distinguish between plausible mutual inclination distributions, including coplanar like Jupiter and Saturn, a broad range of mutual inclinations, and an aligned-isotropic mixture.",
+      "authors": [
+        "Luke B. Handley, Andrew W. Howard, Aniket Sanghi, Dimitri Mawet"
+      ],
+      "published": "2026-11-30T00:53:35Z",
+      "updated": "2026-11-30T00:53:35Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.40217",
+      "pdf_url": "https://arxiv.org/pdf/2611.40217",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.39783",
+      "title": "DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting",
+      "abstract": "Universal and generalizable time series forecasting has become an increasingly important goal, as real-world applications often involve diverse domains with varying temporal characteristics and data distributions. To address this challenge, methods such as vector quantization (VQ) learn compact, discrete representations within a constrained latent space. However, existing VQ-based methods still suffer from limited codebook utilization and a lack of effective temporal decomposition, which hinder their generalization in complex multi-domain scenarios. To address these problems, this paper proposes DFTNet, a novel two-stage time series forecasting model. This model achieves universal forecasting and effective generalization across multiple domains through two core innovations: first, to extract independent and informative deep bases, a Deep Fourier Tokenization (DFT) module is introduced with orthogonality and consistency constraints; second, to improve codebook utilization and expressiveness, this paper introduces the Routing Codebook, which replaces traditional distance metrics with a learnable routing strategy. Experimental results demonstrate that DFTNet outperforms baseline models in prediction accuracy on multiple public datasets, especially showing competitive generalization capabilities in cross-domain prediction tasks.",
+      "authors": [
+        "Yicheng Lu, Shihao Tu, Wenyue Ding, Qingkai Ren, Yujun Chen, Yin Zhang, Yang Yang"
+      ],
+      "published": "2026-11-29T15:46:51Z",
+      "updated": "2026-11-29T15:46:51Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.39783",
+      "pdf_url": "https://arxiv.org/pdf/2611.39783",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.39397",
+      "title": "When Time Series Foundation Models Fail Under Cross-Channel Dependence",
+      "abstract": "Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel information remains unclear. We examine how TSFMs use cross-channel information through controlled synthetic experiments and real-world forecasting tasks. Our analysis covers cross-channel temporal relationships, dependence structures among observed channels, and the effects of known-future conditioning and covariate reliability. Useful cross-channel relationships are not consistently reflected in forecasts, while redundant or conditionally irrelevant inputs can still influence predictions. Statistical baselines fitted to the same observed contexts recover the relationships that the models underuse, indicating that these shortfalls reflect limited use of available information rather than its absence. On real-world tasks, conditioning on each model's own median covariate forecasts increases quantile loss and reduces interval coverage. Propagating covariate uncertainty recovers much of this loss, but not all. Together, these findings reveal model-dependent limitations in exploiting temporal dependencies, combining information across channels, and producing reliable forecasts under covariate uncertainty.",
+      "authors": [
+        "Jinmyeong Choi, Jinkwan Jang, Seul Lee, Taesup Kim"
+      ],
+      "published": "2026-11-29T06:36:55Z",
+      "updated": "2026-11-29T06:36:55Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.39397",
+      "pdf_url": "https://arxiv.org/pdf/2611.39397",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2611.39396",
+      "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding",
+      "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
+      "authors": [
+        "Alexandros Iosifidis"
+      ],
+      "published": "2026-11-29T06:36:36Z",
+      "updated": "2026-11-29T06:36:36Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.39396",
+      "pdf_url": "https://arxiv.org/pdf/2611.39396",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2611.39203",
+      "title": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+      "abstract": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available.",
+      "authors": [
+        "Pedro Henrique Oliveira Silva (Universidade Federal de Juiz de Fora)"
+      ],
+      "published": "2026-11-29T01:15:42Z",
+      "updated": "2026-11-29T01:15:42Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.39203",
+      "pdf_url": "https://arxiv.org/pdf/2611.39203",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2611.38847",
+      "title": "Tafsut: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer",
+      "abstract": "We introduce Tafsut, a probabilistic time-series foundation model that combines synthetic pretraining with modular covariate adaptation. We release an open-source generator that composes white-box time-series processes and pretrain a univariate backbone exclusively on series it generates online. We freeze the backbone and train a separate adapter to refine its forecast quantiles using the target history and available covariates. The quantile interface lets the same adapter architecture work with different backbones that produce compatible forecasts. In univariate evaluations, the synthetic backbone ranks first for point-forecast and probabilistic accuracy among the fully synthetic models compared on both GIFT-Eval and FEV-Bench. After real-data adaptation, Tafsut is competitive with leading open-weight zero-shot forecasters. It ranks fourth for point-forecast accuracy and fifth for probabilistic forecast quality on GIFT-Eval, and eighth on both measures on FEV-Bench. We document the training recipe and data sources, including how we filter and audit separate adaptation corpora for overlap with each benchmark. Systematic ablations of generator composition, model architecture, and training choices explain how we selected the final Tafsut configuration.",
+      "authors": [
+        "Tareq Si-Salem, Michel Doroch, Pietro Michiardi, Simone Rossi"
+      ],
+      "published": "2026-11-28T14:19:17Z",
+      "updated": "2026-11-28T14:19:17Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2611.38847",
+      "pdf_url": "https://arxiv.org/pdf/2611.38847",
+      "first_seen": "2026-12-01T19:19:51.476271Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
       "id": "2611.38217",
       "title": "Online Conformal Prediction Methods for Sequential Loss Minimization",
       "abstract": "In many online or sequential decision-making problems, the goal is to minimize a sum of loss functions by taking actions sequentially based on newly revealed features. We consider such a setting, where the loss depends on a class label that is revealed after the action, and where a probabilistic classifier is available. A natural approach is to consider a best response action that calculates the expected loss of each action and then chooses the optimal one. However, when the predictor is miscalibrated, this approach can lead to costly actions. Motivated by advances in conformal prediction, we instead consider a different approach, which is less sensitive to the accuracy of the probabilistic predictions. We propose Decision-Aware Online Conformal Prediction (DCP), a method to construct a sequence of prediction sets for the outcomes, and then choose actions robustly based on these sets. While there are many existing methods for online conformal prediction, these do not take the downstream actions and losses into consideration. We show that our methods satisfy long-term empirical coverage and certain bounded regret guarantees. On four time series problems, where even powerful probabilistic classifiers can sometimes be inaccurate, DCP compares favorably in terms of decision loss to several baselines.",
@@ -1189,8 +1435,8 @@
         "Adam \\'Spiewak"
       ],
       "published": "2026-11-13T12:11:54Z",
-      "updated": "2026-11-13T12:11:54Z",
-      "metadata_updated": "2026-11-16T00:00:00Z",
+      "updated": "2026-11-29T18:58:45Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.18087",
       "pdf_url": "https://arxiv.org/pdf/2611.18087",
       "first_seen": "2026-11-16T22:04:50.157293Z",
@@ -1497,14 +1743,14 @@
     },
     {
       "id": "2611.15262",
-      "title": "CastWorld: Benchmarking Context-Aware Agentic Time Series Forecasting Beyond Predictive Accuracy",
-      "abstract": "Agentic time series forecasting extends conventional approaches beyond one-shot numerical prediction toward autonomous, context-aware interaction. However, existing benchmarks offer limited integrated support for diverse contextual information, forecasting-specific adaptive interactions, and systematic evaluation of forecasting agents. In this paper, we introduce CastWorld, an agentic benchmark for context-aware time series forecasting. First, its context-rich dataset suite spans 8 domains and 25 real-world datasets, covering external variables, events, and historical cases under a unified context specification. Second, a lightweight, modular forecasting-native harness provides 49 core tools and a state-adaptive loop that tracks forecast versions and enables iterative evidence gathering and forecast revision. Intermediate forecasts can expose information gaps, while newly acquired evidence guides subsequent revisions and final version selection. Third, model-level evaluation assesses forecast quality, process execution, behavioral trustworthiness, and resource efficiency through decision trajectories and forecast-version histories. Also, systems-level evaluation compares predictive accuracy across forecasting systems. Experiments reveal distinct decision behaviors among agents with comparable accuracy. Additional interactions do not necessarily improve forecasts, and agents may fail to select their best previously generated predictions. Allowing evidence acquisition during forecast refinement improves task-aware forecast scores across all three evaluated models. CastWorld provides a reusable foundation for evaluating agentic time series forecasting under controlled conditions.",
+      "title": "CastWorld: The World Behind the Numbers -- Benchmarking Context-Aware Agentic Time Series Forecasting",
+      "abstract": "Agentic time series forecasting extends conventional approaches beyond one-shot numerical prediction toward autonomous, context-aware interaction. However, existing benchmarks offer limited integrated support for multidimensional real-world context modeling, a standardized forecasting harness, and systematic evaluation of agentic forecasting. In this paper, we introduce CastWorld, an agentic benchmark for context-aware time series forecasting. First, we enrich 25 real-world datasets across eight domains with exogenous variables, events, domain knowledge, and historical cases using a construction pipeline that jointly assesses scientific validity and predictive utility. Second, a standardized forecasting harness integrates 49 core tools, domain-specific tools, and a state-adaptive loop. The loop tracks forecast versions, allowing intermediate forecasts to guide evidence gathering and new evidence to inform revision and final selection. Third, model-level evaluation assesses forecast quality, process execution, behavioral trustworthiness, and resource efficiency through decision trajectories and forecast-version histories. Also, system-level evaluation compares predictive accuracy across forecasting systems. Experiments reveal that most models exhibit limited capacity for continuous context acquisition during iterative forecasting. Deficiencies in forecasting tool selection and use constrain predictive gains. Forecast self-evaluation is also insufficient for consistently identifying and submitting the best generated forecast version. CastWorld provides a unified foundational platform for evaluating the entire agentic time series forecasting process in real-world environments.",
       "authors": [
         "Bokai Pan, Ruijie Yang, Mingyue Cheng, Jiahao Wang, Xiaoyu Tao"
       ],
       "published": "2026-11-11T09:53:20Z",
-      "updated": "2026-11-13T18:08:52Z",
-      "metadata_updated": "2026-11-16T00:00:00Z",
+      "updated": "2026-11-29T18:45:51Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.15262",
       "pdf_url": "https://arxiv.org/pdf/2611.15262",
       "first_seen": "2026-11-13T22:39:02.362070Z",
@@ -4260,13 +4506,13 @@
     {
       "id": "2610.25584",
       "title": "CVTA: Cross-Variable Temporal Attention for Multivariate Irregular Time Series Prediction",
-      "abstract": "Irregularly sampled multivariate time series arise in many real-world domains such as healthcare, climate science, and large-scale monitoring systems. Characterized by asynchronous observations and heterogeneity across variables, such time series pose significant challenges for forecasting. In this work, we introduce Cross-Variable Temporal Attention (CVTA), a short-term, continuous-time forecasting framework that learns prediction functions from its compact, interpretable state summarizing recent temporal dynamics across variables. CVTA uses Variable-Conditioned Embeddings to project heterogeneous variables into variable-specific latent spaces, and applies temporal attention to capture cross-variable dependencies from this state. Furthermore, we demonstrate that CVTA can be integrated as an auxiliary module into existing state-of-the-art prediction models through a dynamic meta-decision model. Extensive experiments on multiple real-world benchmarks show that CVTA achieves strong short-term predictive accuracy, supports efficient online inference, improves existing prediction models when used as an auxiliary module, and learns attention patterns that align well with domain knowledge.",
+      "abstract": "Irregularly sampled multivariate time series arise in many real-world domains such as healthcare, climate science, and large-scale monitoring systems. Characterized by asynchronous observations and heterogeneity across variables, such time series pose significant challenges for forecasting. In this work, we introduce Cross-Variable Temporal Attention (CVTA), a short-term, continuous-time forecasting framework that learns prediction functions from its compact, interpretable state summarizing recent temporal dynamics across variables. CVTA uses Variable-Conditioned Embeddings to utilize variable-specific latent spaces, and applies temporal attention to capture cross-variable dependencies from this state. We show that CVTA can be used either alone or integrated with existing state-of-the-art prediction models through a dynamic meta-decision model. Extensive experiments on multiple real-world benchmarks show that CVTA achieves strong short-term predictive accuracy, supports efficient online inference, improves existing prediction models when integrated with them, and learns attention patterns that align well with domain knowledge.",
       "authors": [
         "Ankitkumar Joshi, Milos Hauskrecht"
       ],
       "published": "2026-10-18T23:21:32Z",
-      "updated": "2026-10-18T23:21:32Z",
-      "metadata_updated": "2026-10-20T00:00:00Z",
+      "updated": "2026-11-29T23:52:47Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.25584",
       "pdf_url": "https://arxiv.org/pdf/2610.25584",
       "first_seen": "2026-10-20T20:36:27.661141Z",
@@ -12130,14 +12376,13 @@
     {
       "id": "2608.21277",
       "title": "ConceptTS: LLM-Guided Concept Bottlenecks for Interpretable Multivariate Time-Series Forecasting",
-      "abstract": "State-of-the-art multivariate time-series forecasters can model complex temporal and cross-variable dependencies, yet their opaque representations provide limited insight into why a particular forecast is produced. This lack of transparency restricts their use in settings where practitioners must understand and assess the factors underlying a prediction. We introduce ConceptTS, an interpretable forecasting framework that organizes its predictions around named, human-readable concepts. ConceptTS uses a large language model to propose task-relevant concepts and generate executable labeling rules, translating the language model's domain knowledge into direct supervision without costly manual concept annotation. The proposed concepts are organized into three complementary bottlenecks that describe the historical context, local forecast intervals, and the full forecast horizon. A shared decoder combines representations derived from their predicted activations to construct the forecast, making the model's decision process explicit and supporting direct concept-level interventions. Experiments on the Beijing Multi-Site Air Quality dataset show that ConceptTS achieves accuracy competitive with strong black-box baselines while producing semantically meaningful concept activations.",
+      "abstract": "State-of-the-art multivariate time-series forecasters can model complex temporal and cross-variable dependencies, yet their opaque representations provide limited insight into why a particular forecast is produced. To address such intransparency, we introduce ConceptTS, an interpretable forecasting framework that organizes its predictions around named, human-readable concepts. ConceptTS uses a large language model to propose task-relevant concepts and generate executable labeling rules, translating the language model's domain knowledge into direct supervision without costly manual concept annotation. The proposed concepts are organized into three complementary bottlenecks that describe the historical context, local forecast intervals, and the full forecast horizon. A shared decoder combines representations derived from their predicted activations to construct the forecast, making the model's decision process explicit and supporting direct concept-level interventions. Experiments on the Beijing Multi-Site Air Quality dataset show that ConceptTS achieves accuracy competitive with strong black-box baselines while producing semantically meaningful concept activations.",
       "authors": [
-        "Yichen Jiang",
-        "Yueqiao Chen",
-        "Dongyu Liu"
+        "Yichen Jiang and Yueqiao Chen and Dongyu Liu"
       ],
       "published": "2026-08-21T16:35:44Z",
-      "updated": "2026-08-21T16:35:44Z",
+      "updated": "2026-11-28T19:10:20Z",
+      "metadata_updated": "2026-12-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2608.21277",
       "pdf_url": "https://arxiv.org/pdf/2608.21277",
       "first_seen": "2026-09-06T12:17:31.344218Z",
@@ -13787,22 +14032,23 @@
       ]
     }
   ],
-  "last_success": "2026-12-01T02:07:47.968733Z",
-  "last_attempt": "2026-12-01T02:07:47.968733Z",
+  "last_success": "2026-12-01T19:19:51.476271Z",
+  "last_attempt": "2026-12-01T19:19:51.476271Z",
   "last_new_ids": [
-    "2611.35071",
-    "2611.35695",
-    "2611.36063",
-    "2611.36076",
-    "2611.36079",
-    "2611.36174",
-    "2611.36441",
-    "2611.36536",
-    "2611.36686",
-    "2611.37214",
-    "2611.37305",
-    "2611.37724",
-    "2611.38217"
+    "2611.38847",
+    "2611.39203",
+    "2611.39396",
+    "2611.39397",
+    "2611.39783",
+    "2611.40217",
+    "2611.40260",
+    "2611.40616",
+    "2611.40960",
+    "2611.41148",
+    "2611.41214",
+    "2611.41588",
+    "2611.41639",
+    "2611.41767"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -13810,8 +14056,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 5,
-    "records": 6010,
+    "pages": 9,
+    "records": 10890,
     "duplicates": 0
   }
 }
