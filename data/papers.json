@@ -2,6 +2,553 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.06191",
+      "title": "Gaia Data Release 4. Content and Properties",
+      "abstract": "We present Gaia DR4, consisting of astrometry, photometry, radial velocities, and astrometric, photometric, and spectroscopic time series data for 2.8 billion sources brighter than G~23. A high-quality curated subset of 2 billion sources is included. This summary of Gaia DR4 is aimed at orienting the user toward the data products of interest to their science case. The raw data collected by Gaia during the first 66 months of the survey have been processed by the Gaia Data Processing and Analysis Consortium. The astrometric and broad-band photometric surveys achieve formal uncertainties compatible with pre-launch predictions. The radial velocity survey contains 250 million entries to G_RVS~16, of which 85 million are considered reliable. Among the 33 million non-single star catalogue entries are thousands of potential exoplanets and substellar companions. Low resolution spectrophotometry for 1.8 billion sources out to G~21 enables the determination of one billion stellar atmospheric and evolution parameters, while the RVS spectra allow measuring abundances of 21 chemical species for several million stars. Among 281 million sources considered variable, 27 million are grouped into 36 variability types characterised in detail. Five million quasar and eight million galaxy candidates are presented, including redshifts and morphological parameters. Amid the 437 thousand solar system objects are comets, natural satellites, and Kuiper Belt Objects. Reflectance spectra are presented for 100 thousands objects and spin period, pole orientation, and shape parameters are determined for 55 thousand asteroids. Gaia DR4 is the nominal mission release and the first to contain all data products originally foreseen, along with new products: astrometry and photometry in selected crowded fields; a deeper analysis of the immediate surroundings of each source; and images of diffuse light around bright stars.",
+      "authors": [
+        "Gaia Collaboration: A.G.A. Brown, A. Vallenari, J. Sahlmann, J.H.J. de Bruijne, T. Prusti, F. Arenou, C. Babusiaux, J. Bakker, A. Barbier, M. Biermann, O.L. Creevey, C. Ducourant, D.W. Evans, L. Eyer, C. Jordi, S.A. Klioner, U. Lammers, L. Lindegren, X. Luri, F. Mignard, S. Randich, P. Sartoretti, R. Smiljanic, P. Tanga, D. Teyssier, N.A. Walton, C. Aerts, C.A.L. Bailer-Jones, U. Bastian, M. Cropper, R. Drimmel, A. Hutton, F. Jansen, D. Katz, M.G. Lattanzi, C. Nicolas, C. Soubiran, F. Th\\'{e}venin, F. van Leeuwen, R. Andrae, M. Audard, R. Blomme, J. Casta\\~{n}eda, F. De Angeli, C. Fabricius, M. Fouesneau, Y. Fr\\'{e}mat, L. Galluccio, A. Guerrier, U. Heiter, E. Masana, R. Messineo, K. Nienartowicz, F. Pailler, P. Panuzzo, W. Roux, G.M. Seabroke, R. Sordo, G. Gracia-Abril, A. Mora, J. Portell, M. Altmann, K. Benson, J. Berthier, P.W. Burgess, D. Busonero, G. Busso, C. Cacciari, H. C\\'{a}novas, J.M. Carrasco, B. Carry, A. Cellino, N. Cheek, G. Clementini, Y. Damerdji, M. Davidson, P. de Teodoro, L. Delchambre, A. Dell'Oro, E. Fraile Garcia, D. Garabato, P. Garc\\'{i}a-Lario, N. Garralda Torres, P. Gavras, R. Haigron, N.C. Hambly, D.L. Harrison, D. Hatzidimitriou, J. Hern\\'{a}ndez, D. Hestroffer, S.T. Hodgkin, B. Holl, S. Jamal, G. Jevardat de Fombelle, S. Jordan, A. Krone-Martins, A.C. Lanzafame, A. Lobel, W. L\\\"{o}ffler, A. Lorca, O. Marchal, P.M. Marrese, A. Moitinho, P. Montegriffo, K. Muinonen, M. Nu\\~{n}ez Campos, I. Oreshina-Slezak, P. Osborne, E. Pancino, T. Pauwels, A. Recio-Blanco, M. Riello, A.C. Robin, T. Roegiers, L.M. Sarro, C. Siopis, M. Smith, A. Sozzetti, E. Utrilla, K. Weingrill, H. Zhao, U. Abbas, P. \\'{A}brah\\'{a}m, A. Abreu Aramburu, S. Ahmed, V.S. Akhmetov, B. Alessi, D. Almeida, G. Altavilla, M.A. \\'{A}lvarez, F. Anders, R.I. Anderson, E. Anglada Varela, T. Antoja, S. Baig, D. Baines, N. Bakaev, S.G. Baker, L. Balaguer-N\\'{u}\\~{n}ez, Z. Balog, C. Barache, A. Barbieri, M.A. Barstow, S. Bartolom\\'{e}, D. Bashi, J.-L. Bassilana, N. Baudeau, U. Becciani, I. Bellas-Velidis, M. Bellazzini, W. Beordo, M. Bernet, C. Bertolotto, S. Bertone, L. Bianchi, A. Binnenfeld, J. Bland-Hawthorn, T. Boch, C. Boeche, F. Boix Duran, A. Bombrun, D. Bossini, S. Bouquillon, A. Bragaglia, J. Braine, L. Bramante, E. Breedt, N. Brouillet, B. Bucciarelli, A.G. Butkevich, R. Buzzi, I. Caballero, D. Cabezas, E. Caffau, R. Cancelliere, T. Cantat-Gaudin, C. Cantero Mitjans, D. Capilla Guilarte, R. Carballo, T. Carlucci, M.I. Carnerero, L. Casamiquela, A.R. Casey, G. Cassam-Chena\\\"{i}, M. Castellani, A. Castro-Ginard, V. Cesare, S. Chamarthi, P. Charlot, C. Chaudet, L. Chemin, A. Chiavassa, N. Chornay, D. Chosson, M. Chritin, W.J. Cooper, T. Cornez, A. Couanon, S. Cowell, N. Cristi-Cambiaso, M. Crosta, C. Crowley, M. Cruz Reyes, C. Dafonte, M. Dal Ponte, M. David, P. de Laverny, R. De March, J. De Ridder, G. De Somma, R. de Souza, A. de Torres, E.F. del Peloso, M. Delbo, A. Delgado, J.-B. Delisle, M. Demleitner, L. Denglos, T.E. Dharmawardena, F. Di Giacomo, P. Di Matteo, C. Diener, E. Distefano, C. Dolding, I. Dolgakov, K. Dsilva, K. El-Badry, H. Enke, J.J. Escribano, P. Esquej, M. Fabrizio, S. Faes, J.K. Faherty, S. Faigler, M. Fatovi\\'{c}, G. Fedorets, A. Fernandez Centeno, J. Fern\\'{a}ndez-Hern\\'{a}ndez, P. Fernique, A. Fienga, F. Figueras, L. Filipello, C. Fouron, M. Gai, N. Gaillard, M. Galinier, A. Garcia-Serrano, A. Garofalo, E. Gerlach, R. Geyer, P. Giacobbe, G. Gilmore, S. Girona, G. Giuffrida, A. Gomboc, A. Gomez, J. Gonz\\'{a}lez-N\\'{u}\\~{n}ez, E. Gosset, M. Granvik, V. Gregori Barrera, B. Grieger, R. Guerra, R. Guti\\'{e}rrez-S\\'{a}nchez, J.-L. Halbwachs, S. Harnqvist, M. Haywood, A. Helmi, S.L. Hidalgo, T. Hilger, D. Hobbs, C. Hottier, H.E. Huckle, P. Huijse, J. Hurtado Moreno, M. Illingworth, \\'{O}. Jim\\'{e}nez-Arranz, A. Jorissen, J. Juaristi Campillo, T. Juhasz, Z. Kaczmarek, I.N. Kallimanis, P. Kervella, S. Khanna, G. Kordopatis, A.J. Korn, \\'{A}. K\\'{o}sp\\'{a}l, Z. Kostrzewa-Rutkowska, K. Kruszy\\'{n}ska, V. Lainey, S. Lambert, A.F. Lanza, C. F. P. Laporte, A. Latorre, J.-F. Le Campion, Y. Lebreton, T. Lebzelter, S. Leccia, N. Leclerc, I. Lecoeur-Taibi, G. Lecoutre, S. Liao, L. Liberato, E. Licata, T.A. Lister, Z. Liu, J. L\\'{o}pez-Miralles, C. Loup, M. Madar\\'{a}sz, L. Mahy, K. Makan, H. Manche, R. Manick, R.G. Mann, M. Manteiga, C.P. Marcellino, J.M. Marchant, M. Marconi, D. Mar\\'{i}n Pina, S. Marinoni, D.J. Marshall, J. Mart\\'{i}n Lozano, L. Martin Polo, J.M. Mart\\'{i}n-Fleitas, G. Marton, C. Mas, D. Mascarenhas, A. Masip, S. Massalkhi, T. Mazeh, P.J. McMillan, J. Meichsner, J. Merc, S. Messina, Sz. M\\'{e}sz\\'{a}ros, N.R. Millar, A. Mints, D. Mohamed, A. Mohandasan, D. Molina, R. Molinaro, L. Moln\\'{a}r, G. Monari, M. Mongui\\'{o}, A. Montero, L. Monti, R. Morbidelli, S. Moreira, T. Morel, D. Morris, N. Mowlavi, R. Mudimadugula, T. Muraveva, C. Murphy, I. Musella, Z. Nagy, N. Nardetto, C. Navarrete, B. O'Brien, A. Ogden, J. Oliveira, C. Ordenovic, O. Orenstein, I. Ortiz de Landaluce, C. Pagani, I. Pagano, J. Palacios Calatayud, L. Palaversa, P.A. Palicio, L. Pallas-Quintela, C. Panem, M. Pawlak, S. Payne-Wardenaar, S. Pearson, A. Penttil\\\"{a}, X. P\\'{e}rez-Couto, S. Perina, J. Phillips, M. Pinamonti, F.-X. Pineau, E. Plachy, G. Plum, E. Poggio, A. Polidoro, D. Pourbaix$^\\dagger$, A.M. Price-Whelan, A. Pr\\v{s}a, L. Pulone, M. Rainer, C.M. Raiteri, P. Ramos, M. Ramos-Lerate, M. Ratajczak, P. Re Fiorentin, C. Reyl\\'{e}, L. Rimoldini, C. Rios Diaz, V. Ripepi, A. Riva, H.-W. Rix, G. Rixon, N. Robichon, C. Robin, M. Romero-G\\'{o}mez, J. Roquette, N. Rowell, F. Royer, D. Ruz Mieres, K.A. Rybicki, G. Sadowski, A. S\\'{a}ez N\\'{u}\\~{n}ez, A. Sagrist\\`{a} Sell\\'{e}s, L. Sairam, J. Saiz Santos, V. Sanchez Gimenez, N. Sanna, T. Santana-Ros, M. Sarasso, M. Sch\\\"{o}lch, M. Schultheis, E. Sciacca, D. S\\'{e}gransan, M. Semczuk, E. Serpell, S. Shahaf, A. Siebert, L. Siltala, E. Slezak, R.L. Smart, O.N. Snaith, E. Solano, T. Soler-Terricabras, F. Solitro, D. Souami, F. Spoto, L.A. Squillante, I.A. Steele, H. Steidelm\\\"{u}ller, M. Stuhlinger, L. Szabados, M. Szil\\'{a}gyi, F. Taris, M.B. Taylor, R. Teixeira, T. Tepper-Garcia, W. Thuillot, L. Tolomei, N. Tonello, F. Torra, G. Torralba Elipe, M. Trabucchi, E. Trentin, M. Tsantaki, C. Turon, A. Ulla, N. Unger, M. van Leeuwen, O. Vanel, A. Vecchiato, M. Dirk, D. Vicente, E. Villar, S. Voutsinas, M. Weiler, M. Wicker, \\L{}. Wyrzykowski, A. Yoldas, S. Zalma, J. Zorec, S. Zucker, A. \\v{Z}upi{\\'c}"
+      ],
+      "published": "2026-12-03T18:12:29Z",
+      "updated": "2026-12-03T18:12:29Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.06191",
+      "pdf_url": "https://arxiv.org/pdf/2612.06191",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.05503",
+      "title": "Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions",
+      "abstract": "Worldwide, prices of agricultural crops display varying levels of volatility. Especially crops like tomato and onion exhibit high levels of volatility. The prices often change sharply, making it difficult for farmers to decide when to sell and for governments to plan market interventions. We look at this global problem from an Indian perspective. We compare three groups of price-forecasting methods: conventional models, deep learning models, and time-series foundation models. The models are evaluated at five forecasting horizons, ranging from 7 to 120 days, using historical prices as their input. Overall, we find that zero-shot foundation models perform best, with Toto 2.0 showing particularly strong results. Two illustrative case studies (a) tomato prices in Kolar market in 2024 and (b) maize prices in Karnataka in 2025 clearly show how the forecasts may provide early warning of major price movements and provide valuable inputs for policy intelligence and market interventions. However, we observe that price-only models do not reliably capture the full size and timing of sudden changes. The other key contribution of this paper is to develop a data-cleaning and preparation process for daily Agricultural Produce Market Committee (APMC) prices in India, and we construct a dataset covering 10 crops and 20 crop-state combinations from 2014 to 2025. Our study establishes a benchmark for agricultural price forecasting and highlights the need to incorporate additional information, including weather, production, arrivals, trade, and other market-specific factors.",
+      "authors": [
+        "Geetha Charan and Kodur Sai Vinay Sathvik and Manojkumar Patil and V. Priyanka and Rohit P Suresh and Samip Poudel and Piyush Kumar and P Gayathri and Mayank Ratan Bhardwaj and Y. Narahari"
+      ],
+      "published": "2026-12-03T11:24:12Z",
+      "updated": "2026-12-03T11:24:12Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05503",
+      "pdf_url": "https://arxiv.org/pdf/2612.05503",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.05476",
+      "title": "The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization",
+      "abstract": "Tokenized time-series foundation models quantize continuous values into a finite vocabulary before sequence modeling. We develop a finite-sample theory of how large that vocabulary should be, separating input resolution (how finely history is read) from output resolution (how finely forecasts are stated). The central difficulty is that the vocabulary also partitions the training sample across discrete contexts: a worst-case analysis charges for every representable context, yet real series occupy only a small, nonuniform fraction. Our Wasserstein risk bound charges instead for occupancy -- how often each context actually occurs -- with rate-matching lower bounds, and balancing estimation against distortion yields, for fixed-range scalar grids, the vocabulary scaling law $B^* \\asymp n^{1/(d+2)}$, where $d$ is the occupancy dimension of the context stream. A second theorem prices the output side: estimators that reserve a fixed prior mass on every output cell regardless of the data admit a finite optimal output vocabulary growing as the square root of the label count. Whether trained softmax heads obey the output-side law is a hypothesis we test, not a consequence of the theorems. Occupancy-based selection recovers the oracle vocabulary in 30 of 30 synthetic runs where nominal context counting incurs up to 72% median regret. Across eight datasets and two architectures trained from scratch, coarse input vocabularies match or improve CRPS on seven of eight datasets (by up to 21%), the finest output vocabulary is best on only one, and nine pretrained forecasters tolerate inputs discretized to 512-1024 bins. Supervising every position rather than only the last lowers the fine-output penalty on six of eight datasets by point estimate (three nominally significant, one significantly reversed) and moves the best tested output vocabulary up on three datasets and down on none.",
+      "authors": [
+        "Lining Hu, Ting Liu, Yuzhuo Fu"
+      ],
+      "published": "2026-12-03T11:02:50Z",
+      "updated": "2026-12-03T11:02:50Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05476",
+      "pdf_url": "https://arxiv.org/pdf/2612.05476",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.05442",
+      "title": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "abstract": "Recent multimodal approaches have incorporated textual information into time-series forecasting. However, most existing methods either use text as prompts or simply fuse it with time-series representations, implicitly assuming that all textual information is equally informative. We hypothesize that the usefulness of textual information depends on its semantic role and that different narratives should therefore be modeled differently during the forecasting process. Text may be redundant when historical observations are already sufficient, while noisy textual information may even degrade forecasting performance. To address this issue, we propose G2GTS (Grounding-to-Guidance Time-Series forecasting). G2GTS separates textual information into factual (grounding) and predictive (guidance) narratives, and introduces a two-stage sequential fusion framework together with a novel Dual-Narrative Integration (DNI) loss to jointly learn cross-modal alignment and role-conditioned disentanglement. Furthermore, a noise-aware gating mechanism adaptively regulates the predictive guidance signal through contrastive learning with perturbed textual representations. Collectively, these components provide a principled framework for addressing when, what, and how textual information should be incorporated into forecasting. Extensive experiments on the Time-MMD benchmark demonstrate the effectiveness of G2GTS across nine domains and eight forecasting backbones. Code is provided in the supplementary material.",
+      "authors": [
+        "Yumi Lee, Seungyeon Rhee, Gyuri Byun, Jang-Hwan Choi"
+      ],
+      "published": "2026-12-03T10:38:24Z",
+      "updated": "2026-12-03T10:38:24Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05442",
+      "pdf_url": "https://arxiv.org/pdf/2612.05442",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.05195",
+      "title": "DLL: Deep Latent Learning via Layer-Wise Latent Supervision",
+      "abstract": "Traditional autoregressive predictive learning paradigms rely primarily on surface-level observable objectives, such as next discrete tokens or future continuous values. This paper argues that observable samples induce additional targets in the deep latent space, namely the contextualized representations embedded in deep layers. We propose Deep Latent Learning (DLL). DLL trains the model to simultaneously predict what the next observable target is and how that target should be represented in the deep latent space. We emphasize the necessity of supervising deep layer-wise representations, as deep layers leverage sequence-wide context through attention mechanisms far more effectively than shallow layers. To complement deep latent supervision, DLL introduces a self-purification module that anchors latent targets to the observables to prevent representation collapse. DLL yields robust improvements on established benchmarks across three domains, such as ImageNet-1K in computer vision, TableBench in natural language processing, and GIFT-Eval in time series forecasting.",
+      "authors": [
+        "Hengda Bao, Jingfei Fang, Qianyu Chen, Lei Gao"
+      ],
+      "published": "2026-12-03T08:04:23Z",
+      "updated": "2026-12-03T08:04:23Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05195",
+      "pdf_url": "https://arxiv.org/pdf/2612.05195",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.05159",
+      "title": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+      "abstract": "Predicting how a dynamic system evolves under a sequence of interventions is central to healthcare, economics, and engineering, and is complicated by time-varying confounding when treatments depend on history. Classical methods are trained from scratch per dataset and predict a single scalar outcome. Prior-data fitted networks (PFNs) enable training-free inference, but temporal PFNs either lack interventions or predict only one target variable, ignoring how the other covariates respond to treatment. We introduce MTS-CFM, a multivariate time series causal foundation model that forecasts every variable of the system, both the outcome and all covariates, over a multi-step horizon under a planned treatment sequence. Given an individual's history, a context set of related trajectories, and the treatment plan, it predicts the entire horizon in one forward pass without fine-tuning. MTS-CFM is trained entirely on synthetic trajectories sampled from a prior over temporal structural causal models with explicit treatment assignment. Without task-specific training, it performs competitively with domain-trained baselines and a causal PFN on interventional outcome prediction, while forecasting time-varying covariates more accurately than comparable baselines. These results make in-context learning a practical route to causal forecasting under dynamic treatments.",
+      "authors": [
+        "Mehmet Yigit Balik, Pekka Marttinen, Harri L\\\"ahdesm\\\"aki"
+      ],
+      "published": "2026-12-03T07:40:57Z",
+      "updated": "2026-12-03T07:40:57Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05159",
+      "pdf_url": "https://arxiv.org/pdf/2612.05159",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.05082",
+      "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+      "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+      "authors": [
+        "Ziqi Zhu, Guanghui Wang, Zhihao Lin, Hao Huang, Bing Zhu, Ziyuan Li, Yingli Liu, Zhendong Bei, Peiyang He"
+      ],
+      "published": "2026-12-03T06:34:50Z",
+      "updated": "2026-12-03T06:34:50Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05082",
+      "pdf_url": "https://arxiv.org/pdf/2612.05082",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.05039",
+      "title": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+      "abstract": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon. Derivative alignment offers a natural way to capture such temporal evolution, while numerical differentiation of discrete observations is highly sensitive to noise and high-frequency perturbations. We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. Specifically, it reconstructs predicted and target sequences as smooth functions, aligns their reconstructed values and analytic derivatives at the original timestamps, and supervises the reconstruction residuals to preserve information outside the smooth representation. We perform residual autocorrelation diagnostics on the training data to automatically calibrate variable-specific reconstruction bandwidths, avoiding additional validation-based hyperparameter tuning. Sobolev Loss modifies only the training objective, leaving model architectures and inference procedures unchanged. Extensive experiments across diverse datasets, forecasting horizons, and forecasting backbones, including deep time-series models and time-series foundation models, demonstrate broad improvements in forecasting accuracy and provide evidence of improved temporal fidelity.",
+      "authors": [
+        "Haochen Xu, Linduo Huang, Songqiao Han, Minqi Jiang"
+      ],
+      "published": "2026-12-03T05:42:52Z",
+      "updated": "2026-12-03T05:42:52Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05039",
+      "pdf_url": "https://arxiv.org/pdf/2612.05039",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.05032",
+      "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+      "abstract": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. We interpret pretraining as empirical Bayes-risk minimisation under a corpus-induced task prior, and define the \\emph{price of generality} as the excess risk incurred on a target domain when using a rule optimised for a broader population. While the argument applies broadly to foundation models, it has practical relevance mostly for cases with a limited amount of information in the prompt. Consequently, we study yearly forecasting as a concrete application of this theory. Yearly series are practically important but systematically underrepresented in existing pretraining corpora, and their short histories make predictions more sensitive to prior misspecification. Following our developed theory, we introduce GRAIN, a specialist prior-data fitted network trained on simulations from a posterior-informed prior estimated from real yearly series. On the yearly subset of the GIFT-Eval, GRAIN outperforms generalist foundation models and statistical baselines without data leakage, supporting the benefit of aligning the training prior with the target task population.",
+      "authors": [
+        "Xueying Long, Che-Yu Wu, Angus Dempster, Daniel F. Schmidt, Christoph Bergmeir"
+      ],
+      "published": "2026-12-03T05:38:56Z",
+      "updated": "2026-12-03T05:38:56Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.05032",
+      "pdf_url": "https://arxiv.org/pdf/2612.05032",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.04974",
+      "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+      "abstract": "Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. From a Bayesian decision view, experience-driven forecasting seeks future trajectories with maximum posterior support given observed history. Existing Time Series Foundation Models (TSFMs), however, entangle pattern and reliability matching with local dynamics extrapolation in one high-capacity backbone, incurring heavy parameter and computational overhead. We argue that local dynamics (periodicity, damped trends, and short-term residuals) vary continuously across series and are best extrapolated on the fly from the visible lookback window, whereas reliability-matching rules based on historical backtesting and sample support transfer cleanly across domains. Following this principle, we propose Fit2Mix, concentrating all cross-source pretraining into a hierarchical matching readout of only 2,430 (2.4K) shared parameters. For each request, Fit2Mix fits complementary local operators on the visible history to roll out candidate trajectories, runs multi-origin historical backtesting inside the lookback window to extract dimensionless error and cycle-support features, infers full-horizon convex combination weights, and fuses short-term and long-history state banks within a volatility-bounded neighborhood. Across 125 tasks spanning the 28-task LTSF and 97-task cross-domain GIFT-Eval benchmarks, Fit2Mix cuts shared parameters by 3-5 orders of magnitude, uses only 57.2 MiB peak CPU memory at 66.8 ms single-request latency, outperforms lightweight pretrained models and mainstream TSFMs, and matches recent 100M-scale foundation models.",
+      "authors": [
+        "Xiang Ao, Fanda Fan and Jianfeng Zhan"
+      ],
+      "published": "2026-12-03T04:44:36Z",
+      "updated": "2026-12-03T04:44:36Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04974",
+      "pdf_url": "https://arxiv.org/pdf/2612.04974",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.04835",
+      "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+      "abstract": "Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.",
+      "authors": [
+        "Vaibhav Achar, Jathin Shettigar Nagabhushan, Abhishek Bhardwaj and Saptarshi Sengupta"
+      ],
+      "published": "2026-12-03T02:14:26Z",
+      "updated": "2026-12-03T02:14:26Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04835",
+      "pdf_url": "https://arxiv.org/pdf/2612.04835",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.04721",
+      "title": "PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection",
+      "abstract": "Time-series anomaly detection (TSAD) is typically performed without supervision in two steps: scoring, which assigns each time step an anomaly score, and thresholding, which converts the scores into binary decisions. Prior work largely focuses on scoring and leaves thresholding to ad hoc heuristics, yet no threshold can recover an anomaly that the scores rank below normal fluctuations. This raises a key question: given anomaly scores from a black-box detector, how can we jointly refine the scores and select a decision threshold without labels? To address this question, we propose PVBoost, an unsupervised, model-agnostic framework that couples score refinement, i.e., correcting the scores of a fixed detector, with threshold selection. PVBoost formulates refinement as iterative boosting and uses the variance of weak-learner predictions across iterations as a label-free indicator of abnormality, since anomalies are intrinsically harder to model. Because noise also produces such variance, PVBoost weights it by each time step's anomaly posterior, the probability of belonging to the anomalous component of a Gaussian mixture fitted to the current scores. Refined scores in turn sharpen the posteriors, forming a posterior-variance feedback loop, and the final posteriors, checked by a test of whether flagged time steps form contiguous segments, determine the threshold. We perform an extensive evaluation using 16 statistical and neural detectors on an established TSAD benchmark comprising 530 time series across nine domains. Score refinement improves average threshold-independent VUS-PR by 6.9% and 15.6% over the original scores in the univariate and multivariate settings, respectively. Coupling refinement with threshold selection yields larger relative gains in average threshold-dependent F-score of 71.9% and 132.1%, respectively, over three-sigma thresholding of the original scores.",
+      "authors": [
+        "Qinghua Liu, John Paparrizos"
+      ],
+      "published": "2026-12-02T22:58:41Z",
+      "updated": "2026-12-02T22:58:41Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04721",
+      "pdf_url": "https://arxiv.org/pdf/2612.04721",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.04611",
+      "title": "Deep Learning and Conformal Prediction for Uncertainty-Aware Solar Irradiance Forecasting in Rural Microgrids in Limpopo Province",
+      "abstract": "Reliable forecasts of solar irradiance are necessary for decision-making on backup generation and battery storage in microgrids in Limpopo Province. However, a point forecast provides little information about forecast uncertainty. A spatio-temporal deep learning architecture that combines CNN-LSTM with Split Conformal Prediction (CP) and Adaptive Conformal Inference (ACI) was developed to predict 1-hour-ahead GHI at 12 rural locations. The hourly satellite data collected from NASA POWER between 2015 and 2024 were partitioned by time series into training (2015-2022), validation/calibration (2023), and test (2024). The tuned Convolutional Neural Network-Long Short-Term Memory(CNN-LSTM) achieved a daytime MAE of 21.39 and RMSE of 36.82, outperforming most benchmarks, although XGBoost achieved a slightly lower MAE of 21.08. Calibrating day and night regimes separately brought coverage in the forecast-defined day regime close to nominal: 0.9014 (Split CP) and 0.8980 (ACI) at the 90 per cent level and 0.9496 and 0.9489 at the 95 per cent level. These findings demonstrate the potential of empirically evaluated prediction intervals for uncertainty-aware solar forecasting while emphasising the need to assess coverage across operating regimes.",
+      "authors": [
+        "Ntanganedzeni Mandiwana, Caston Sigauke, Thakhani Ravele and Jean Claude Ndogmo"
+      ],
+      "published": "2026-12-02T20:42:10Z",
+      "updated": "2026-12-02T20:42:10Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04611",
+      "pdf_url": "https://arxiv.org/pdf/2612.04611",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.04584",
+      "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
+      "abstract": "Brain activity measured with functional magnetic resonance imaging (fMRI) can be represented at multiple spatial resolutions via different brain atlases. However, machine learning models are typically designed for a single resolution and cannot process data at other resolutions. We investigate the transference of spatiotemporal coVariance neural networks (STVNNs) across multiscale blood oxygenation level--dependent (BOLD) activity. STVNNs process multivariate time series using polynomials of the spatial covariance matrix combined with temporal convolutions. Because their number of learnable parameters does not depend on the number of regions, an STVNN trained at one resolution can be applied at any other resolution without retraining. Leveraging graphon theory, we show that if the multiscale data and their covariance matrices are discretizations of a common continuous limit, the outputs of an STVNN applied at resolutions $m_1$ and $m_2$ are close, with a bound that decays as $\\mathcal{O}\\big(m_1^{-(3\\zeta/2-1)} + m_2^{-(3\\zeta/2-1)}\\big)$ for $\\zeta\\in(2/3,1]$. On resting-state fMRI from the Human Connectome Project, an STVNN trained to forecast BOLD activity at one resolution retained its performance when transferred to other resolutions, and region-level associations between forecasting error and age persisted across scales. These results motivate forecasting errors obtained from STVNNs as candidate biomarkers robust to the choice of brain atlas.",
+      "authors": [
+        "Saurabh Sihag, Andrea Cavallo, Yucheng Zhu, Elvin Isufi, Gonzalo Mateos, Alejandro Ribeiro"
+      ],
+      "published": "2026-12-02T20:06:04Z",
+      "updated": "2026-12-02T20:06:04Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.04584",
+      "pdf_url": "https://arxiv.org/pdf/2612.04584",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.03928",
+      "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+      "abstract": "Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned Reinforcement Learning), which post-trains quantile-output TSFMs directly on the costs of the decisions their forecasts induce, querying the existing decision system as a black box. To turn quantile outputs into a trainable sampling policy, we propose quantile-guided exploration (QGE): the trainable model sets where to sample, while a frozen pretrained copy sets how widely to explore on each side, yielding complete forecast paths with differentiable log densities. Across call-center staffing, cloud allocation, and generator commitment with Moirai 2.0 and Chronos-2, DARL outperforms predictive fine-tuning in all six settings, reducing decision cost by 25.8% on average relative to the pretrained model, compared with 7.0% for fine-tuning.",
+      "authors": [
+        "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li"
+      ],
+      "published": "2026-12-02T14:38:09Z",
+      "updated": "2026-12-02T14:38:09Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.03928",
+      "pdf_url": "https://arxiv.org/pdf/2612.03928",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.03658",
+      "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
+      "abstract": "Probabilistic time series forecasting, essential in domains like healthcare and neuroscience, requires models capable of capturing uncertainty and intricate temporal dependencies. While deep learning has advanced forecasting, generating calibrated probability distributions over continuous future values remains challenging. We introduce Temporal Generative Flow Networks (Temporal GFNs), adapting Generative Flow Networks (GFNs) - a powerful framework for generating compositional objects - to this sequential prediction task. GFNs learn policies to construct objects (e.g. forecast trajectories) step-by-step, sampling final objects proportionally to a reward signal. However, applying GFNs directly to continuous time series necessitates addressing their inherently discrete action spaces and ensuring differentiability. Our framework tackles this by representing time series segments as states and sequentially generating future values via quantized actions chosen by a forward policy. We introduce two key innovations: (1) An adaptive, curriculum-based quantization strategy that dynamically adjusts the number of discretization bins based on reward improvement and policy entropy, balancing precision and exploration throughout training. (2) A straight-through estimator mechanism enabling the forward policy to output both discrete (hard) samples for trajectory construction and continuous (soft) samples for stable gradient propagation. Training utilizes a trajectory balance loss objective, ensuring flow consistency, augmented by an entropy regularizer. We provide theoretical bounds on the quantization error's impact and the adaptive factor's range. We demonstrate how Temporal GFNs offer a principled way to leverage the structured generation capabilities of GFNs for probabilistic forecasting in continuous domains.",
+      "authors": [
+        "Nadhir Hassen, Zhen Zhang, Johan Verjans"
+      ],
+      "published": "2026-12-02T11:36:38Z",
+      "updated": "2026-12-02T11:36:38Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.03658",
+      "pdf_url": "https://arxiv.org/pdf/2612.03658",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.03125",
+      "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+      "abstract": "Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI$.$FORECAST) and TabFM (AI$.$PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
+      "authors": [
+        "Haoming Chen, Qiang Hao, Xi Cheng, Haiyang Qi, Jenny Ortiz, Jiashang Liu, Chaoyi Shen, Zehao Xu, Omid Fatemieh, Jing Jing Long, Yichen Zhou, Rajat Sen, Weihao Kong, Ayush Jain, Erez Louidor Ilan, Petros Mol, Abhimanyu Das, Steve Thomas, Weijie Shen"
+      ],
+      "published": "2026-12-02T04:27:16Z",
+      "updated": "2026-12-03T06:13:58Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.03125",
+      "pdf_url": "https://arxiv.org/pdf/2612.03125",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.02886",
+      "title": "Leveraging a fine-tuned time-series foundation model for respiratory signal prediction with a limited number of patients: a feasibility study",
+      "abstract": "Respiratory gating and tracking require the respiratory signal to be predicted several hundred milliseconds or more ahead. Conventional predictors must be trained from scratch on respiratory data collected at each institution, and their accuracy decreases when few patients are available. This study aimed to determine whether fine-tuning a pretrained time-series foundation model provides accurate respiratory signal prediction with a limited number of training patients. Using the public RespDB database with its official patient-separated split (215, 84, and 117 patients for training, validation, and testing), twelve prediction methods were compared at horizons of 480, 920, and 1360 ms: methods without respiratory training (including zero-shot Chronos-2), predictors trained from scratch (including LSTM, GRU, and PatchTST networks), and Chronos-2 fine-tuned on RespDB or trained from random initialization. With all 215 training patients, the fine-tuned model had the lowest root-mean-square error (RMSE) of the twelve methods (0.653, 1.246, and 1.576 mm at the three horizons), which was 30.9, 26.2, and 23.7% lower than that of the zero-shot model, 13.5, 8.7, and 6.9% lower than that of the same architecture trained from random initialization, and 5.9, 5.1, and 3.9% lower than that of the GRU. With 22 training patients, its RMSE was 13.9, 11.6, and 10.2% lower than that of the GRU trained on the same patients and corresponded to that of the GRU trained on approximately 113, 139, and 119 patients. Fine-tuning a pretrained time-series foundation model was the most accurate of the compared methods, and its advantage was largest when few training patients were available. It is therefore a practical approach to respiratory signal prediction for institutions with limited respiratory data.",
+      "authors": [
+        "Changhwan Kim, Min Cheol Han, Chae-Seon Hong, Hojin Kim, Ho Lee, Dong Wook Kim, Jin Sung Kim"
+      ],
+      "published": "2026-12-01T23:18:49Z",
+      "updated": "2026-12-01T23:18:49Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.02886",
+      "pdf_url": "https://arxiv.org/pdf/2612.02886",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.02827",
+      "title": "Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching",
+      "abstract": "Heart rate (HR) forecasting during loaded ruck marching can support anticipatory physiological monitoring. However, large-scale ruck march data collection is logistically challenging, limiting robust model development. This study investigates whether physical exercise data can serve as a transferable source domain for ruck march HR forecasting. We formulate wearable-based HR forecasting as a multivariate, multi-horizon time-series prediction problem and evaluate in-domain training, zero-shot transfer, and transfer with ruck march fine-tuning across 10-, 30-, and 60-second horizons. To distinguish cross-condition transfer from unseen-subject generalization, we also evaluate a strict subject-independent setting in which each held-out ruck-march medic is excluded from source-domain pretraining, with an additional 90-second analysis to characterize longer-horizon transfer. Under this protocol, fine-tuning reduced mean absolute error (MAE) for the long short-term memory (LSTM) model from 3.234 to 2.970 bpm at 30 seconds and from 5.700 to 5.060 bpm at 60 seconds. Extending the analysis to 90 seconds, MAE decreased from 7.736 to 6.522 bpm. Exact endpoint analysis showed the same longer-horizon pattern, with fine-tuning improving seven of eight held-out medics at 30, 60, and 90 seconds. These findings indicate that physical-exercise pretraining provides transferable information for ruck-march HR forecasting, while target-domain adaptation becomes increasingly valuable as prediction lead time increases.",
+      "authors": [
+        "Muntaqim Ahmed Raju, Ruizhe Ma, John W Ramsay, David J Cornell"
+      ],
+      "published": "2026-12-01T22:03:09Z",
+      "updated": "2026-12-01T22:03:09Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.02827",
+      "pdf_url": "https://arxiv.org/pdf/2612.02827",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.02739",
+      "title": "Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms",
+      "abstract": "Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operational pipelines routinely violate decision-time filtration measurability ($\\mathcal{F}_{s,t-h}$) during iterative or automated model search. We conduct a forensic audit and causal re-benchmarking across 14 development rounds and six ML paradigms (spatiotemporal GBDTs, simplex ensembles, automated feature-search boosters, slope-specialist stacks, hybrid state-space stacks, and graph/sequence neural networks) on a 6.8-year, 72-site, 23,589-site-week marine production panel (131,799 log records), paired with an open-source synthetic benchmark (SynthFleet-72). First, we formalize seven operational pathologies that survive chronological splitting and unit tests, revealing a two-sided audit bias: subtle measurability leaks (target-period denominator shrinkage, reactive-as-scheduled logs, legacy-feature concatenation, ex-post threshold calibration, and ongoing-episode persistence) inflate tree and ensemble scores, while silent bugs (single-step neural ODEs, unmasked inactive units, holdout scale breaks, and curriculum mismatches) starve neural baselines. Second, we introduce TEP-Audit, a four-stage verification protocol flagging 2.5% to 34.4% leaking features pre-audit and 0.0% post-fix. Third, under zero-leak rescoring on uncensored opening-stock outbreak onsets ($N=46$), spatiotemporal lag-climatology GBDT (ST-Panel-GBDT) achieves 54.3% recall at matched 5.0% false alarms vs. 32.6% for persistence (McNemar $p=0.021$, $\\mathrm{pAUC}_{[0.01,0.10]} = 0.525$ vs. $0.327$), driven by 16-week lag-climatology context, native missingness routing, and 5-20 km spatial contagion.",
+      "authors": [
+        "Frederick von R\\\"onge"
+      ],
+      "published": "2026-12-01T20:43:06Z",
+      "updated": "2026-12-01T20:43:06Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.02739",
+      "pdf_url": "https://arxiv.org/pdf/2612.02739",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.02276",
+      "title": "BlockDTW: Efficient, Parallel and Differentiable Time-Series Alignment for Neural Learning Systems",
+      "abstract": "Dynamic Time Warping (DTW) is a cornerstone technique for measuring similarity between time-series under temporal distortions, but its quadratic time and space complexity limits scalability, real-time deployment, and its use as a loss function in neural networks. Existing approximations often trade off accuracy, differentiability, or computational efficiency. We introduce BlockDTW, a block-wise, differentiable temporal-alignment loss that partitions time-series into non-overlapping segments, computes local alignments independently, and aggregates them into a global objective compatible with gradient-based optimization. By constraining the admissible warping paths to block junctions (\\emph{islands}), BlockDTW reduces complexity from $\\mathcal{O}(N^2)$ to $\\mathcal{O}(bN)$, and its parallel implementation processes blocks concurrently. We evaluate BlockDTW on three tasks: (i) similarity measurement and alignment of synthetic frequency-varying sinusoids, (ii) time-series prediction with feedforward networks on the Trace dataset and $73$ UCR Archive datasets, and (iii) training a deep model (hvEEGNet) for high-fidelity reconstruction of multichannel EEG signals. Results show that BlockDTW closely approximates SoftDTW, achieves prediction and reconstruction performance comparable to established differentiable alignment losses, and substantially reduces computational cost, with hardware-dependent speedups up to $120\\times$ in parallel-runtime benchmarks. BlockDTW is thus an efficient and scalable differentiable objective for neural models on temporally distorted sequences, with particular potential for real-time and biomedical applications.",
+      "authors": [
+        "Alberto Zancanaro, Leonardo Badia, Giulia Cisotto"
+      ],
+      "published": "2026-12-01T17:33:46Z",
+      "updated": "2026-12-01T17:33:46Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.02276",
+      "pdf_url": "https://arxiv.org/pdf/2612.02276",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.02175",
+      "title": "Invertibility aware Integration of Static and Time-series data: An application to Lake Temperature Modeling",
+      "abstract": "Accurate predictions of water temperature are the foundation for many decisions and regulations, with direct impacts on water quality, fishery yields, and power production. Building accurate broad-scale models for lake temperature prediction remains challenging in practice due to the variability in the data distribution across different lake systems monitored by static and time-series data. In this paper, to tackle the above challenges, we propose a novel machine learning based approach for integrating static and time-series data in deep recurrent models, which we call Invertibility-Aware-Long Short-Term Memory (IA-LSTM), and demonstrate its effectiveness in predicting lake temperature. Our proposed method integrates components of the Invertible Network and LSTM to better predict temperature profiles (forward modeling) and infer the static features (i.e., inverse modeling) that can eventually enhance the prediction when static variables are missing. We evaluate our method on predicting the temperature profile of 450 lakes in the Midwestern U.S. and report relative improvement of 4% to capture data heterogeneity and simultaneously outperform baseline predictions by 12% when static features are unavailable.",
+      "authors": [
+        "Kshitij Tayal, Xiaowei Jia, Rahul Ghosh, Jared Willard, Jordan Read, Vipin Kumar"
+      ],
+      "published": "2026-12-01T16:35:09Z",
+      "updated": "2026-12-01T16:35:09Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.02175",
+      "pdf_url": "https://arxiv.org/pdf/2612.02175",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01977",
+      "title": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning",
+      "abstract": "Deep learning has substantially advanced time series forecasting (TSF), yet the properties that support generalization beyond the observed training windows remain insufficiently characterized. We revisit TSF from a logic-inspired perspective and introduce a TSF Logic System that organizes forecasting hypotheses, data domains, empirical validity, and preferences over model adaptation. This formulation motivates three design properties: Syntactic Expressiveness, Empirical Validity, and Atomic Irreducibility. They respectively require a hypothesis space capable of representing accurate forecasters, a learned model that satisfies a prescribed empirical-risk criterion, and an adaptation support that avoids unnecessary trainable degrees of freedom. Based on this perspective, we propose Logic-inspired Time Series Forecasting (L-TSF), an LLM-based forecasting framework with a three-phase training procedure. L-TSF first performs full-parameter fine-tuning, then estimates the sensitivity of individual backbone parameters using Zero-out Loss Difference (ZLD), and finally retrains only the selected backbone parameters together with the input and output modules while freezing the remaining parameters. To make parameter selection scalable, we approximate the exact ablation-induced loss difference through a Taylor expansion and stabilize the resulting online estimates using an exponential moving average. Extensive experiments fully validate the effectiveness of our proposed method.",
+      "authors": [
+        "Jianqi Zhang, Xingyu Zhang, Zeen Song, Fanjiang Xu, Wenwen Qiang"
+      ],
+      "published": "2026-12-01T15:00:07Z",
+      "updated": "2026-12-01T15:00:07Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01977",
+      "pdf_url": "https://arxiv.org/pdf/2612.01977",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01811",
+      "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+      "abstract": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the best of the authors' knowledge has not been used before in this context, despite its relevance for it.",
+      "authors": [
+        "Gianluca Peri, Francesco D'Angelo, Andrea Nocentini, Pier Paolo Panti, Duccio Fanelli"
+      ],
+      "published": "2026-12-01T13:43:11Z",
+      "updated": "2026-12-03T15:07:34Z",
+      "metadata_updated": "2026-12-04T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01811",
+      "pdf_url": "https://arxiv.org/pdf/2612.01811",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01737",
+      "title": "One Forecast, One World: Adaptive Evidence Reasoning for Context-Aware Time Series Forecasting",
+      "abstract": "Time series forecasting (TSF) is fundamental to decision-making across a wide range of real-world systems. Recent large language model (LLM)-driven TSF methods increasingly augment historical signals with richer contextual information, implicitly assuming that more information improves forecasting performance. However, our empirical investigation challenges this assumption, revealing substantial instance-level predictive heterogeneity: even within the same domain, evidence needs vary across forecasting instances. Uniform information enrichment may instead introduce redundancy, interference, and error propagation. Motivated by this observation, we reformulate LLM-driven TSF as an adaptive evidence reasoning process and propose AdaCast, a state-evolving agentic forecasting framework. AdaCast constructs a hierarchical candidate evidence space covering temporal features, evolution rules, and reasoning experiences, and maintains an explicit forecasting state through an adaptive reasoning loop that diagnoses evidence gaps and determines which evidence to retrieve, filter, integrate, and verify, as well as when to stop. By preparing broadly but reasoning selectively, AdaCast adapts evidence composition and reasoning to each forecasting instance. Extensive experiments demonstrate strong performance against competitive baselines, while further analyses validate adaptive evidence selection and stopping and reveal interpretable evidence utilization patterns. These results suggest that effective context-aware forecasting requires the right evidence for each forecasting instance, rather than simply more evidence. Our code is available at https://github.com/Xiaoyu-Tao/AdaCast.",
+      "authors": [
+        "Mingyue Cheng, Xiaoyu Tao, Ze Guo, Qi Liu, Bokai Pan, Shangtong Ye, Shijin Wang, Enhong Chen"
+      ],
+      "published": "2026-12-01T13:02:45Z",
+      "updated": "2026-12-01T13:02:45Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01737",
+      "pdf_url": "https://arxiv.org/pdf/2612.01737",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01577",
+      "title": "Engression: Modeling Principles, Recent Advances, and Applications to Time Series Forecasting",
+      "abstract": "Engression is a distributional regression approach that represents a conditional distribution through a neural generator and estimates it using a strictly proper loss. A fitted model produces samples from which point predictions, quantiles, and prediction intervals can be obtained. This chapter provides a practical introduction to engression, with emphasis on model construction and applications to univariate, multivariate, and spatiotemporal time series. We explain the roles of latent noise, nonlinear transformations, and the energy loss; describe training and prediction workflows; and discuss how temporal and spatial architectures extend the original formulation. Two case studies, spanning epidemiology and air quality forecasting, illustrate these applications to time series forecasting. For weekly dengue and malaria incidence in Venezuela, engression variants achieved lower continuous ranked probability scores (CRPS) in 16 of 27 paired comparisons with models fitted using Gaussian likelihoods. For daily PM10 concentrations at 17 monitoring stations in Mumbai, the graph convolutional and spatially weighted variants achieved lower CRPS than the multivariate recurrent engression baseline in the 90-day test window.",
+      "authors": [
+        "Tanujit Chakraborty, Nilasha Majumdar, Muhsina VS, and Grace Younes"
+      ],
+      "published": "2026-12-01T11:28:39Z",
+      "updated": "2026-12-01T11:28:39Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01577",
+      "pdf_url": "https://arxiv.org/pdf/2612.01577",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01521",
+      "title": "Sequential monitoring of concept drift with neural networks",
+      "abstract": "We propose an open-ended sequential testing procedure for detecting concept drift in a time series of regressor--response pairs. We consider a nonparametric regression model $Y_t=f_t(X_t)+\\varepsilon_t$, where concept drift corresponds to a change in the regression function $f_t$. Our procedure consists of three main steps. First, a neural network estimates the baseline regression function from a historical sample, followed by updates as more data become available. Second, using the network's predictions for recent observations $(X_t,Y_t)$, we generate a stream of empirical residuals. Third, these residuals are fed into a multiscale CUSUM detector that monitors their empirical distribution function for anomalies. The resulting procedure is omnibus consistent against a change in the regression function. \\\\ Our main probabilistic results include almost-sure convergence rates for the network estimator under serial dependence and an upper-tail Gaussian approximation for the strongly weighted multiscale detector. The latter requires uniform control of the empirical residual process over an unbounded time horizon and yields asymptotic false-alarm control.",
+      "authors": [
+        "Patrick Bastian, Tim Kutta, Sophie Langer"
+      ],
+      "published": "2026-12-01T10:55:20Z",
+      "updated": "2026-12-01T10:55:20Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01521",
+      "pdf_url": "https://arxiv.org/pdf/2612.01521",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.01135",
+      "title": "Forecasting Network-Linked Functional Time Series",
+      "abstract": "Functional time series often arise in network-linked settings. A representative example is the collection of age-specific mortality curves observed over time across geographically connected regions. Each region corresponds to a node in a graph, and connections between neighboring regions represent potential dependence in the mortality patterns. We refer to collections of functional time series connected through a graph as network-linked functional time series. Existing forecasting methods, however, typically either ignore the network structure or are not designed for functional observations on a graph. To address this, we develop a graph-temporal functional additive model (GTFAM) that combines a within-node temporal component with a cross-node graph component to forecast future functional observations. Regularization encourages the two components to capture distinct predictive information. We study the finite-sample properties of the proposed estimator by establishing an estimation error bound. Under suitable assumptions, this bound decreases as the number of forecast time points increases. Simulation studies show that GTFAM improves forecasting accuracy relative to several benchmarks. In an application to Japanese prefecture-level age-specific mortality data, the model achieves competitive forecasting performance while providing an interpretable decomposition.",
+      "authors": [
+        "Wenjun Yang, Haixu Wang, Han Lin Shang, Jingjing Wu"
+      ],
+      "published": "2026-12-01T07:00:57Z",
+      "updated": "2026-12-01T07:00:57Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.01135",
+      "pdf_url": "https://arxiv.org/pdf/2612.01135",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.00963",
+      "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+      "abstract": "Industrial LLM agents are increasingly evaluated as tool-using systems, but current benchmarks underrepresent maintenance workflows where decisions require coordinated reasoning across diverse operational interfaces. We present SmartGridBench, an AssetOpsBench extension for smart-grid power transformer operations. SmartGridBench pairs a license-clean synthetic transformer fleet with 36 validated transformer-maintenance scenarios and four tool domains: IoT telemetry, fault and maintenance standards, time-series forecasting, and work orders, exposed through both direct-call and Model Context Protocol (MCP) tool surfaces. The benchmark separates two often-confounded factors in industrial-agent evaluation: protocol transport overhead and orchestration strategy. In controlled A100 runs with Llama-3.1-8B-Instruct, we evaluate direct Agent-as-Tool, MCP Agent-as-Tool, optimized MCP transport, Plan-Execute, Verified Plan-Execute, Self-Ask, optimized-serving follow-ons, and mitigation ablations over repeated judged trials. The current evidence floor contains 2,420 judged trajectories across 37 row groups, including a 31-scenario core matrix and hosted-70B top-ups. The resulting matrix shows that MCP standardization adds measurable latency without a corresponding quality gain, that PE-family orchestration raises judged quality at higher latency, and that Self-Ask and optimized transport are not uniformly positive. A mitigation ladder over evidence guard, repair, and fault-risk adjudication makes failure accounting more auditable: repair is the narrowest positive intervention, while guard and adjudication often expose quality-completion trade-offs rather than improving pass rate. SmartGridBench contributes a reusable industrial benchmark resource and an auditable systems study of protocol and orchestration choices in tool-using agents.",
+      "authors": [
+        "Wei Alexander Xin, Akshat Bhandari, Aaron Fan, Tanisha Rathod"
+      ],
+      "published": "2026-12-01T04:52:42Z",
+      "updated": "2026-12-01T04:52:42Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00963",
+      "pdf_url": "https://arxiv.org/pdf/2612.00963",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.00890",
+      "title": "TimeCanary: Randomized Training Data Attribution for Time Series Foundation Models",
+      "abstract": "Time series foundation models reuse large data collections, making the provenance of their forecasting ability increasingly difficult to assess. For data owners, accurate forecasts alone provide little evidence that a model learned from their released series. We introduce TimeCanary, a framework that randomly assigns secret marks before data release and tests whether training produces a preference for the assigned marks. A paired training design removes additive differences in mark difficulty shared across models, while diagnostic checks distinguish an attribution result from an unexplained score advantage. Controlled continued-pretraining experiments demonstrate key-specific attribution across forecasting architectures and reveal its dependence on training exposure, reference matching, and forecasting cost. These findings make training-data provenance experimentally testable alongside forecasting performance.",
+      "authors": [
+        "Weijia Han, Lisha Qu, Zhixu Du, Hai Helen Li, Yiran Chen"
+      ],
+      "published": "2026-12-01T04:06:34Z",
+      "updated": "2026-12-01T04:06:34Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00890",
+      "pdf_url": "https://arxiv.org/pdf/2612.00890",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.00328",
+      "title": "HydroFM: Toward a Hydrological Foundation Model through Process-Informed Adaptation",
+      "abstract": "Reliable streamflow prediction across diverse watersheds requires models that can generalize beyond the hydrological conditions represented in observational training data. Although time-series foundation models offer broadly pretrained temporal representations, their effective adaptation to hydrological prediction and generalization beyond observed basins remain open challenges. We present HydroFM, a step toward a hydrological foundation model that combines general-purpose temporal pretraining, hydrology-specific architectural adaptation, and process-informed training. Training combines uncalibrated SWAT+ simulations from 56,011 watersheds across the CONUS alongside streamflow observations from 590 CAMELS basins, gradually shifting toward observed data. We evaluate 14-day probabilistic streamflow forecasts on temporally held-out observations and 1,788 unseen basins. HydroFM performs comparably to a task-specific encoder-decoder LSTM on the temporal holdout but achieves much higher skill at the unseen gauges. At day 14, median Nash-Sutcliffe efficiency is 0.713, compared with 0.599 for fine-tuned Chronos-2 and 0.364 for the LSTM. HydroFM also improves probabilistic scores relative to fine-tuned Chronos-2, although prediction intervals under-cover. Within a fixed training-window budget, simulations improve performance beyond the observational training basins while leaving temporal-holdout performance largely unchanged. Gains are largest in small basins and those most similar to the training set at day 1, but shift toward large, strongly regulated, and more novel basins at longer leads. These findings support process-informed adaptation as an important step toward hydrological foundation models.",
+      "authors": [
+        "Yutong Bi, Xiaofeng Liu, Yuan Yang, Carson Dudley, Reiden Magdaleno, William S. Currie, Samet Oymak"
+      ],
+      "published": "2026-11-30T20:37:19Z",
+      "updated": "2026-11-30T20:37:19Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00328",
+      "pdf_url": "https://arxiv.org/pdf/2612.00328",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
       "id": "2611.41767",
       "title": "Tensor network structured neural networks",
       "abstract": "We construct neural networks that learn maps between tensor networks on general graphs, and demonstrate scalable, accurate, and efficient prediction in the tensor train (TT) setting. Each layer updates the tensor cores through learned contractions and nonlinear maps, and the resulting cores form the next hidden state. Tensor network interaction networks (TNIN) combine local core interactions with tensor core attention (t-attention) to connect distant cores. In high-dimensional operator learning tests, an instantiation called the tensor train interaction network (TTIN) achieves mean relative test errors of $0.077\\%$ for 36-dimensional Hamilton-Jacobi-Bellman (HJB) evolution, and $0.1555\\%$ for 100-spin Glauber probability evolution. For the 256-spin Ising chain, density matrix renormalization group (DMRG) initialized by TTIN and followed by even-parity projection reaches $99.50\\%$ mean test fidelity. At comparable accuracy, TTIN-based pipelines have significantly lower end-to-end latency than numerical solvers for HJB, Ising, and Glauber. For example, for 256-spin Ising at batch size 32, the TTIN-initialized pipeline achieves a $185\\times$ speedup over a product state counterpart. We also present a tensor train CNN (TT-CNN) as another instantiation of our framework. On a benchmark for cross-subject activity recognition from multichannel time series data, TT-CNN achieves state-of-the-art mean test accuracy under source-domain validation, surpassing a comparably sized traditional CNN by 7.53 percentage points.",
@@ -33,6 +580,24 @@
       "first_seen": "2026-12-01T19:19:51.476271Z",
       "topics": [
         "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.00100",
+      "title": "Conditional Projective Scenario Systems for Long-Horizon Joint Forecasting",
+      "abstract": "Modern time-series foundation models (TSFMs) can estimate value distributions at individual future time steps, but these marginals do not specify which values are likely to occur together. This matters for quantities such as the future maximum, maximum one-step change, or time spent above a threshold, which depend on the complete forecast trajectory. In this study, we introduce the Conditional Projective Scenario System (CPSS), which transforms marginal forecasts from a frozen TSFM (TimesFM-2.5) into 64 weighted complete trajectories. CPSS first represents broad future alternatives and then introduces finer variations while preserving exact shared prefixes within each terminal forecast. When the forecast is truncated, identical prefixes merge and their probabilities are summed. Across eight datasets, CPSS achieves increasing gains over a closely matched 64-trajectory baseline as the forecast horizon grows. On a separate 12-domain, 128-step benchmark, CPSS reduces complete-trajectory error by 6.80% and error on path-dependent quantities by 16.80%. Additional matched experiments isolate a positive contribution from nested sharing, while exact prefix aggregation reduces scoring memory. Together, these results support CPSS as a compact representation for long-horizon joint and path-dependent forecasting.",
+      "authors": [
+        "Anurup Naskar, Pritthijit Nath, Paramita Koley, Niloy Ganguly"
+      ],
+      "published": "2026-11-30T16:51:49Z",
+      "updated": "2026-11-30T16:51:49Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.00100",
+      "pdf_url": "https://arxiv.org/pdf/2612.00100",
+      "first_seen": "2026-12-04T09:41:55.624395Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
       ]
     },
     {
@@ -165,8 +730,8 @@
         "Yicheng Lu, Shihao Tu, Wenyue Ding, Qingkai Ren, Yujun Chen, Yin Zhang, Yang Yang"
       ],
       "published": "2026-11-29T15:46:51Z",
-      "updated": "2026-11-29T15:46:51Z",
-      "metadata_updated": "2026-12-01T00:00:00Z",
+      "updated": "2026-12-01T07:59:39Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.39783",
       "pdf_url": "https://arxiv.org/pdf/2611.39783",
       "first_seen": "2026-12-01T19:19:51.476271Z",
@@ -496,8 +1061,8 @@
         "Alex L\\'opez-Cifuentes, Laura Mart\\'inez-Ferrer, Juan Ignacio Bravo P\\'erez-Villar (Xoople)"
       ],
       "published": "2026-11-25T12:03:40Z",
-      "updated": "2026-11-25T12:03:40Z",
-      "metadata_updated": "2026-11-26T00:00:00Z",
+      "updated": "2026-12-02T16:34:35Z",
+      "metadata_updated": "2026-12-03T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.34240",
       "pdf_url": "https://arxiv.org/pdf/2611.34240",
       "first_seen": "2026-11-26T08:21:08.676679Z",
@@ -5450,13 +6015,13 @@
     {
       "id": "2610.16652",
       "title": "IND-Eval: Aligning Evaluation and Simulation for Industrial Time Series Foundation Models",
-      "abstract": "We introduce IND-Eval, a public benchmark that organizes industrial time series across domains into source-specific forecasting tasks. Relative to established benchmarks such as GIFT-Eval, it emphasizes finer sampling resolutions and a greater prevalence of multivariate forecasting. Evaluating Chronos-2, TiRex-2, and TimesFM-3, we find that TimesFM-3 achieves the lowest source-balanced aggregate nMASE and nCRPS and leads seven of nine sources under each metric; source-specific exceptions reinforce the need for domain-representative evaluation for model selection. These findings also motivate improving domain alignment during pretraining, where real industrial data are often too scarce to close domain-specific gaps directly; we therefore investigate whether a domain's statistical structure can guide simulator design. In a case study on two offshore well-monitoring regimes, we improve a general simulator's coverage using an oscillator-augmented simulation pipeline. This lowers forecasting error in the target domain but reduces performance on the subset of GIFT-Eval with natively univariate targets. A 50/50 mixture of the general and augmented simulation recipes achieves the lowest error among the three training recipes for all four event-metric pairs in the case study while recovering most of the lost GIFT-Eval performance. Together, these results illustrate how domain-representative evaluation can guide model selection and the composition of simulated data while revealing a trade-off between specialization and generality.",
+      "abstract": "We introduce IND-Eval, a public benchmark that organizes industrial time series across domains into source-specific forecasting tasks. Relative to established benchmarks such as GIFT-Eval, it emphasizes finer sampling resolutions and a greater prevalence of multivariate forecasting. Evaluating Chronos-2, TiRex-2, and TimesFM-3, we find that TimesFM-3 achieves the lowest source-balanced aggregate nMASE and nCRPS and leads seven of nine sources under each metric; source-specific exceptions reinforce the need for domain-representative evaluation for model selection. These findings also motivate improving domain alignment during pretraining, where real industrial data are often too scarce to close domain-specific gaps directly; we therefore investigate whether a domain's statistical structure can guide simulator design. In a case study on two offshore well-monitoring regimes, we improve a general simulator's coverage using an oscillator-augmented simulation pipeline. This lowers forecasting error in the target domain but reduces performance on the subset of GIFT-Eval with natively univariate targets. A 50/50 mixture of the general and augmented simulation recipes achieves the lowest error among the three training recipes for all four event-metric pairs in the case study while recovering most of the lost GIFT-Eval performance. These results show how domain-representative evaluation can guide model selection and simulator composition while revealing a trade-off between specialization and generality.",
       "authors": [
         "Vebj{\\o}rn Haugland (1), Pavel Gulin (1), David Foss (1), Peet Cremer (1), Erlend Aune (1), Simone Casolo (1), Andreas Solbr{\\aa} (1), and Milad Mobarhan (1) ((1) Cognite)"
       ],
       "published": "2026-10-12T12:08:33Z",
-      "updated": "2026-10-12T12:08:33Z",
-      "metadata_updated": "2026-10-14T00:00:00Z",
+      "updated": "2026-12-01T09:21:22Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.16652",
       "pdf_url": "https://arxiv.org/pdf/2610.16652",
       "first_seen": "2026-10-15T04:41:48.057003Z",
@@ -8822,7 +9387,7 @@
       ],
       "published": "2026-09-23T18:50:20Z",
       "updated": "2026-09-23T18:50:20Z",
-      "metadata_updated": "2026-09-25T00:00:00Z",
+      "metadata_updated": "2026-12-02T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.28712",
       "pdf_url": "https://arxiv.org/pdf/2609.28712",
       "first_seen": "2026-09-25T18:38:05.349172Z",
@@ -14032,23 +14597,41 @@
       ]
     }
   ],
-  "last_success": "2026-12-01T19:19:51.476271Z",
-  "last_attempt": "2026-12-01T19:19:51.476271Z",
+  "last_success": "2026-12-04T09:41:55.624395Z",
+  "last_attempt": "2026-12-04T09:41:55.624395Z",
   "last_new_ids": [
-    "2611.38847",
-    "2611.39203",
-    "2611.39396",
-    "2611.39397",
-    "2611.39783",
-    "2611.40217",
-    "2611.40260",
-    "2611.40616",
-    "2611.40960",
-    "2611.41148",
-    "2611.41214",
-    "2611.41588",
-    "2611.41639",
-    "2611.41767"
+    "2612.00100",
+    "2612.00328",
+    "2612.00890",
+    "2612.00963",
+    "2612.01135",
+    "2612.01521",
+    "2612.01577",
+    "2612.01737",
+    "2612.01811",
+    "2612.01977",
+    "2612.02175",
+    "2612.02276",
+    "2612.02739",
+    "2612.02827",
+    "2612.02886",
+    "2612.03125",
+    "2612.03658",
+    "2612.03928",
+    "2612.04584",
+    "2612.04611",
+    "2612.04721",
+    "2612.04835",
+    "2612.04974",
+    "2612.05032",
+    "2612.05039",
+    "2612.05082",
+    "2612.05159",
+    "2612.05195",
+    "2612.05442",
+    "2612.05476",
+    "2612.05503",
+    "2612.06191"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -14056,8 +14639,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 9,
-    "records": 10890,
+    "pages": 17,
+    "records": 20950,
     "duplicates": 0
   }
 }
