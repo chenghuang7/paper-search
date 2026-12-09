@@ -2,6 +2,148 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.13610",
+      "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+      "abstract": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. Notably, it remains robust to missing observations and irrelevant covariates at inference time, making it particularly suitable for real-world forecasting scenarios. (ii) It also establishes a new state of the art in zero-shot imputation. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost.",
+      "authors": [
+        "Etienne Le Naour, Tahar Nabil, Nicolas Vautier"
+      ],
+      "published": "2026-12-08T18:02:52Z",
+      "updated": "2026-12-08T18:02:52Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.13610",
+      "pdf_url": "https://arxiv.org/pdf/2612.13610",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.13597",
+      "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+      "abstract": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another. As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series. A decoder predicts contiguous spans of withheld values, so a single training series supplies prediction targets at several forecast origins and lead times. A separately trained adapter lets TimeH2O use covariates known over the forecast horizon. As of October 2026, TimeH2O-v1 ranks first on the official fev-bench leaderboard, with a skill score of 50.83% and a win rate of 91.9%. A synthetic-only variant reaches 49.79% skill. On GIFT-Eval, TimeH2O-v1 achieves the lowest relative MASE (0.654) and CRPS (0.441) among zero-shot foundation models.",
+      "authors": [
+        "Branden Murray, Brendan Artley, Fatih Ozturk, Laura Fink, Mark Landry, Mathias M\\\"uller, Olivier Grellier, Pascal Pfeiffer, Sri Satish Ambati"
+      ],
+      "published": "2026-12-08T17:57:48Z",
+      "updated": "2026-12-08T17:57:48Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.13597",
+      "pdf_url": "https://arxiv.org/pdf/2612.13597",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.13503",
+      "title": "CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting",
+      "abstract": "In irregularly sampled multivariate time series, closely spaced measurements can reveal a variable's current level while leaving its rate of change uncertain. We propose Channel-Independent Encoding and Support-Aware Channel Mixing (CISMix), a forecasting model that uses observation times to decide what to share across variables. CISMix first encodes each variable independently and then refines its estimates using information from other variables. The trend branch fits local linear trends at multiple time scales. From the spacing and number of observations, it assesses how well each fit determines the current level and slope. A variable can thus share a reliable level estimate while drawing on other variables to refine its slope. The detail branch summarizes local fluctuations around learned time points and gives more weight to summaries from variables with more observations near those points. At each requested future time, CISMix combines the two branches' predictions using a weight learned for each variable. CISMix achieves the lowest reported mean squared error and mean absolute error among 14 methods on all four benchmarks.",
+      "authors": [
+        "Shusen Ma, Yingjie Shen, Haizhou Liang and Yun-Bo Zhao"
+      ],
+      "published": "2026-12-08T16:59:28Z",
+      "updated": "2026-12-08T16:59:28Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.13503",
+      "pdf_url": "https://arxiv.org/pdf/2612.13503",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.13050",
+      "title": "Comparing mode excitation predictions with observed distributions of $\\beta$ Cep and SPB pulsations from Gaia Data Release 4",
+      "abstract": "$\\beta$ Cep and SPB are O- and B-type main sequence pulsating stars that can show nonradial pulsations. These pulsating stars occur at fixed positions in the HRD, where the opacity mechanism drives some of their periodic oscillation modes. We aim to compare large observed populations of $\\beta$ Cep and SPB stars discovered from Gaia Data Release (DR) 4 and further analysed from TESS photometry with theoretical distributions of oscillation modes deduced from mode excitation theory. We investigate the $\\beta$ Cep and SPB populations in the colour-magnitude diagram (CMD) and compare them with theoretically predicted distributions based on the initial mass function and evolutionary stages, accounting for selection biases on distance and brightness of the observed sample stars. The calculated instability strips capture 81% of the $\\beta$ Cep and 89% of the SPB stars in our selected samples. The non-uniform observed distributions of the pulsators across the strips in the CMD cannot be reproduced from the considered theoretical model by incorporating a Salpeter initial mass function and evolutionary time scales, even when correcting for selection biases on brightness and spatial distribution of stars. Our models qualitatively reproduce the dominant mode distribution deduced from Gaia DR 4 for the observed samples of $\\beta$ Cep and SPB stars. Our study provides observational evidence that the mode excitation density across the strips can be finetuned from the observations. This paper shows the potential of using sparse Gaia DR4 time-series and colour data for large populations of nonradial pulsators to improve mode excitation calculations. As the observational samples grow, we can better exploit the detailed properties of $\\beta$ Cep and SPB populations in the Galaxy to probe the input physics of their stellar models.",
+      "authors": [
+        "Jelle Vandersnickt, Joris De Ridder, Lo\\\"ic Fellay, Conny Aerts, Pablo Huijse, Noi Shitrit, Mathijs Vanrespaille, Soetkin De Smedt"
+      ],
+      "published": "2026-12-08T12:18:49Z",
+      "updated": "2026-12-08T12:18:49Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.13050",
+      "pdf_url": "https://arxiv.org/pdf/2612.13050",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.13030",
+      "title": "Native Sparse Time Attention for High-Dimensional Multivariate Forecasting",
+      "abstract": "Scaling attention-based forecasting models to high-dimensional multivariate time series often comes at the cost of cross-channel interactions. Many existing efficient architectures avoid the quadratic cost of dense attention by restricting communication to compressed representations or removing multivariate interactions altogether. We introduce Native Sparse Time Attention, which enables fine-grained interactions while scaling linearly in the number of channels for fixed sparsity budgets. This efficiency exposes a tunable accuracy-compute frontier and enables longer contexts, which can improve forecasting performance under memory constraints.",
+      "authors": [
+        "Balthazar Courvoisier, Tristan Cazenave"
+      ],
+      "published": "2026-12-08T12:03:01Z",
+      "updated": "2026-12-08T12:03:01Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.13030",
+      "pdf_url": "https://arxiv.org/pdf/2612.13030",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.12700",
+      "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+      "abstract": "Existing model merging studies have focused primarily on image and text tasks, while their applicability to time series forecasting remains underexplored. We show that, unlike image or text samples that are typically treated as discrete instances, time series are locally continuous windows whose temporal patterns vary substantially within the same dataset and overlap across datasets, causing existing model merging methods to struggle with window-level adaptation and cross-expert knowledge integration.Motivated by this observation, we propose TS-Merging, a temporal feature-aware dynamic model merging method. TS-Merging employs a lightweight router to infer how different experts would contribute to each input window based on its local temporal features and dynamically integrates their complementary knowledge. To improve efficiency, it further exploits the continuity of adjacent windows through batch-level routing and combines conflict-aware balanced sparsification with incremental updates to reduce parameter conflicts, memory usage, and model reconstruction overhead. Extensive experiments across diverse settings show that TS-Merging consistently outperforms recent state-of-the-art model merging methods and even surpasses independently finetuned experts in several settings.For example, on Moirai with prediction length 96, it outperforms the finetuned experts, reducing normalized MASE, MAE, and WQL by 7.8%, 6.9%, and 10.7%, respectively. These results demonstrate that TS-Merging provides an effective solution to model merging in time series forecasting.",
+      "authors": [
+        "Yuchen Liu, Binhang Qi, Hailong Sun"
+      ],
+      "published": "2026-12-08T08:08:57Z",
+      "updated": "2026-12-08T08:08:57Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.12700",
+      "pdf_url": "https://arxiv.org/pdf/2612.12700",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.12285",
+      "title": "TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting",
+      "abstract": "Large language models have learned broad knowledge and transferable sequence representations through large-scale pretraining. This creates new opportunities for long-term time series forecasting. However, existing methods often use fixed tokenization schemes. These schemes impose rigid temporal groupings and may separate related observations. Directly projecting numerical values into the model space also provides only a weak connection to the lexical structures learned during pretraining. As a result, the semantic priors of the LLM are not fully utilized. We propose TempoSteer, a unified framework for learning both temporal composition and lexical-space guidance. Its Learnable Temporal Interface softly composes observations into compact temporal tokens. It also synthesizes future values from the LLM hidden states. Temporal Lexical Direction Steering extracts compact temporal signatures and maps them to contrastive lexical directions. The resulting instance-specific steering captures directional change, variability, periodicity, and irregularity. Experiments on eight real-world benchmarks show that TempoSteer achieves state-of-the-art overall forecasting performance. Zero-shot evaluations further demonstrate strong cross-dataset transferability.",
+      "authors": [
+        "Zihao Tan, Sijin Yu, Yaodong Wang, Xin Zhang"
+      ],
+      "published": "2026-12-08T01:17:58Z",
+      "updated": "2026-12-08T01:17:58Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.12285",
+      "pdf_url": "https://arxiv.org/pdf/2612.12285",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.12236",
+      "title": "Predicting solar cycles with a parametric time series model",
+      "abstract": "The objective of this paper is to reproduce and predict the series of solar cycle amplitudes by a simple time series model that takes into account the variable time scale of the Gleissberg oscillation and the absence of clear evidence for odd-even alternation prior to Solar Cycle 9 (SC9). It is demonstrated that the Gleissberg oscillation can be quite satisfactorily modelled as a sinusoidal variation of constant amplitude with a period increasing linearly with time. Subtracting this model from the actual cycle amplitudes, a clear even-odd alternating pattern is discerned in the time series of the residuals since SC9. For this period of time, the mean value of the residuals for odd-numbered cycles is shown to exceed the value for even-numbered cycles by more than 4{\\sigma}, providing the clearest evidence yet for a persistent odd--even--odd alternation in cycle amplitudes. Random deviations from these means are less than half the standard deviation of the raw cycle amplitude time series for the same period, which allows to use these regularities for solar cycle prediction with substantially better confidence than the simple climatological average. Predicted cycle amplitudes are found to be robust against the addition or omission of some data points from the input set and the method correctly hindcasts SC23 and SC24. The potential physical background of the regularities is also discussed. Our predictions for the amplitudes of SC25, SC26 and SC27 ar $155.8 \\pm 20.7$, $96.9 \\pm 25.1$ and $140.8 \\pm 20.7$, respectively. This would suggest that SC26 will be even lower than SC24 was, making it the weakest cycle since the Dalton Minimum.",
+      "authors": [
+        "Kristof Petrovay"
+      ],
+      "published": "2026-12-08T00:18:16Z",
+      "updated": "2026-12-08T00:18:16Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.12236",
+      "pdf_url": "https://arxiv.org/pdf/2612.12236",
+      "first_seen": "2026-12-09T21:03:27.701215Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.11664",
       "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
       "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
@@ -418,8 +560,8 @@
         "Longjun Qian, Yulong Wang, Danda Pani Paudel, Kai Wang"
       ],
       "published": "2026-12-04T14:45:12Z",
-      "updated": "2026-12-04T14:45:12Z",
-      "metadata_updated": "2026-12-07T00:00:00Z",
+      "updated": "2026-12-08T07:48:00Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.07577",
       "pdf_url": "https://arxiv.org/pdf/2612.07577",
       "first_seen": "2026-12-08T08:13:07.886206Z",
@@ -2671,8 +2813,8 @@
         "Aaron Loh and J.D. Mireles James"
       ],
       "published": "2026-11-12T12:23:18Z",
-      "updated": "2026-11-12T12:23:18Z",
-      "metadata_updated": "2026-11-13T00:00:00Z",
+      "updated": "2026-12-07T19:01:28Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.16706",
       "pdf_url": "https://arxiv.org/pdf/2611.16706",
       "first_seen": "2026-11-13T22:39:02.362070Z",
@@ -6458,20 +6600,19 @@
     {
       "id": "2610.17794",
       "title": "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation",
-      "abstract": "Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, external conditions, and expert expectations. However, reliable evaluation remains difficult: existing benchmarks often have limited domain coverage, lack standardized history-future splits, or provide text that is not guaranteed to inform the future. We introduce GIFT-Eval-CTX, a benchmark that isolates whether forecasting methods can translate verified future information into accurate numerical trajectories. Built upon GIFT-Eval, GIFT-Eval-CTX contains 10,000 instances across 20 datasets. Each instance provides structured effects derived from the realized future: Macro effects describe horizon-wide behavior, while Micro effects specify localized changes. We construct these annotations with an agentic pipeline combining LLM-based discovery and deterministic code validation. We benchmark TSFMs, frontier LLMs, and tool-using agentic systems. The results show that structured effects reduce aggregate relative MASE by 40.7% for GPT-5.6 Sol and 29.6% for Claude Opus 4.8 relative to history-only prompting. The evaluated MoiraiAgent system achieves the best overall result. We further analyze the contributions of structured effects and agentic systems to performance, and identify opportunities for future research.",
+      "abstract": "Contextual forecasting seeks to improve time series forecasting by incorporating forward-looking information, such as planned events, external conditions, and expert expectations. However, reliable evaluation remains difficult: existing benchmarks often have limited domain coverage, lack standardized history--future splits, or provide text that is not guaranteed to inform the future. We introduce GIFT-Eval-CTX, a benchmark that isolates whether forecasting methods can translate verified future information into accurate numerical trajectories. Built upon GIFT-Eval, GIFT-Eval-CTX contains 10,000 instances across 20 datasets. Each instance provides structured effects derived from the realized future: Macro effects describe horizon-wide behavior, while Micro effects specify localized changes. These annotations are constructed using an agentic pipeline combining LLM-based discovery and deterministic code validation. In the experiments, we benchmark three forecasting methods: TSFMs, frontier LLMs, and agentic systems. We also conduct an extensive analysis of the contributions of structured effects and agentic systems to performance and identify opportunities for future research.",
       "authors": [
         "Xu Liu, Hanshu Yan, Taha Aksu, Quang Pham, Zhongzheng Qiao, Jun Hao Liew, Silvio Savarese, Doyen Sahoo, Junnan Li"
       ],
       "published": "2026-10-13T06:21:50Z",
-      "updated": "2026-10-13T06:21:50Z",
-      "metadata_updated": "2026-10-14T00:00:00Z",
+      "updated": "2026-12-08T14:18:39Z",
+      "metadata_updated": "2026-12-09T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.17794",
       "pdf_url": "https://arxiv.org/pdf/2610.17794",
       "first_seen": "2026-10-15T04:41:48.057003Z",
       "topics": [
         "time-series-forecasting",
-        "time-series-foundation-models",
-        "time-series-foundation-model-enhancement"
+        "time-series-foundation-models"
       ]
     },
     {
@@ -15144,17 +15285,26 @@
       ]
     }
   ],
-  "last_success": "2026-12-08T20:29:28.144127Z",
-  "last_attempt": "2026-12-08T20:29:28.144127Z",
-  "last_new_ids": [],
+  "last_success": "2026-12-09T21:03:27.701215Z",
+  "last_attempt": "2026-12-09T21:03:27.701215Z",
+  "last_new_ids": [
+    "2612.12236",
+    "2612.12285",
+    "2612.12700",
+    "2612.13030",
+    "2612.13050",
+    "2612.13503",
+    "2612.13597",
+    "2612.13610"
+  ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
   "error_detail": null,
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 7,
-    "records": 8876,
+    "pages": 10,
+    "records": 12048,
     "duplicates": 0
   }
 }
