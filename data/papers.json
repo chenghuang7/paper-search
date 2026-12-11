@@ -15525,32 +15525,17 @@
       ]
     }
   ],
-  "last_success": "2026-12-11T03:30:32.071268Z",
-  "last_attempt": "2026-12-11T03:30:32.071268Z",
-  "last_new_ids": [
-    "2612.14033",
-    "2612.14203",
-    "2612.14237",
-    "2612.14283",
-    "2612.14486",
-    "2612.14919",
-    "2612.15218",
-    "2612.15267",
-    "2612.15806",
-    "2612.16007",
-    "2612.16283",
-    "2612.16803",
-    "2612.16959",
-    "2612.16975"
-  ],
+  "last_success": "2026-12-11T20:55:36.566666Z",
+  "last_attempt": "2026-12-11T20:55:36.566666Z",
+  "last_new_ids": [],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
   "error_detail": null,
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 12,
-    "records": 14780,
-    "duplicates": 2
+    "pages": 5,
+    "records": 6005,
+    "duplicates": 0
   }
 }
