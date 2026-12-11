@@ -2,6 +2,250 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.16975",
+      "title": "Universal physical reservoir computing with dipole-coupled nanoscale magnets",
+      "abstract": "Physical reservoir computing (PRC) utilizes a physical system to perform computation and can be efficiently used in edge devices due to their non-linear and complex dynamics. In this work, an irregular array of shape-anisotropic dipole-coupled planar nanomagnets is used to perform complex tasks efficiently. The input nanomagnet is driven by the input data for a specific task encoded by its anisotropy and controls its magnetization dynamics. The input nanomagnet is proximal to other nanoscale magnets and therefore couples to them through a strong dipole-interaction. Overall, the magnetization dynamics of this system provides nonlinearity, temporal delay, and facilitates higher-dimensional transformations of the input signals. To evaluate the computational capabilities in dynamical systems, we performed nonlinear autoregressive moving average (NARMA) and Lorenz attractor time series tasks with high accuracy. We also show a pattern recognition task with 5 math symbols with accuracy better than 90% illustrating that the same nanomagnet based reservoir is capable of multiple prediction and classification tasks. The ease of design, fabrication, and simplicity of operation presented by this device gives the potential to be implemented readily in edge computing devices, while its versatility in performing different predication and classifications tasks demonstrates its universality in applications by just retraining the output layer with linear regression. Furthermore, we show that defects do not significantly degrade the performance of the reservoir. This establishes the feasibility of practical nanomagnetic reservoirs for a wide range of edge applications",
+      "authors": [
+        "Md Fahim F Chowdhury, Prosenjit Das, Md Mahadi Rajib, Jayasimha Atulasimha"
+      ],
+      "published": "2026-12-10T15:53:40Z",
+      "updated": "2026-12-10T15:53:40Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.16975",
+      "pdf_url": "https://arxiv.org/pdf/2612.16975",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.16959",
+      "title": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
+      "abstract": "Early warning of harvest failure is central to famine prevention, but the official subnational yield estimates that anchor food-security monitoring in Sub-Saharan Africa are short, irregular, and noisy, and the agencies that most need forecasts can least afford to build them. Time-series foundation models (TSFMs) promise forecasting without model fitting: a frozen pretrained checkpoint, run on a CPU. We present, to our knowledge, the first zero-shot evaluation of TSFMs on such data: 1,104 maize, sorghum, and millet yield series from 15 countries (HarvestStat-Africa), under a leakage-free rolling-origin protocol (4,152 one-step forecasts, 2019-2024) comparing ten checkpoints from four families against local, global, tabular, and climatological baselines. Three TSFM families lead every time-series baseline on typical error for every crop (relative MAE 0.658-0.664 vs. 0.679), a 2-3% margin that is suggestive rather than decisive and does not extend to RMSE, which ties or trails the best baseline (0.42 vs. 0.42 t/ha for maize, 0.35 vs. 0.34 for sorghum, 0.37 vs. 0.35 for millet). TabPFN on lag features matches them (0.664): the gain comes from pretrained priors, and the TSFM interface removes the feature pipeline. A lightly fine-tuned 48M checkpoint is the best history-only model (relative MAE 0.653, RMSE 0.38 t/ha), and among units that keep reporting, the 205M model best ranks bottom-quintile harvests (AUROC 0.742). The advantage holds only one year ahead; once within-season satellite covariates exist, TabPFN with them is best overall (0.632), while zero-shot covariate conditioning fails. For pre-season risk profiling, a frozen or lightly fine-tuned checkpoint is a defensible default for a small team.",
+      "authors": [
+        "Abdoul Aziz Bonkoungou, Abdoul Kader Kabor\\'e, Jacques Klein, Tegawend\\'e F. Bissyand\\'e"
+      ],
+      "published": "2026-12-10T15:44:37Z",
+      "updated": "2026-12-10T15:44:37Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.16959",
+      "pdf_url": "https://arxiv.org/pdf/2612.16959",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.16803",
+      "title": "VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation",
+      "abstract": "Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers raises privacy concerns. Prior art enables clients to work around by sharing latent embeddings instead. But such methods are inapplicable to conditional tasks such as imputation and forecasting, since the constraints are specified in the client's data space, which is inaccessible to the server. We propose VIGIL, a novel framework that enables privacy-preserving time-series diffusion by conditioning entirely in the latent space, with no observable time-series values leaving the client's premises. VIGIL has three phases: (1) latent anchor optimisation finds a plausible latent reference consistent with the observed data; (2) the anchor confidence map identifies the anchor positions corresponding to observed and missing positions in the data space; and (3) latent-guided sampling uses the anchor and the confidence map to steer generation towards the constraints induced by the observed values. Results on five datasets spanning window lengths from 64 to 168 time steps demonstrate that VIGIL matches the performance of approaches that directly operate on raw data. Despite guiding in the latent space, VIGIL even improves on its data-space counterpart's similarity scores by 1.3% on average across 20 evaluation settings. Code available at https://github.com/ioantreas/VIGIL.",
+      "authors": [
+        "Antreas Ioannou, Aditya Shankar, Roberto Gheda, Lydia Chen"
+      ],
+      "published": "2026-12-10T14:04:06Z",
+      "updated": "2026-12-10T14:04:06Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.16803",
+      "pdf_url": "https://arxiv.org/pdf/2612.16803",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.16283",
+      "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+      "abstract": "Many anomaly detectors judge a reading against the same entity's recent history. When a fault persists, that history fills with the fault and the contrast disappears. We measured this reference contamination in a service that ranks household water meters for inspection in Anyang, South Korea. Of the 4,722 meters flagged by our night-flow rules, 82.3% already showed a standing condition. In a controlled experiment, injecting a standing leak into 12.5% of the per-meter forecaster's history drove its area under the receiver operating characteristic curve (AUROC) to 0.274, below chance. At 25% contamination it scored 0.500. A rule that compares persistent night flow among similar meters reached 0.956 AUROC on injected standing conditions. On injected new faults, a supervised classifier outperformed the per-meter forecaster by 0.098 AUROC. On 515 labeled public series, a level score referenced to a clean prefix outperformed a normalized residual in the longest-duration band. We added a persistent night-flow ranking alongside the combined inspection ranking. Only 17 meters appeared in both top-100 lists. In an exploratory comparison with later meter replacements, the night-flow and combined rankings had hazard ratios of 1.79 and 1.68, respectively.",
+      "authors": [
+        "Ebenezer Tarubinga, Young-Shin Kim, Blessing James Siwonde"
+      ],
+      "published": "2026-12-10T07:46:54Z",
+      "updated": "2026-12-10T07:46:54Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.16283",
+      "pdf_url": "https://arxiv.org/pdf/2612.16283",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.16007",
+      "title": "DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting",
+      "abstract": "Accurate time-series forecasting is critical in decision-making domains that rely on high-quality predictions for long-term planning. For real sequences, the frequency spectrum often reveals a common structural imbalance: a few high-energy frequencies often capture major trends and periodic structures, while the remaining frequencies may contain weaker local variations and fine-grained predictive cues. Existing deep forecasting models, however, are still predominantly trained with point-wise losses such as Mean Squared Error (MSE), which offer no mechanism to distinguish frequencies and suffer from a dominant-gradient bias: high-energy components can dominate optimization and leave the residual component insufficiently optimized. To address this, we propose DReS, a frequency-aware loss function that balances dominant and residual spectral supervision. It constructs a dominant-frequency mask based on the target spectral magnitudes and uses it to losslessly decompose both the prediction and the target into dominant and residual components. The dominant component is supervised with L1 loss to bound its gradient scale, while the residual component uses MSE loss to retain sensitivity to fine details. A lightweight spectral-consistency regularizer is further introduced to stabilize global frequency alignment. Across 120 configurations, DReS lowers MSE in 103 configurations and MAE in 109, with average reductions of 4.94% and 4.48%, while enhancing low-energy residual optimization.",
+      "authors": [
+        "Meng Zhaotong and Wang Enshuang and Peng Furong and Lu Xuan"
+      ],
+      "published": "2026-12-10T02:19:20Z",
+      "updated": "2026-12-10T02:19:20Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.16007",
+      "pdf_url": "https://arxiv.org/pdf/2612.16007",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.15806",
+      "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+      "abstract": "Time-series forecasting requires reliable uncertainty estimates for risk-aware decision making. Although conformal prediction provides model-agnostic prediction intervals with finite-sample, distribution-free coverage guarantees under exchangeability, applying it to time-series data is challenging because temporal dependence and nonstationarity generally violate exchangeability. Existing conformal approaches for time series primarily adapt calibration to temporal distribution changes, while the resulting intervals may not adequately reflect the difficulty of individual forecast instances. We propose a conformal framework that combines two complementary forms of adaptation: instance-dependent adaptation, obtained by normalizing residuals using model-predicted uncertainty, and temporal adaptation, obtained through a continuously updated conformal calibration window. We instantiate the framework using probabilistic forecasting models whose predictive variance provides an input-dependent uncertainty estimate. Experiments on standard multivariate time-series benchmarks show that the proposed approach maintains empirical coverage close to the target level while reducing average prediction-interval width by approximately 30% relative to the CQR baseline. Our code is available at https://github.com/yolish/moe_unc_tsf",
+      "authors": [
+        "Gilad Aviv, Yoli Shavit, Jacob Goldberger"
+      ],
+      "published": "2026-12-09T21:26:11Z",
+      "updated": "2026-12-09T21:26:11Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15806",
+      "pdf_url": "https://arxiv.org/pdf/2612.15806",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.15267",
+      "title": "Shaping measurement back-action in online quantum reservoir computing",
+      "abstract": "Online quantum reservoir computing processes time series by retaining information about previous inputs in an evolving quantum state. However, extracting information through measurements also changes the state carrying the memory, potentially reducing the reservoir's performance. In this work, we introduce a measurement protocol that turns this back-action into a resource for improving memory. By applying an outcome-conditioned rotation, we control the state left after each measurement without changing its immediate outcome probabilities. This connects phase damping and amplitude damping through intermediate configurations that we call tilted resets. We derive the resulting quantum channel and its effect on purity, and introduce a Pauli-spreading measure to understand how measurement back-action redistributes information while limiting population forgetting. Across memory capacity, nonlinear processing, and forecasting tasks, we show that tilted resets improve performance, particularly with finite shot budgets. At $10^4$ shots, the best tilted reset achieves approximately 2.5 times the memory capacity of phase damping, while amplitude damping requires an estimated 4--7 times more shots to match its performance across the tested tasks. We further investigate the role of reservoir dynamics using analog and digital quantum reservoirs, and demonstrate the protocol on a superconducting quantum processor. Our results establish measurement back-action as an additional control for improving quantum reservoir performance, opening a promising direction for hybrid digital-analog architectures that combine native quantum dynamics with simple measurement-conditioned operations.",
+      "authors": [
+        "Laia Domingo, Olga Tsurkan, Asel Sagingalieva"
+      ],
+      "published": "2026-12-09T16:36:30Z",
+      "updated": "2026-12-09T16:36:30Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15267",
+      "pdf_url": "https://arxiv.org/pdf/2612.15267",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.15218",
+      "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "abstract": "Irregular Multivariate Time Series (IMTS) forecasting is critical yet challenging due to irregular missing patterns induced by extensive missing values. Such irregularity breaks the temporal uniformity of the manifold trajectory and distorts its underlying geometry, a phenomenon we formally define as Series-Level Manifold Distortion. Existing approaches predominantly rely on Temporal Representation Construction (TRC), including direct interpolation and alignment-based strategies, to force irregular observations onto a unified grid. However, our theoretical analysis proves that under large sampling gaps, finite-step TRC cannot preserve semantic consistency. To address this, we propose ManiDF (Manifold Distortion Field), a novel framework that shifts the paradigm from implicit masking to explicit distortion-aware restoration. Specifically, ManiDF estimates geometric disruption at two complementary granularities: Step-level Distortion (measuring global slice integrity) and Variable-level Distortion (capturing local channel reliability). We then design a distortion-aware mechanism that injects step-level distortion into temporal embeddings to guide manifold restoration and utilizes variable-level distortion to weight the aggregation across variables, thereby suppressing unreliable observations. Extensive experiments on real-world benchmarks demonstrate that ManiDF significantly outperforms state-of-the-art baselines, validating its effectiveness in recovering intrinsic semantics from highly distorted data. Our code is available at https://github.com/ICT-Weijie/ManiDF",
+      "authors": [
+        "Weijie Zhu, Bin Xu, Zezhi Shao, Chengqing Yu, Yongjun Xu, Fei Wang"
+      ],
+      "published": "2026-12-09T16:06:03Z",
+      "updated": "2026-12-09T16:06:03Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.15218",
+      "pdf_url": "https://arxiv.org/pdf/2612.15218",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.14919",
+      "title": "ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment",
+      "abstract": "Deep models for medical time series can achieve strong benchmark accuracy yet remain brittle under acquisition artifacts, physiological variability, and teacher-guided reduced-data training conditions. We present ClinStab, a Medformer-based framework for EEG and ECG classification that studies whether channel-aware dual-stream interaction and perturbation-aware optimization can improve the clean/robustness tradeoff. The proposed Salience-Context Dual Modulation (SCDM) module uses energy as a routing prior: high-energy channel-aligned components receive attentive modeling, while residual components remain trainable through a lightweight context pathway. ClinStab then combines clean supervision, perturbed supervision, prediction consistency, and teacher-guided stabilization under adversarial perturbations. Across four public datasets and 11 baselines, the reported local comparison improves accuracy over the local Medformer row on all datasets and improves selected robustness metrics under the perturbation settings studied here, while exposing tradeoffs on PTB ranking metrics and soft-routing alternatives. These results support ClinStab as a practical same-backbone stability intervention, not as evidence of universal clinical robustness. Code: https://github.com/xll0328/NeurIPS26-ClinStb",
+      "authors": [
+        "Wenshuo Chen, Haoxuan Xu, Yi Liu, Songning Lai, Ninghui Feng, Jiayu Yang, Haoang Li, Yutao Yue"
+      ],
+      "published": "2026-12-09T12:55:25Z",
+      "updated": "2026-12-09T12:55:25Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14919",
+      "pdf_url": "https://arxiv.org/pdf/2612.14919",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.14486",
+      "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+      "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "published": "2026-12-09T07:22:23Z",
+      "updated": "2026-12-09T07:22:23Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14486",
+      "pdf_url": "https://arxiv.org/pdf/2612.14486",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.14283",
+      "title": "Non-Stationary Multi-Armed Bandit Algorithms with Time Series Foundation Models",
+      "abstract": "Non-stationary bandit algorithms commonly require hyperparameters that encode the structure or rate of environmental change, and their empirical performance can be highly sensitive to these choices. Setting such hyperparameters typically requires either sufficient historical data or prior knowledge of the environment, both of which are often unavailable in practice. We investigate whether pretrained time series foundation models can enable robust decision-making across diverse non-stationary bandit environments without environment-specific hyperparameters. A central challenge is that time series foundation models are generally trained with complete time series, whereas bandit policies must select actions to maximize cumulative reward under partial, action-dependent feedback. We use pretrained time series foundation models to forecast each arm's next-step reward and act on the forecasts with a simple epsilon-greedy decision rule. Across environments constructed from synthetic processes and real-world time series datasets, we find that these simple policies can match or outperform a range of non-stationary bandit baselines when environment-specific tuning is not possible.",
+      "authors": [
+        "Sofia Gilardini, Kelly W. Zhang"
+      ],
+      "published": "2026-12-09T04:09:48Z",
+      "updated": "2026-12-09T04:09:48Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14283",
+      "pdf_url": "https://arxiv.org/pdf/2612.14283",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.14237",
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+      "abstract": "Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. Per-layer KV states reside in a ring buffer; each fast update evicts one slot, retains the survivors, and encodes only the new patch, while a full refresh every $R$ requests resets the error. We identify two error sources, the changed context of surviving patches and stale KV states read by the new patch, and derive a conditional finite-reuse bound that maps a cache-error budget to a reuse age. On TimesFM-3.0, rolling reuse matches full-recompute accuracy with $5.2\\times$--$6.6\\times$ lower latency; spending a fixed latency budget on four times more history reduces forecast error by $17\\%$. Across nine checkpoints and seven datasets, fixed-period operating points yield $1.4\\times$--$5.2\\times$ speedups with median error changes below $6\\%$, and below $1\\%$ for four checkpoints. Per-series context and refresh selection reaches $1.3\\times$--$7.4\\times$ speedup within a $2\\%$ error budget, demonstrating that refresh policies must be calibrated per workload.",
+      "authors": [
+        "Xiaojian Zhang and Shaoxu Song and Jianmin Wang"
+      ],
+      "published": "2026-12-09T03:20:20Z",
+      "updated": "2026-12-09T03:20:20Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14237",
+      "pdf_url": "https://arxiv.org/pdf/2612.14237",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.14203",
+      "title": "HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting",
+      "abstract": "In multivariate forecasting, channels may follow different patterns, and the balance between trend and periodic behavior may change over time within a channel. HeteroMix addresses this variation through parallel temporal and spectral forecasts without imposing a fixed additive decomposition. Both branches process channels independently with shared parameters. A gate derived from autocorrelation, spectral peak concentration, and entropy assigns a mixing weight to each channel and input window. A structural consistency loss penalizes errors in cross-period changes and forecast-horizon shape. We evaluate the model on seven long-horizon datasets, four traffic datasets, and controlled synthetic series. HeteroMix has the lowest reported average mean squared error (MSE) and mean absolute error (MAE) on four of the seven long-horizon datasets. At prediction horizon 96, it also has the lowest reported MSE and MAE on all four traffic datasets, although rankings vary at shorter horizons. In the locked synthetic experiment, the temporal branch has lower test MSE than the spectral branch in trend-dominant, periodic-dominant, and mixed windows. Adaptive fusion does not outperform the best validation-fitted fixed weight.",
+      "authors": [
+        "Furong Peng and Zhaotong Meng and Enshuang Wang and Xuan Lu"
+      ],
+      "published": "2026-12-09T02:33:16Z",
+      "updated": "2026-12-09T02:33:16Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14203",
+      "pdf_url": "https://arxiv.org/pdf/2612.14203",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.14033",
+      "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+      "abstract": "Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on limited hardware. Knowledge distillation is a method that allows to ``transfer\" knowledge contained in a large cumbersome model to another, frequently lighter and with a different architecture. We propose a knowledge distillation method for time-series regression that uses a novel loss measuring the divergence between distributions of residuals: differences between student model outputs and ground truth, and differences between teacher model outputs and ground truth. We hypothesize that neural ODEs are particularly suitable for distillation in healthcare time series and that the proposed loss mitigates the influence of outliers. This approach makes effective use of teachers models on the distillation process. We evaluate neural ODE and LSTM architectures using the Times-MoE teacher on COVID-19 series from several Colombian regions(8). The experiment was carried out on the daily values of the series aiming to predict the upcoming value of the confirmed cases in the following day, using a windown size of 15 days to predict the next one. Neural ODEs outperformed LSTMs by an average of $44.86\\%$, $82.45\\%$, and $95.27\\%$ for SMAPE, MAE, and MSE. Using the proposed batch-based loss, neural ODEs achieved additional average improvements of $4.25\\%$, $0.01\\%$, and $0.02\\%$ in SMAPE, MAE, and MSE versus its counterpart with a robust distillation loss.",
+      "authors": [
+        "Cristian Diaz-Garces and David Romo-Bucheli"
+      ],
+      "published": "2026-12-08T22:10:35Z",
+      "updated": "2026-12-10T13:43:07Z",
+      "metadata_updated": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.14033",
+      "pdf_url": "https://arxiv.org/pdf/2612.14033",
+      "first_seen": "2026-12-11T03:30:32.071268Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.13610",
       "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
       "abstract": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces a simplified channel-independent encoder, a regressor that attends both along time and across variates in every layer, and a substantially larger training budget on a richer synthetic prior featuring a new causal covariate generator. Empirically, (i) TS-ICL v2 delivers strong zero-shot forecasting performance across multiple forecasting benchmarks. Notably, it remains robust to missing observations and irrelevant covariates at inference time, making it particularly suitable for real-world forecasting scenarios. (ii) It also establishes a new state of the art in zero-shot imputation. (iii) Finally, its frozen representations, combined with random convolutions and a ridge classifier, achieve the best mean rank on the UCR archive, significantly outperforming HIVE-COTE 2 at a fraction of its computational cost.",
@@ -93,13 +337,13 @@
     {
       "id": "2612.12700",
       "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
-      "abstract": "Existing model merging studies have focused primarily on image and text tasks, while their applicability to time series forecasting remains underexplored. We show that, unlike image or text samples that are typically treated as discrete instances, time series are locally continuous windows whose temporal patterns vary substantially within the same dataset and overlap across datasets, causing existing model merging methods to struggle with window-level adaptation and cross-expert knowledge integration.Motivated by this observation, we propose TS-Merging, a temporal feature-aware dynamic model merging method. TS-Merging employs a lightweight router to infer how different experts would contribute to each input window based on its local temporal features and dynamically integrates their complementary knowledge. To improve efficiency, it further exploits the continuity of adjacent windows through batch-level routing and combines conflict-aware balanced sparsification with incremental updates to reduce parameter conflicts, memory usage, and model reconstruction overhead. Extensive experiments across diverse settings show that TS-Merging consistently outperforms recent state-of-the-art model merging methods and even surpasses independently finetuned experts in several settings.For example, on Moirai with prediction length 96, it outperforms the finetuned experts, reducing normalized MASE, MAE, and WQL by 7.8%, 6.9%, and 10.7%, respectively. These results demonstrate that TS-Merging provides an effective solution to model merging in time series forecasting.",
+      "abstract": "Existing model merging studies have focused primarily on image and text tasks, while their applicability to time series forecasting remains underexplored. We show that, unlike image or text samples that are typically treated as discrete instances, time series are locally continuous windows whose temporal patterns vary substantially within the same dataset and overlap across datasets, causing existing model merging methods to struggle with window-level adaptation and cross-expert knowledge integration. Motivated by this observation, we propose TS-Merging, a temporal feature-aware dynamic model merging method. TS-Merging employs a lightweight router to infer how different experts would contribute to each input window based on its local temporal features and dynamically integrates their complementary knowledge. To improve efficiency, it further exploits the continuity of adjacent windows through batch-level routing and combines conflict-aware balanced sparsification with incremental updates to reduce parameter conflicts, memory usage, and model reconstruction overhead. Extensive experiments across diverse settings show that TS-Merging consistently outperforms recent state-of-the-art model merging methods and even surpasses independently finetuned experts in several settings. For example, on Moirai with prediction length 96, it outperforms the finetuned experts, reducing normalized MASE, MAE, and WQL by 7.8%, 6.9%, and 10.7%, respectively. These results demonstrate that TS-Merging provides an effective solution to model merging in time series forecasting.",
       "authors": [
         "Yuchen Liu, Binhang Qi, Hailong Sun"
       ],
       "published": "2026-12-08T08:08:57Z",
-      "updated": "2026-12-08T08:08:57Z",
-      "metadata_updated": "2026-12-09T00:00:00Z",
+      "updated": "2026-12-09T06:35:33Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.12700",
       "pdf_url": "https://arxiv.org/pdf/2612.12700",
       "first_seen": "2026-12-09T21:03:27.701215Z",
@@ -146,13 +390,13 @@
     {
       "id": "2612.11664",
       "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
-      "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
+      "abstract": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in the system's dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. PIC-VAE also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain PIC-VAE to detect annotated real-world actuator faults. These results demonstrate the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems.",
       "authors": [
         "Jayanth Shreekumar and Sabine Brunswicker"
       ],
       "published": "2026-12-07T18:46:18Z",
-      "updated": "2026-12-07T18:46:18Z",
-      "metadata_updated": "2026-12-08T00:00:00Z",
+      "updated": "2026-12-09T17:47:45Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.11664",
       "pdf_url": "https://arxiv.org/pdf/2612.11664",
       "first_seen": "2026-12-08T08:13:07.886206Z",
@@ -1455,8 +1699,8 @@
         "Alexandros Iosifidis"
       ],
       "published": "2026-11-29T06:36:36Z",
-      "updated": "2026-11-29T06:36:36Z",
-      "metadata_updated": "2026-12-01T00:00:00Z",
+      "updated": "2026-12-09T18:50:18Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.39396",
       "pdf_url": "https://arxiv.org/pdf/2611.39396",
       "first_seen": "2026-12-01T19:19:51.476271Z",
@@ -14817,17 +15061,13 @@
     {
       "id": "2608.11327",
       "title": "Long-Horizon Forecasting of Complete Financial Statements with Forma",
-      "abstract": "Specialist training beats generalist scale when forecasting financial statements. To our knowledge, no prior work jointly forecasts complete financial statements beyond one year, yet in a discounted-cash-flow valuation most firm value sits past that window. We release ProForma-20Q, a reproducible benchmark for forecasting 78 statement line items 1-20 quarters ahead, for anonymized firms, from past statements and an industry code, scored by change-space $R^2$. On it, Forma, a transformer that reads statements as sets of (account, quarter, value) tuples and maximizes a masked-tuple Gaussian likelihood, beats every competitor we field: classical machine learning, chained gradient boosting, a zero-shot time-series foundation model, and frontier large language models. Its lead widens with horizon, where valuation needs accuracy most, and its Gaussian predictive intervals never under-cover. Forma's forecasts nearly satisfy accounting identities; exact coherence is recoverable at no statistically significant accuracy cost. Its tuple interface supports scenario analysis without retraining, and we show that pinning future revenue paths sharpens the rest of the statement.",
+      "abstract": "Specialist training beats generalist scale when forecasting financial statements. To our knowledge, no prior work jointly forecasts complete financial statements beyond one year, yet in a discounted-cash-flow valuation most firm value sits past that window. We release ProForma-20Q, a reproducible benchmark for forecasting 78 statement line items 1-20 quarters ahead, for anonymized firms, from past statements and an industry code, scored by change-space $R^2$. On it, Forma, a transformer that reads statements as sets of (account, quarter, value) tuples and maximizes a masked-tuple Gaussian likelihood, beats every competitor we field: classical machine learning, chained gradient boosting, a zero-shot time-series foundation model, and frontier large language models. Its lead widens with horizon, where valuation needs accuracy most, and its Gaussian predictive intervals never under-cover. Forma's forecasts nearly satisfy accounting identities; exact coherence is recoverable at a small accuracy cost. Its tuple interface supports scenario analysis without retraining, and we show that pinning future revenue paths sharpens the rest of the statement.",
       "authors": [
-        "Travis L. Johnson",
-        "Jiannan Jiang",
-        "Soumyabrata Chaudhuri",
-        "Yihao Chen",
-        "Lauren Falvey",
-        "Donal O'Cofaigh"
+        "Travis L. Johnson, Jiannan Jiang, Soumyabrata Chaudhuri, Yihao Chen, Lauren Falvey, Donal O'Cofaigh"
       ],
       "published": "2026-08-11T18:21:19Z",
-      "updated": "2026-08-11T18:21:19Z",
+      "updated": "2026-12-08T19:56:18Z",
+      "metadata_updated": "2026-12-10T00:00:00Z",
       "url": "https://arxiv.org/abs/2608.11327",
       "pdf_url": "https://arxiv.org/pdf/2608.11327",
       "first_seen": "2026-09-06T12:17:31.344218Z",
@@ -15285,17 +15525,23 @@
       ]
     }
   ],
-  "last_success": "2026-12-09T21:03:27.701215Z",
-  "last_attempt": "2026-12-09T21:03:27.701215Z",
+  "last_success": "2026-12-11T03:30:32.071268Z",
+  "last_attempt": "2026-12-11T03:30:32.071268Z",
   "last_new_ids": [
-    "2612.12236",
-    "2612.12285",
-    "2612.12700",
-    "2612.13030",
-    "2612.13050",
-    "2612.13503",
-    "2612.13597",
-    "2612.13610"
+    "2612.14033",
+    "2612.14203",
+    "2612.14237",
+    "2612.14283",
+    "2612.14486",
+    "2612.14919",
+    "2612.15218",
+    "2612.15267",
+    "2612.15806",
+    "2612.16007",
+    "2612.16283",
+    "2612.16803",
+    "2612.16959",
+    "2612.16975"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -15303,8 +15549,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 10,
-    "records": 12048,
-    "duplicates": 0
+    "pages": 12,
+    "records": 14780,
+    "duplicates": 2
   }
 }
