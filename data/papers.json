@@ -2,6 +2,75 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.22565",
+      "title": "SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access",
+      "abstract": "Privacy policies can restrict access to logs needed to identify adversarial techniques in large-scale edge-cloud systems that enable future networks, including 6G. This paper presents SUSTAIN-ATT&CK, a novel framework that integrates multimodal temporal graph modeling with cyber threat intelligence (CTI) for ATT&CK technique attribution. The graph represents a limited amount of logs, metrics, and security alerts to capture relationships across modalities and time series. CTI supplies threat knowledge about techniques and their relationships to guide prediction refinement. The proposed framework is evaluated separately on the CAM-LDS benchmark dataset and on a real-world national-scale experimentation testbed at Smart Internet Lab. The results show that SUSTAIN-ATT&CK achieves combined precision and recall scores of 54.88% on CAM-LDS and 56.94% on testbed experimentation even when approximately 75% of private log records are withheld.",
+      "authors": [
+        "Yang Chen, Rasheed Hussain, Dimitra Simeonidou"
+      ],
+      "published": "2026-12-14T15:56:24Z",
+      "updated": "2026-12-14T15:56:24Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.22565",
+      "pdf_url": "https://arxiv.org/pdf/2612.22565",
+      "first_seen": "2026-12-16T01:13:50.240090Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.21861",
+      "title": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection",
+      "abstract": "Forecasting-based methods for multivariate time-series anomaly detection commonly use prediction errors as anomaly evidence, relying on anomalous segments to produce large prediction errors. However, when the overall adjacent variation of a time series is weak or some local segments exhibit weak adjacent variation, the model may still produce small prediction errors even when these segments are anomalous, causing them to be misclassified as normal. To address these limitations, we propose DTEC, a Dual-Coordinate Temporal Evidence Calibration framework. To account for variations in the effectiveness of prediction errors as anomaly evidence under different levels of overall adjacent variation, DTEC maps prediction error deviations from the training error distribution to a predictive coordinate and calibrates it according to the overall adjacent variation, reducing the influence of prediction error evidence when this variation is weak. Beyond calibrating prediction error evidence using the overall adjacent variation of the training data, DTEC further compares local adjacent variation with the corresponding training distributions at multiple temporal scales, maps the extent of its downward deviation to a motion coordinate, and combines this coordinate with the predictive coordinate to form a dual-coordinate representation. Based on this dual-coordinate representation, DTEC models each window as an empirical distribution of patch-level dual-coordinate points to preserve within-window heterogeneity of localized deviations and the joint pattern of the two evidence types, and uses the transport cost from this distribution to a Wasserstein barycenter learned from the training windows as the anomaly score. Extensive experiments on TSB-AD-M show that DTEC achieves the best overall performance, improving VUS-PR by 18.6% over the strongest baseline while remaining lightweight.",
+      "authors": [
+        "Keyu Shen, Ying Fu, Ziliang Wang, Junbo Zhang, Tianrui Li"
+      ],
+      "published": "2026-12-14T09:53:05Z",
+      "updated": "2026-12-14T09:53:05Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.21861",
+      "pdf_url": "https://arxiv.org/pdf/2612.21861",
+      "first_seen": "2026-12-16T01:13:50.240090Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.21699",
+      "title": "PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting",
+      "abstract": "Recent advances in efficient time series forecasting have largely relied on exploiting the low-dimensional structure of periodicity, with considerably less attention paid to that of trend evolution. While periodic pattern estimation and trend extrapolation pose distinct predictive problems, we show that phase alignment provides a common representation for exploiting their respective low-dimensional structures. Building on this insight, we propose PhaseFormer+, which organizes a time series along the cycle and phase dimensions, yielding phase tokens that expose periodic redundancy and a level token that captures cycle-level evolution. This representation enables a lightweight phase pathway for estimating recurring patterns and an anchored low-rank trend pathway for extrapolating evolving levels, with their complementary forecasts integrated through a learnable gate. Our theoretical analysis establishes the statistical advantages of cross-phase aggregation, characterizes the structural effects of period folding, and explains the benefits of low-rank trend estimation and the interplay between level and shape prediction in gated fusion. Evaluated against twelve baselines on nine benchmarks, PhaseFormer+ achieves the lowest average mean squared error (MSE) on all nine, using only 1/417 of the parameters and 99.9% fewer FLOPs than PatchTST on Traffic at horizon 96. Relative to PhaseFormer, PhaseFormer+ reduces MSE by 3.2% across 36 forecasting settings, with reductions of 3.6% and 3.3% in trend and periodic errors, respectively.",
+      "authors": [
+        "Yiming Niu, Jinliang Deng, Jingcai Guo, Hao Wang, Xiaofeng Zhu, Yongxin Tong"
+      ],
+      "published": "2026-12-14T07:57:10Z",
+      "updated": "2026-12-14T07:57:10Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.21699",
+      "pdf_url": "https://arxiv.org/pdf/2612.21699",
+      "first_seen": "2026-12-16T01:13:50.240090Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.21660",
+      "title": "MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data",
+      "abstract": "Domain-specific foundation models are emerging in fields such as finance and healthcare to improve task performance by learning from specialized data. However, foundation models for manufacturing encounter difficulties due to heterogeneous data sources and restricted access to process information. We introduce the Manufacturing Time-Series Foundation Model (MTSFM), which supports both process forecasting and fault classification. The model is developed through continual pretraining on manufacturing and related industrial time series that we collected and preprocessed. We screen 105 candidate datasets and apply a unified 4-stage preprocessing pipeline to prepare heterogeneous records for pretraining, yielding 65 contributing datasets across 11 manufacturing domains. Statistical and embedding analyses of samples from these data reveal differences from general reference data, motivating the development of a manufacturing-specialized foundation model. We also organize manufacturing evaluation datasets into 3 public forecasting tasks and 4 fault-classification tasks. We measure forecasting errors only for variables relevant to each task, rather than all variables, and set forecast horizons to match the time scales of operational decisions. For fault classification, we design data splits considering operating conditions. Compared with the general pretrained backbone, MTSFM reduces MSE by 3.6% on average across the 3 public forecasting tasks and increases average macro-F1 from 74.1 to 77.8 across the 4 classification tasks. In the Liquid-Sugar case study, MTSFM reduces saturator feed-flow forecasting MSE from 48.88 with Multistage Net, the site's process-specific model, to 46.97.",
+      "authors": [
+        "Jongwon Kim, Minjun Son, Jaechan Lee, Juyoung Ha, Junhui Park, Samuel Yoon, Byunghun Song, Chiehyeon Lim, Hojin Cho, Young Myoung Ko"
+      ],
+      "published": "2026-12-14T07:29:20Z",
+      "updated": "2026-12-14T07:29:20Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.21660",
+      "pdf_url": "https://arxiv.org/pdf/2612.21660",
+      "first_seen": "2026-12-16T01:13:50.240090Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
       "id": "2612.21592",
       "title": "PatchMend: Backbone-Preserving Representation Adaptation for PatchTST under Block Missingness",
       "abstract": "Contiguous block missingness degrades the accuracy of pre-trained multivariate time series forecasters such as PatchTST. Existing approaches reconstruct missing histories, replace the forecaster with a missing-aware model, fine-tune its weights, or revise its output. However, fine-tuning can change complete-input predictions, requiring an additional model copy or prediction head when the original behavior must be retained. Standalone imputation introduces auxiliary model parameters to reconstruct raw histories. Model replacement likewise discards the existing predictor, while output revision operates after its internal patch representations have been mapped to forecasts. These trade-offs motivate a compact adaptation module that exploits internal patch features while preserving the original predictor. To address these limitations, we propose PatchMend, a missing-aware representation adaptation framework that keeps the PatchTST encoder and prediction head frozen. PatchMend combines patch-aligned mask summaries with corrupted encoder features through Feature-wise Linear Modulation (FiLM) and a shared expansion-projection MLP. The resulting representation adjustment passes through the original readout, with exact zero adjustment enforced on complete inputs. Across six multivariate benchmarks under synthetic block missingness, unified comparisons with interpolation, learned imputation, output revision, missing-aware forecasting, and fine-tuning evaluate its accuracy-parameter-storage trade-offs. With 5,387 or 142,587 trainable adaptation parameters, task-supervised PatchMend (P-MSE) reduces MSE by 21.22% to 67.45% relative to mean filling at a missing rate of 0.5. On ECL, it achieves 6.95% lower MSE than a same-information output-residual control with a comparable parameter budget, supporting the utility of adapting representations through the existing readout.",
@@ -1547,13 +1616,13 @@
     {
       "id": "2612.03928",
       "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
-      "abstract": "Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned Reinforcement Learning), which post-trains quantile-output TSFMs directly on the costs of the decisions their forecasts induce, querying the existing decision system as a black box. To turn quantile outputs into a trainable sampling policy, we propose quantile-guided exploration (QGE): the trainable model sets where to sample, while a frozen pretrained copy sets how widely to explore on each side, yielding complete forecast paths with differentiable log densities. Across call-center staffing, cloud allocation, and generator commitment with Moirai 2.0 and Chronos-2, DARL outperforms predictive fine-tuning in all six settings, reducing decision cost by 25.8% on average relative to the pretrained model, compared with 7.0% for fine-tuning.",
+      "abstract": "Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned Reinforcement Learning), which post-trains quantile-output TSFMs directly on the costs of the decisions their forecasts induce, querying the existing decision system as a black box. To turn quantile outputs into a trainable sampling policy, we propose quantile-guided exploration (QGE): the trainable model sets where to sample, while a frozen pretrained copy sets how widely to explore on each side, yielding complete forecast paths with differentiable log densities. Across call-center staffing, cloud allocation, and generator commitment with Moirai 2.0 and Chronos-2, DARL outperforms predictive fine-tuning in all six settings, reducing decision cost by 25.8% on average relative to the pretrained model, compared with 7.0% for fine-tuning. Our code is publicly available at https://github.com/SalesforceAIResearch/DARL.",
       "authors": [
         "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li"
       ],
       "published": "2026-12-02T14:38:09Z",
-      "updated": "2026-12-02T14:38:09Z",
-      "metadata_updated": "2026-12-03T00:00:00Z",
+      "updated": "2026-12-14T08:45:51Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.03928",
       "pdf_url": "https://arxiv.org/pdf/2612.03928",
       "first_seen": "2026-12-04T09:41:55.624395Z",
@@ -9657,13 +9726,13 @@
     {
       "id": "2609.37435",
       "title": "Variational Augmented Invertible Koopman Autoencoder for probabilistic time series forecasting",
-      "abstract": "Neural Koopman autoencoder models have been shown to successfully build a latent embedding with linear dynamics for arbitrary dynamical systems, enabling strong performance in long-term time series forecasting. However, these models usually work in a deterministic setting, which does not allow the quantification of the uncertainty of their predictions. Thus, we propose the new Variational Augmented Invertible Koopman AutoEncoder (VAIKAE), in which the latent embedding follows a Gaussian distribution instead of being deterministic. A key property of the VAIKAE architecture is that it leverages normalizing flow models, enabling the use of likelihood computations in the state space of dynamical systems for training a model. We further propose new strategies for uncertainty-aware latent data assimilation with a trained VAIKAE model. The effectiveness of our methods is demonstrated in a series of experiments on long-term time series forecasting benchmarks.",
+      "abstract": "Neural Koopman autoencoder models have been shown to successfully build a latent embedding with linear dynamics for arbitrary dynamical systems, enabling strong performance in long-term time series forecasting. However, these models usually work in a deterministic setting, which does not allow the quantification of the uncertainty of their predictions. Thus, we propose the new Variational Augmented Invertible Koopman AutoEncoder (VAIKAE), in which the latent embedding follows a Gaussian distribution instead of being deterministic. A key property of the VAIKAE architecture is that it leverages normalizing flow models, enabling the use of likelihood computations in the state space of dynamical systems for training a model. We further propose new strategies for uncertainty-aware latent data assimilation with a trained VAIKAE model. In an extensive series of experiments, we show that our model can successfully perform probabilistic time series forecasting as well as long-term reconstruction of chaotic dynamics. Our code is publically available at https://github.com/anthony-frion/VAIKAE.",
       "authors": [
         "Anthony Frion, Lucas Drumetz, Guillaume Tochon, Mauro Dalla Mura, Ali Can Bekar, Abdeldjalil A\\\"issa El Bey"
       ],
       "published": "2026-09-29T12:58:56Z",
-      "updated": "2026-09-29T12:58:56Z",
-      "metadata_updated": "2026-09-30T00:00:00Z",
+      "updated": "2026-12-14T09:27:43Z",
+      "metadata_updated": "2026-12-15T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.37435",
       "pdf_url": "https://arxiv.org/pdf/2609.37435",
       "first_seen": "2026-09-30T19:21:54.097764Z",
@@ -15883,30 +15952,13 @@
       ]
     }
   ],
-  "last_success": "2026-12-15T05:11:19.189760Z",
-  "last_attempt": "2026-12-15T05:11:19.189760Z",
+  "last_success": "2026-12-16T01:13:50.240090Z",
+  "last_attempt": "2026-12-16T01:13:50.240090Z",
   "last_new_ids": [
-    "2612.17687",
-    "2612.18035",
-    "2612.18058",
-    "2612.18168",
-    "2612.18552",
-    "2612.18908",
-    "2612.19365",
-    "2612.19454",
-    "2612.19458",
-    "2612.19614",
-    "2612.19659",
-    "2612.19921",
-    "2612.20196",
-    "2612.20419",
-    "2612.20919",
-    "2612.21265",
-    "2612.21397",
-    "2612.21455",
-    "2612.21543",
-    "2612.21577",
-    "2612.21592"
+    "2612.21660",
+    "2612.21699",
+    "2612.21861",
+    "2612.22565"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -15914,8 +15966,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 6,
-    "records": 6875,
+    "pages": 7,
+    "records": 9002,
     "duplicates": 0
   }
 }
