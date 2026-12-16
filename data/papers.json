@@ -2,6 +2,162 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.24898",
+      "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
+      "abstract": "Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic segmentation (SRSS) from SITS, leveraging temporal observations to recover fine-scale spatial information and generative modeling to produce realistic structures where observations remain ambiguous. We introduce MOSS (Multi-tempOral Super-resolved Segmentation), a family of two models: MOSS-LITE, a lightweight baseline model providing accurate predictions at low computational cost, and MOSS-FLOW, a conditional discrete flow matching model generating sharp, spatially realistic semantic maps. We establish a comprehensive benchmark for SRSS by extending existing datasets with new temporal observations and high-resolution annotations, covering six datasets across diverse segmentation tasks and target resolutions. Our experiments demonstrate the critical role of temporal information for segmentation accuracy and show that generative modeling substantially improves distributional realism and boundary localization while maintaining competitive semantic accuracy. Datasets, code, and models checkpoints are available.",
+      "authors": [
+        "Gatien Chenu, Yohann Perron, Ibrahim Fayad, Philippe Ciais, Loic Landrieu"
+      ],
+      "published": "2026-12-15T17:10:39Z",
+      "updated": "2026-12-15T17:10:39Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.24898",
+      "pdf_url": "https://arxiv.org/pdf/2612.24898",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.24409",
+      "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
+      "abstract": "Driven by the surge of pre-training paradigms, time-series foundation models have achieved promising performance across different tasks and exhibited remarkable adaptability with limited samples. However, dedicated foundation model development for non-stationary industrial signals remains in a nascent stage, particularly in rotating machinery fault diagnosis, which is vital to averting unplanned downtime and ensuring operational safety. This development is fundamentally constrained by triple bottlenecks: extreme dataset imbalance stemming from isolated collection; incomplete coverage of the physical condition space due to discrete and sparse operating conditions; and low scalability caused by the destructive nature of fault data acquisition. To address these challenges, we propose PhysFD, a physics-driven foundation model for fault diagnosis. By integrating fault mechanisms with sampling across the physical condition space, we synthesize physically consistent and accurately labeled fault signals along with corresponding physics-driven formulas. This correspondence enables us to construct a large-scale paired dataset to pre-train PhysFD via cross-modal alignment. Extensive few-shot evaluations across 20 real-world datasets demonstrate that PhysFD outperforms the strongest baseline by an average of 17.2% in accuracy and 19.0% in F1 score. Additionally, pre-training on our physics-driven synthesized data yields a 6.8% improvement over real-world data under equivalent scales.",
+      "authors": [
+        "Zeji Li, Minxuan Hu, Linfeng He, Lucas Qingyang Fang, Shen You, Zhongshen Li, Luyang Cai, Pengxu Zhu, Liang Xu, Wenxin Zhang, Junkai Ji, Ka-Chun Wong"
+      ],
+      "published": "2026-12-15T12:51:51Z",
+      "updated": "2026-12-15T12:51:51Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.24409",
+      "pdf_url": "https://arxiv.org/pdf/2612.24409",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.24090",
+      "title": "A Building-Informed Surrogate Model for the Temporal Shape of Outdoor RF-EMF Exposure",
+      "abstract": "Outdoor radio-frequency electromagnetic field (RF-EMF) exposure varies over the day, the week and the season with human activity, and its temporal shape differs from one site to another. The goal of this article is to explore the records of 116 monitoring probes in nine French cities to build a model able to predict the variation of RF-EMF exposure from open data only. The electric field is split into a site level, a global calendar curve and a site deviation from that curve, and the deviation proves specific to each site and repeatable from week to week. A building-informed shape model is proposed to predict the deviation from environmental features and improves on the global curve at held-out probes, mainly on term weekdays, when offices and housing differ most. Its 90% prediction band is reliable on average, and most of its width comes from site behavior that two building features cannot capture, which richer local data could reduce. Combined with the past level of a probe, the model forecasts the time series of a future week better than a naive prediction at most probes.",
+      "authors": [
+        "Paul Lagouanelle, Shanshan Wang, Saif Aleslam Salem Mohammed Meftah, Yukun Liu, Joe Wiart"
+      ],
+      "published": "2026-12-15T09:34:04Z",
+      "updated": "2026-12-15T09:34:04Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.24090",
+      "pdf_url": "https://arxiv.org/pdf/2612.24090",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.24040",
+      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
+      "abstract": "Satellite interferometric synthetic aperture radar (InSAR) records ground deformation across cities, coasts, volcanoes and fault zones, yet its multi-temporal observations remain difficult to exploit across regions and applications. Most Earth-observation foundation models learn from satellite imagery rather than geodetic displacement time series, capturing surface appearance and spatial context rather than the evolution of crustal or structural motion.",
+      "authors": [
+        "Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy, Carmen Atkins, Mahmoud Reshadati Jobeni, Oluwaseyi Dasho, Abhishek Anand, Leonard Ohenhen, Susanna Werth"
+      ],
+      "published": "2026-12-15T08:59:25Z",
+      "updated": "2026-12-15T08:59:25Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.24040",
+      "pdf_url": "https://arxiv.org/pdf/2612.24040",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.23917",
+      "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
+      "abstract": "High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Guided Flow Matching), a generative flow-matching framework that uses imputation as an auxiliary task. Under the flow matching framework, at each step, a shared flow velocity predictor (analogous to the noise predictor in Denoising Diffusion Probabilistic Models-DDPM) is trained with both an unconditional generation loss and a masked conditional velocity loss. The auxiliary branch randomly masks observed cells across variables and time, conditions on the remaining cells, and predicts the clean-data velocity on the hidden targets, while a detached clean-sample estimate from the unconditional branch is reused as a soft prior. We further introduce bottleneck decorrelation and cross-correlation-map regularization to encourage non-redundant, correlation-aware latent factors. On four public multivariate time-series benchmarks, IG-FM achieves the best result in 14 of 16 headline comparisons, outperforming the strongest baseline with an average reduction of 45.4% in Context-FID, while obtaining the best predictive score on all four datasets and the best correlation score on three of four datasets. Long-horizon, ablation, and feature- and population-level analyses further indicate that the gains are mainly driven by the imputation-guided co-task and extend to temporal, marginal, and cross-channel dependency statistics.",
+      "authors": [
+        "Ling Cheng, Kexin Wei, Viktor Schlegel, Qian Shao, Anna Bird, Wei Wei, Nick Oliver, Anil Anthony Bharath"
+      ],
+      "published": "2026-12-15T07:27:09Z",
+      "updated": "2026-12-15T07:27:09Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.23917",
+      "pdf_url": "https://arxiv.org/pdf/2612.23917",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.23735",
+      "title": "Saturn: the frontier time-series foundation model for physical systems",
+      "abstract": "No source on Earth produces more data than factories, 10,000 times more than all daily YouTube uploads combined, recorded to answer three important questions from a physical system: which operational regime it is in, whether it is drifting from nominal operation, and whether an event is coming. Most time-series benchmarks score value forecasting, rewarding statistical extrapolation suited to finance, retail, and web traffic rather than capturing the real physical dynamics that govern manufacturing, robotics, and energy infrastructure. A few others cover these three questions, but always one at a time, never together. The CAFE benchmark presented in this work closes this gap. Across sensor traces from 46 existing public datasets, a model's frozen representation is judged on how well it encodes the system dynamics needed to answer all three questions. Existing time-series foundation models do not learn better state representation for physical systems with scale, as those trained on hundreds of billions of observations lose to others a fraction of their size on CAFE. They spend their capacity reproducing the raw waveform rather than the dynamics that generate it. Saturn is built to learn a compact yet complete representation of the physical system. In latent space, it predicts one time-stretched copy of a window from the other, given the stretch between them, so the representation must carry that information, which is how fast the machine is running, while a contrastive term prevents collapse. Pretrained solely on synthetic data, Saturn-10M and Saturn-20M take the two highest Elo ratings on CAFE with up to 30 times fewer parameters than leading forecasters, a first step toward one model for all physical systems.",
+      "authors": [
+        "Riccardo Maggioni, Pratik Jawahar, Jonas Petersen, Camilla Mazzoleni, Federico Martelli"
+      ],
+      "published": "2026-12-15T04:59:53Z",
+      "updated": "2026-12-15T04:59:53Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.23735",
+      "pdf_url": "https://arxiv.org/pdf/2612.23735",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.23422",
+      "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+      "abstract": "Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type records under a shared schema. It jointly models numeric, categorical, and free-form text fields, preserves within-entity order, and supports training and generation in customer-managed environments. Because customer use cases involve sensitive data, the associated datasets and evaluation outcomes are confidential. We therefore use two public datasets to provide reproducible evidence of technical performance and the intended application workflow. TimeMMD evaluates forecasting utility across diverse real-world domains, while the Action-Based Conversations Dataset (ABCD) demonstrates how practitioners can transform sensitive sequential data into synthetic training data for downstream model development. On TimeMMD, Safe Synthesizer provides the best synthetic-data utility in nine of ten domain-region series and across all three forecasters. Mixed-type generation also outperforms the numeric-only ablation in nine series and for every forecaster. On ABCD, models trained only on synthetic conversations retain 90.4% of combined downstream utility. The privacy audit finds no exact replay of a complete training conversation, and model sweeps expose distinct privacy-utility operating points. Targeted synthetic enrichment improves downstream utility in all 12 action-state-tracking and 11 of 12 cascading-dialogue conditions. These results demonstrate the feasibility of generating useful mixed-type sequential data from sensitive records while balancing utility, privacy exposure, and deployment constraints.",
+      "authors": [
+        "Sean T. Yang, Nina Xu, Marjan Emadi, Alexa Haushalter, Aaron Gonzales, Matthew Kornfield, Kendrick Boyd, Maarten Van Segbroeck"
+      ],
+      "published": "2026-12-14T22:58:30Z",
+      "updated": "2026-12-14T22:58:30Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.23422",
+      "pdf_url": "https://arxiv.org/pdf/2612.23422",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.23402",
+      "title": "Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 II: Time-Resolved Retrievals with JWST/NIRISS-SOSS",
+      "abstract": "We present a time-resolved atmospheric retrieval analysis of the auroral brown dwarf LSR J1835+3259 using JWST/NIRISS-SOSS spectroscopy. Extending previous studies that focused only on the extrema spectra, we perform time-resolved retrievals on the full time-series dataset with Tempawral to investigate the origin of rotational variability. Our results show that the variability is best explained by a combination of potentially auroral processes in the upper atmosphere and cloud dynamics at depth. We detect a $\\sim$110 K temperature perturbation in the upper atmosphere (extending from $\\sim 10^{-4}$ to $\\sim 10^{-1}$ bar) accompanied by co-evolving changes in H$^{-}$ abundance of $\\Delta \\log(\\mathrm{H}^{-}) = 1.98^{+0.005}_{-0.003}$ dex. The abundance H$^{-}$ deviates significantly from the predictions of the grid-model, suggesting an additional origin beyond temperature variation alone. The in-phase relationship between temperature and H$^{-}$ strongly suggests a common origin, consistent with the energy deposition of precipitating auroral electrons, while confirming this interpretation requires further coupled calculations of atmospheric heating and H$^{-}$ chemistry. In a deeper atmosphere, the variability is driven by changes in the optical thickness and vertical structure of the cloud, while the cloud fraction remains nearly constant. These variations shift the vertical location of photosphere, producing correlated chemical signatures: TiO varies in phase with cloud opacity, whereas FeH varies in anti-phase. Other species show weaker variability, including alkalis at the $\\sim$0.1 dex level and minimal variation in H$_2$O. This work demonstrates the phase relationships among atmospheric parameters revealed by time-resolved retrievals can help disentangle the thermal, chemical, and cloud processes shaping variability in ultracool dwarfs.",
+      "authors": [
+        "Fei Wang, Ben Burningham, Stuart Littlefair, Eleanor Pike, J. Sebastian Pineda"
+      ],
+      "published": "2026-12-14T22:37:28Z",
+      "updated": "2026-12-14T22:37:28Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.23402",
+      "pdf_url": "https://arxiv.org/pdf/2612.23402",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.23306",
+      "title": "Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator",
+      "abstract": "Time-series foundation models forecast each future step separately, as a set of quantiles, but many decisions depend on the whole path: whether a peak crosses a limit or when it comes. Training-free methods couple the steps with a dependence estimated from the history, which ignores what the model expects for the coming horizon. We propose AskTwice, a training-free adapter that queries the frozen model twice, on the series and on its first differences. If two neighboring steps are each uncertain but their difference is not, they must move together, so the two forecasts give a target correlation for every pair of neighboring steps; the sampler keeps the forecast marginals and costs one extra forward pass. On targets observed after the release of every model we use (32 sources) and with 96 observations of history, AskTwice lowers the CRPS of the path maximum by 30% against the historical AR(1) copula, and by 15.5% against the same sampler fed with the historical correlation, which isolates the second query. The second query improves the paths of five forecaster architectures, and with TimesFM-3, AskTwice outperforms the trained path generator PathFM-300M on fps-bench.",
+      "authors": [
+        "Vladimir Poludnyakov, Alexey Zaytsev"
+      ],
+      "published": "2026-12-14T20:50:39Z",
+      "updated": "2026-12-14T20:50:39Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.23306",
+      "pdf_url": "https://arxiv.org/pdf/2612.23306",
+      "first_seen": "2026-12-16T21:45:36.385544Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
       "id": "2612.22565",
       "title": "SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access",
       "abstract": "Privacy policies can restrict access to logs needed to identify adversarial techniques in large-scale edge-cloud systems that enable future networks, including 6G. This paper presents SUSTAIN-ATT&CK, a novel framework that integrates multimodal temporal graph modeling with cyber threat intelligence (CTI) for ATT&CK technique attribution. The graph represents a limited amount of logs, metrics, and security alerts to capture relationships across modalities and time series. CTI supplies threat knowledge about techniques and their relationships to guide prediction refinement. The proposed framework is evaluated separately on the CAM-LDS benchmark dataset and on a real-world national-scale experimentation testbed at Smart Internet Lab. The results show that SUSTAIN-ATT&CK achieves combined precision and recall scores of 54.88% on CAM-LDS and 56.94% on testbed experimentation even when approximately 75% of private log records are withheld.",
@@ -1420,13 +1576,13 @@
     {
       "id": "2612.05442",
       "title": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
-      "abstract": "Recent multimodal approaches have incorporated textual information into time-series forecasting. However, most existing methods either use text as prompts or simply fuse it with time-series representations, implicitly assuming that all textual information is equally informative. We hypothesize that the usefulness of textual information depends on its semantic role and that different narratives should therefore be modeled differently during the forecasting process. Text may be redundant when historical observations are already sufficient, while noisy textual information may even degrade forecasting performance. To address this issue, we propose G2GTS (Grounding-to-Guidance Time-Series forecasting). G2GTS separates textual information into factual (grounding) and predictive (guidance) narratives, and introduces a two-stage sequential fusion framework together with a novel Dual-Narrative Integration (DNI) loss to jointly learn cross-modal alignment and role-conditioned disentanglement. Furthermore, a noise-aware gating mechanism adaptively regulates the predictive guidance signal through contrastive learning with perturbed textual representations. Collectively, these components provide a principled framework for addressing when, what, and how textual information should be incorporated into forecasting. Extensive experiments on the Time-MMD benchmark demonstrate the effectiveness of G2GTS across nine domains and eight forecasting backbones. Code is provided in the supplementary material.",
+      "abstract": "Recent multimodal approaches have incorporated textual information into time-series forecasting. However, most existing methods either use text as prompts or simply fuse it with time-series representations, implicitly assuming that all textual information is equally informative. We hypothesize that the usefulness of textual information depends on its semantic role and that different narratives should therefore be modeled differently during the forecasting process. Text may be redundant when historical observations are already sufficient, while noisy textual information may even degrade forecasting performance. To address this issue, we propose G2GTS (Grounding-to-Guidance Time-Series forecasting). G2GTS separates textual information into factual (grounding) and predictive (guidance) narratives and introduces a two-stage sequential fusion framework with a Dual-Narrative Integration (DNI) loss for role-conditioned alignment and latent decorrelation. Furthermore, a noise-aware gating mechanism adaptively regulates predictive guidance through margin-ranking supervision with perturbed textual representations. Collectively, these components provide a principled framework for addressing when, what, and how textual information should be incorporated into forecasting. Extensive experiments on the Time-MMD benchmark demonstrate the effectiveness of G2GTS across nine domains and eight forecasting backbones. The code is publicly available at https://github.com/Ewha-AI/G2GTS.",
       "authors": [
         "Yumi Lee, Seungyeon Rhee, Gyuri Byun, Jang-Hwan Choi"
       ],
       "published": "2026-12-03T10:38:24Z",
-      "updated": "2026-12-03T10:38:24Z",
-      "metadata_updated": "2026-12-04T00:00:00Z",
+      "updated": "2026-12-15T02:09:34Z",
+      "metadata_updated": "2026-12-16T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.05442",
       "pdf_url": "https://arxiv.org/pdf/2612.05442",
       "first_seen": "2026-12-04T09:41:55.624395Z",
@@ -15952,13 +16108,18 @@
       ]
     }
   ],
-  "last_success": "2026-12-16T01:13:50.240090Z",
-  "last_attempt": "2026-12-16T01:13:50.240090Z",
+  "last_success": "2026-12-16T21:45:36.385544Z",
+  "last_attempt": "2026-12-16T21:45:36.385544Z",
   "last_new_ids": [
-    "2612.21660",
-    "2612.21699",
-    "2612.21861",
-    "2612.22565"
+    "2612.23306",
+    "2612.23402",
+    "2612.23422",
+    "2612.23735",
+    "2612.23917",
+    "2612.24040",
+    "2612.24090",
+    "2612.24409",
+    "2612.24898"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -15966,8 +16127,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 7,
-    "records": 9002,
+    "pages": 8,
+    "records": 9809,
     "duplicates": 0
   }
 }
