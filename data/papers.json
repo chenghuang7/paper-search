@@ -2,6 +2,75 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.37275",
+      "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
+      "abstract": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small disturbances and do not capture vertical growth. Other products compare canopy height maps predicted at different dates, but this approach is often affected by noise in the individual predictions. We present SERA-D, a deep learning super-resolution model that directly predicts canopy height difference maps at 1 m resolution from Sentinel-1 and Sentinel-2 time series. It is trained on denoised differences between successive airborne laser scanning (ALS) acquisitions in France, with an encoder pretrained for canopy height mapping (SERA-H). We evaluate SERA-D on four test zones in France and one in Denmark, against six existing products. Our predicted growth is correlated with the ALS reference (r = 0.64 when aggregated to 100 m resolution, in the Bauges test zone, against at most 0.17 for the two available growth products), but its amplitude is underestimated. For disturbance detection, SERA-D offers the best balance between precision and recall among the products based on freely available satellite images. For medium-sized disturbances, between 100 and 400 m$^2$, SERA-D detects 52% of the events in the Bauges zone, against 17% for the best other Sentinel- or Landsat-based product. For disturbances larger than 400 m$^2$, SERA-D approaches the performance of FORMSpoT, which is based on 1.5 m SPOT-6/7 images. Our model detects 92% of the events with a precision of 86%, against 95% and 91% for FORMSpoT. In Denmark, SERA-D retains this advantage over the available products without retraining. Learning height changes directly from Sentinel-1 and Sentinel-2 time series is therefore a promising way to monitor forest dynamics at fine scale with freely available data.",
+      "authors": [
+        "Thomas Boudras, Ibrahim Fayad, Jean-Pierre Wigneron, Rasmus Fensholt, Martin Brandt, Ke Huang, Philippe Ciais"
+      ],
+      "published": "2026-12-22T15:20:07Z",
+      "updated": "2026-12-22T15:20:07Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.37275",
+      "pdf_url": "https://arxiv.org/pdf/2612.37275",
+      "first_seen": "2026-12-23T22:58:22.670729Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.36967",
+      "title": "Modeling Zeros, Positive values, and Heavy Tails: A Zero-Adjusted Gamma-Pareto Regression Approach",
+      "abstract": "High-frequency non-negative time series often contain frequent zeros, right-skewed positive values, and heavy upper tails, posing challenges for conventional zero-adjusted Gamma regression. We investigate a Gamma-Pareto splicing approach within a distributional regression framework. The resulting Zero-Adjusted Gamma-Pareto (ZAGP) distribution combines a point mass at zero, a Gamma bulk, and a Pareto upper tail, with positive-component mixing probabilities determined by the Gamma distribution at a splice threshold. We derive key distributional properties and develop likelihood-based estimation procedures, including numerical selection of the unknown threshold. A Monte Carlo study assesses parameter recovery under varying zero inflation, tail heaviness, and threshold exceedance frequencies. We implement ZAGP within Generalized Additive Models for Location, Scale and Shape (GAMLSS), allowing the zero probability, Gamma parameters, and Pareto tail shape to depend separately on covariates. We apply the framework to readjust hourly precipitation from the North American Regional Reanalysis (NARR), using CONUS404 as the reference at seven Connecticut stations. Out-of-sample comparisons with zero-adjusted Gamma regression and unadjusted NARR show improved prediction accuracy for large observed precipitation amounts and generally lower overall RMSE, although improvements do not extend uniformly to other error measures.",
+      "authors": [
+        "Rohan Hemant Chhatre, Nalini Ravishanker, James O'Donnell"
+      ],
+      "published": "2026-12-22T12:59:46Z",
+      "updated": "2026-12-22T12:59:46Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.36967",
+      "pdf_url": "https://arxiv.org/pdf/2612.36967",
+      "first_seen": "2026-12-23T22:58:22.670729Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.36762",
+      "title": "Conformal Prediction for Multivariate Time Series over Graphs",
+      "abstract": "Conformal prediction (CP) is a model-free uncertainty quantification framework that produces prediction regions with guaranteed coverage. In this work, we study CP in forecasting tasks for multivariate time series over graphs. We propose new graph-aware non-conformity scores whose ellipsoidal shape is estimated from fewer residuals than nodes via graph regularization. The shape regularization is viewed as averaging over graph-informed additive and multiplicative random perturbations of the prediction residuals. Additive perturbations, which correspond to graph filtering of the prediction residuals, shrink the shape toward a graph prior, whereas multiplicative perturbations preserve correlations between nearby nodes and attenuate those between distant ones. We use the resulting scores in two novel conformal procedures. A sliding-window scheme recomputes the prediction region from a window of the most recent residuals. We establish its finite-sample coverage under $m$-dependent residuals and show that the graph reduces the variance of the estimated shape. An online algorithm recursively updates the region with every new residual and provably yields long-run coverage for arbitrary residual sequences. We reveal the key role of the graph in maintaining a well-conditioned shape and in shortening the memory needed to track distributional drift. Experiments on synthetic and real-world graph time series show reductions of up to $45\\%$ in per-dimension volume relative to graph-agnostic baselines, at comparable empirical coverage.",
+      "authors": [
+        "Sonakshi Dua, Sundeep Prabhakar Chepuri, and Gonzalo Mateos"
+      ],
+      "published": "2026-12-22T10:51:41Z",
+      "updated": "2026-12-22T10:51:41Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.36762",
+      "pdf_url": "https://arxiv.org/pdf/2612.36762",
+      "first_seen": "2026-12-23T22:58:22.670729Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.35789",
+      "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+      "abstract": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+      "authors": [
+        "Gerardo Pastrana, Anoushka Vyas, Sina Khoshfetrat Pakazad, Henrik Ohlsson"
+      ],
+      "published": "2026-12-21T20:15:23Z",
+      "updated": "2026-12-21T20:15:23Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.35789",
+      "pdf_url": "https://arxiv.org/pdf/2612.35789",
+      "first_seen": "2026-12-23T22:58:22.670729Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
       "id": "2612.34534",
       "title": "Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification",
       "abstract": "Tabular foundation models (TFMs) predict labels for unseen instances without task-specific training, by using labelled rows as context. Beyond tabular data, TFMs have been extended successfully to time series forecasting and classification, but their application to segmentation remains underexplored. Segmentation requires two properties that TFMs do not provide out of the box: temporal information, because they treat rows as an unordered set, and label persistence, because they predict each row independently. We propose a neurosymbolic TFM approach that includes both properties at inference time. Window features give each row information from its neighbouring steps, and a symbolic decoder enforces label persistence on the TFM predictions. We evaluate the approach on subsurface stratification, the geological task of identifying layers from signals measured over depth. By substituting depth for time, stratification is formulated as a time series segmentation task. On synthetic and real data, our approach outperforms or matches segmentation models, despite only using simple domain knowledge. Our insight suggests that imposing symbolic structure at inference time is enough to turn TFMs into competitive segmenters, a route that may extend to other segmentation tasks.",
@@ -157,6 +226,23 @@
       "url": "https://arxiv.org/abs/2612.33984",
       "pdf_url": "https://arxiv.org/pdf/2612.33984",
       "first_seen": "2026-12-22T21:58:57.945800Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.37399",
+      "title": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+      "abstract": "Accurate and physically consistent forecasting of complex spatiotemporal phenomena remains a fundamental challenge in artificial intelligence for science. Although physics-informed learning incorporates domain-specific knowledge into predictive models, extending temporal physical constraints to high-dimensional spatial fields while maintaining computational efficiency remains challenging. We propose PINT-JEPA, a spatiotemporal physics-informed learning framework that extends Physics-Informed Neural Time Series Models (PINT) through Joint-Embedding Predictive Architectures (JEPA). Unlike the original PINT framework, which primarily models temporal dynamics, PINT-JEPA jointly captures spatial dependencies and temporal evolution through physics-informed latent predictive learning. The framework integrates latent-space prediction, lightweight physical-state decoding, and regularization derived from ordinary and partial differential equations to encourage temporal periodicity, spatial coherence, and physically consistent evolution without repeated high-dimensional reconstruction. Using ERA5 reanalysis data from WeatherBench, we propose an experimental protocol to investigate long-horizon forecasting, spatial generalization, and robustness under limited observations. Comparative experiments and ablation studies are designed to evaluate predictive accuracy, physical consistency, computational efficiency, and the contributions of individual physical constraints. By bridging physics-informed learning and joint-embedding predictive architectures, PINT-JEPA provides a methodological foundation for scalable and physically grounded scientific forecasting of complex dynamical systems.",
+      "authors": [
+        "Keonvin Park, Yeonseok Lee"
+      ],
+      "published": "2026-12-21T03:07:19Z",
+      "updated": "2026-12-21T03:07:19Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.37399",
+      "pdf_url": "https://arxiv.org/pdf/2612.37399",
+      "first_seen": "2026-12-23T22:58:22.670729Z",
       "topics": [
         "time-series-forecasting"
       ]
@@ -3098,13 +3184,13 @@
     {
       "id": "2611.39396",
       "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding",
-      "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
+      "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices and the split point in the middle of the network, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses. When the split point is placed after the first or the second layer, as in edge-to-cloud inference, the same codes reduce the accuracy by at most $0.68\\%$ and increase the forecasting error by at most $1.8\\%$.",
       "authors": [
         "Alexandros Iosifidis"
       ],
       "published": "2026-11-29T06:36:36Z",
-      "updated": "2026-12-09T18:50:18Z",
-      "metadata_updated": "2026-12-10T00:00:00Z",
+      "updated": "2026-12-21T19:14:30Z",
+      "metadata_updated": "2026-12-23T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.39396",
       "pdf_url": "https://arxiv.org/pdf/2611.39396",
       "first_seen": "2026-12-01T19:19:51.476271Z",
@@ -16918,37 +17004,14 @@
       ]
     }
   ],
-  "last_success": "2026-12-22T21:58:57.945800Z",
-  "last_attempt": "2026-12-22T21:58:57.945800Z",
+  "last_success": "2026-12-23T22:58:22.670729Z",
+  "last_attempt": "2026-12-23T22:58:22.670729Z",
   "last_new_ids": [
-    "2612.29573",
-    "2612.29827",
-    "2612.29960",
-    "2612.30136",
-    "2612.30165",
-    "2612.30433",
-    "2612.30439",
-    "2612.30716",
-    "2612.31177",
-    "2612.31504",
-    "2612.31805",
-    "2612.32268",
-    "2612.32583",
-    "2612.32814",
-    "2612.32827",
-    "2612.32872",
-    "2612.32973",
-    "2612.33311",
-    "2612.33863",
-    "2612.33984",
-    "2612.34027",
-    "2612.34053",
-    "2612.34075",
-    "2612.34192",
-    "2612.34208",
-    "2612.34242",
-    "2612.34302",
-    "2612.34534"
+    "2612.35789",
+    "2612.36762",
+    "2612.36967",
+    "2612.37275",
+    "2612.37399"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -16956,8 +17019,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 8,
-    "records": 9848,
+    "pages": 11,
+    "records": 13458,
     "duplicates": 0
   }
 }
