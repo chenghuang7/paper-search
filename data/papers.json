@@ -2,6 +2,181 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.39630",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
+      "authors": [
+        "Felix Divo, Paul Rabich, Maurice Kraus, Ruben H\\\"arle, Simon Kohaut, Patrick Ahrend, Devendra S. Dhami, Kristian Kersting"
+      ],
+      "published": "2026-12-23T18:01:01Z",
+      "updated": "2026-12-23T18:01:01Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39630",
+      "pdf_url": "https://arxiv.org/pdf/2612.39630",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.39519",
+      "title": "Quantum-kernel diagnostics for multivariate time-series forecasting",
+      "abstract": "Quantum kernel methods map classical data into high-dimensional quantum state spaces for prediction, and geometric diagnostics have been proposed to screen promising circuits before training. Geometric difference measures how strongly a quantum similarity matrix departs from a classical reference, yet its reliability on real-world time series under regularization and hardware noise remains unclear. Here we show across five electricity markets, multi-season tests, and IBM superconducting processors that geometric difference fails to rank time-series forecasters and inverts against accuracy when regularized or minimized over rich classical kernel families. Spectral bounds and synthetic controls link this inversion to unit-diagonal trace conservation and exponential quantum-state concentration, whereas target-aware alignment preserves shortlist quality and a Weyl bound with finite-shot and Bloch-vector diagnostics quantifies how measurement perturbations inflate geometric difference without degrading accuracy. These results establish target-subspace alignment, temporal baselines, and perturbation checks as essential foundations for evaluating quantum kernels on sequential data.62 pages, 10 figures, including Supplementary Information",
+      "authors": [
+        "Bruna G. M. Ara\\'ujo, Jenny Holzbauer, Mitchell Bordelon, Jean Utke, David E. Bernal Neira"
+      ],
+      "published": "2026-12-23T17:05:41Z",
+      "updated": "2026-12-23T17:05:41Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39519",
+      "pdf_url": "https://arxiv.org/pdf/2612.39519",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.39054",
+      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
+      "abstract": "Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on this view, we propose the Sufficient Patch Selector (SPS), a plug-in module for information-preserving patch selection. SPS constructs spectrally guided multi-scale candidate intervals from dominant temporal periods, then learns to retain a compact subset that preserves the predictive distribution induced by the full lookback sequence. To train SPS, we introduce an approximate posterior-preservation objective that matches the selected-patch predictive distribution to a full lookback reference, encouraging retained patches to be sufficient for prediction. We further propose Information Preservation Sufficiency (IPS), a metric that quantifies how well a patching strategy preserves full lookback predictive information. Across standard multivariate forecasting benchmarks and multiple patch-based backbones, SPS improves information preservation and achieves strong forecasting accuracy while retaining fewer patches than existing patching baselines.",
+      "authors": [
+        "Artyom Stitsyuk, Jaesik Choi"
+      ],
+      "published": "2026-12-23T13:08:43Z",
+      "updated": "2026-12-23T13:08:43Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.39054",
+      "pdf_url": "https://arxiv.org/pdf/2612.39054",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.38862",
+      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "abstract": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields lower Winkler scores than grouping them into the same number of calendar bins. Experiments compare calibrators for the Conformal Interval State-Space Network (CISSN) on identical forecast errors across six public datasets. Matched calendar bins scored lower in all 14 settings where daily error profiles stayed stable across the two calibration halves. Those settings spanned three series and included DLinear and PatchTST-lite forecasts. These findings are descriptive because the stability threshold followed inspection of the comparisons and the evaluation reused test splits. State clusters were also evaluated against flat conformal intervals of constant width for each lead and channel. At horizon H=336 and nominal coverage 0.90, relative score changes were -1.07% for Electricity Consuming Load (ECL) forecasts issued at the same hour each day and -23.1% for solar power (Solar) forecasts. Coverage fell from 0.894 to 0.890 on ECL and from 0.856 to 0.838 on Solar. For ECL forecasts issued across all hours at H=336, flat calibration over both calibration halves gave the lowest score. A quantile regret decomposition explains how encoding calendar phase alone can beat flat calibration.",
+      "authors": [
+        "Emanuele Nardone"
+      ],
+      "published": "2026-12-23T11:19:02Z",
+      "updated": "2026-12-23T11:19:02Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38862",
+      "pdf_url": "https://arxiv.org/pdf/2612.38862",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.38801",
+      "title": "Controlled Property Editing in Time-Series Foundation Model Representations",
+      "abstract": "Time-series foundation models can produce accurate forecasts without revealing whether interpretable temporal attributes are accessible to controlled intervention. We study this question through Property Editing in Time-Series Foundation Model Representations (PETS-FMR): dominant frequency in synthetic sinusoids and heart rate in synthetic electrocardiograms (ECGs). A decoder-conditioned $\\beta$-variational autoencoder reconstructs a frozen model's hidden state from a continuous residual code and categorical conditioning embeddings. Replacing the rate embedding while retaining the residual code provides a mechanism for controlling the downstream output rate. Results from controlled experiments are presented with Chronos-2, TimesFM, and Sundial. Sinusoidal frequency transitions produce mean shifts close to the expected value across all three models. Similarly for synthetic ECGs, Chronos-2 and TimesFM produce the expected heart-rate shifts in beats per minute (BPM). Frequency probes on Chronos-2 recover the rate label from original and reconstructed hidden states with near-perfect accuracy, while the evaluated residual-code probe performs near chance. Together, these results support representation editing as a diagnostic of rate controllability, while distinguishing decodability from intervention effects and identifying the limits of synthetic, discrete-rate evaluation.",
+      "authors": [
+        "Alessandro Pagani, Marco Cominelli, Liying Han, Gaofeng Dong, Sergio Benini, Francesco Gringoli, Mattia Savardi, Mani B. Srivastava, Trevor Bihl, Erik P. Blasch, Daniel O. Brigham, Kara Combs, Lance M. Kaplan, Federico Cerutti"
+      ],
+      "published": "2026-12-23T10:40:24Z",
+      "updated": "2026-12-23T10:40:24Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38801",
+      "pdf_url": "https://arxiv.org/pdf/2612.38801",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.38722",
+      "title": "Robust Operator Learning under Realistic Noise",
+      "abstract": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental interference corrupt real measurements with heavy-tailed, spatially or temporally correlated noise. Here we show that robustness does not have to come at a higher computational or pre-processing cost. By training an operator to match the distribution of a batch of predictions to the distribution of their noisy targets, rather than forcing each individual prediction to fit its own possibly corrupted label, we obtain neural operators that are robust to realistic noise by design, without a separate denoising stage, an architectural change, or access to clean reference data. A first-order perturbation theory explains why: each distributional metric propagates noise through its own influence operator, so which one is most robust depends on the data geometry of each problem. Tested across three domains as different as turbulent fluid flow fields, cardiovascular hemodynamic signals, and electrical grid time series, the proposed approach turns brittle surrogate models into stable ones, cutting test error by up to 30\\% under heavy-tailed noise while remaining broadly competitive with standard training on clean data. As neural operators move from benchmarks into real instruments and clinics, this offers a simple, architecture-agnostic approach for making them trustworthy.",
+      "authors": [
+        "Ramzi Dakhmouche, Lydia Aslanidou, Ivan Lunati, and Hossein Gorji"
+      ],
+      "published": "2026-12-23T09:45:43Z",
+      "updated": "2026-12-23T09:45:43Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38722",
+      "pdf_url": "https://arxiv.org/pdf/2612.38722",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.38648",
+      "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
+      "abstract": "When traffic through a maritime chokepoint falls sharply, planners who depend on the passage must decide within days whether to plan for a return to normal. We ask how often that assumption is right and what it costs when it is wrong. Using daily satellite-derived transit counts for 28 chokepoints from January 2019 to September 2026, we identify 334 sharp first-week falls at 26 passages and follow each for a further 60 days. The median fall keeps 24% of its first-week depth, but 28% of falls keep at least half (95% interval 21-36%), against 6% in a noise-only placebo. We then compare day-seven scenario forecasts. Assuming recovery is accurate for most falls and very wrong for a few. An equal-weight pool of a recovery scenario and a hold scenario has no significantly different average score from recovery, but large errors fall from 5.4% to 0.6% of falls, and losses are significantly lower for planners who need dependable throughput. We prove that equal weights minimise a bound on worst-case regret between the two scenarios. A case study of the July 2026 Red Sea attacks shows a jump-diffusion and two versions of a time-series foundation model centred near pre-event traffic while observed traffic stayed 25% below it. There, a simple hold scenario and PHINN-2, a topology-conditioned generative forecasting model, both did better than the pool. The pool is therefore insurance and not a best forecast. For sustainment planning in contested waters, the recovery assumption should be stated, priced and hedged.",
+      "authors": [
+        "Jayabrata Bhaduri, Emre Yusuf"
+      ],
+      "published": "2026-12-23T09:10:22Z",
+      "updated": "2026-12-23T09:10:22Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38648",
+      "pdf_url": "https://arxiv.org/pdf/2612.38648",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.38617",
+      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+      "abstract": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR.",
+      "authors": [
+        "Songlin Du, Zhijian Zhou, Xinyu Su, Ling Luo, Uwe Aickelin"
+      ],
+      "published": "2026-12-23T08:55:12Z",
+      "updated": "2026-12-23T08:55:12Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38617",
+      "pdf_url": "https://arxiv.org/pdf/2612.38617",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.38200",
+      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "abstract": "Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid. Mapping the readings onto a grid requires choices that change what a downstream model sees, and interpolation reads values that arrive later, which rules it out online. We propose to treat causal state estimation as an explicit intermediate task: at every event time, estimate the current value of every channel from the readings available up to that time only. Our framework is a causal estimator that embeds each reading by its value, summarizes each channel's recent readings and lets the channels exchange information through attention. Pre-trained once on a synthetic corpus of controlled and autonomous dynamical systems, it is applied to real systems without further training. To compare it with Time-Series Foundation Models (TSFMs), we recast state estimation as a forecasting problem with covariates; our estimator attains a lower mean squared error (MSE) and continuous ranked probability score (CRPS) than these models on all four public benchmark systems we evaluate, although they are orders of magnitude larger. Filling the missing history of four TSFMs with our causal estimates lowers their CRPS in 14 of 16 model-system pairs without retraining them, and a small read-out trained on the frozen estimator forecasts more accurately than every zero-shot TSFM on three of the four systems.",
+      "authors": [
+        "Omer Hazan, Zohar Sorek, Matan Pagi, Shahar Rapp, Hagai Ravid"
+      ],
+      "published": "2026-12-23T02:45:48Z",
+      "updated": "2026-12-23T02:45:48Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.38200",
+      "pdf_url": "https://arxiv.org/pdf/2612.38200",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.37910",
+      "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
+      "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
+      "authors": [
+        "Giorgio Panichi, Francesco Monzani, Enrico Prati"
+      ],
+      "published": "2026-12-22T20:48:00Z",
+      "updated": "2026-12-22T20:48:00Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.37910",
+      "pdf_url": "https://arxiv.org/pdf/2612.37910",
+      "first_seen": "2026-12-24T22:57:14.075163Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.37275",
       "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
       "abstract": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small disturbances and do not capture vertical growth. Other products compare canopy height maps predicted at different dates, but this approach is often affected by noise in the individual predictions. We present SERA-D, a deep learning super-resolution model that directly predicts canopy height difference maps at 1 m resolution from Sentinel-1 and Sentinel-2 time series. It is trained on denoised differences between successive airborne laser scanning (ALS) acquisitions in France, with an encoder pretrained for canopy height mapping (SERA-H). We evaluate SERA-D on four test zones in France and one in Denmark, against six existing products. Our predicted growth is correlated with the ALS reference (r = 0.64 when aggregated to 100 m resolution, in the Bauges test zone, against at most 0.17 for the two available growth products), but its amplitude is underestimated. For disturbance detection, SERA-D offers the best balance between precision and recall among the products based on freely available satellite images. For medium-sized disturbances, between 100 and 400 m$^2$, SERA-D detects 52% of the events in the Bauges zone, against 17% for the best other Sentinel- or Landsat-based product. For disturbances larger than 400 m$^2$, SERA-D approaches the performance of FORMSpoT, which is based on 1.5 m SPOT-6/7 images. Our model detects 92% of the events with a precision of 86%, against 95% and 91% for FORMSpoT. In Denmark, SERA-D retains this advantage over the available products without retraining. Learning height changes directly from Sentinel-1 and Sentinel-2 time series is therefore a promising way to monitor forest dynamics at fine scale with freely available data.",
@@ -1465,8 +1640,8 @@
         "Boshi Gao, Yianan Li, Yian Zha, Chenyu Jiang, Chunyu Wei, Xin Wang, Yueguo Chen"
       ],
       "published": "2026-12-11T06:24:31Z",
-      "updated": "2026-12-11T06:24:31Z",
-      "metadata_updated": "2026-12-14T00:00:00Z",
+      "updated": "2026-12-23T05:04:17Z",
+      "metadata_updated": "2026-12-24T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.18035",
       "pdf_url": "https://arxiv.org/pdf/2612.18035",
       "first_seen": "2026-12-15T05:11:19.189760Z",
@@ -17004,14 +17179,19 @@
       ]
     }
   ],
-  "last_success": "2026-12-23T22:58:22.670729Z",
-  "last_attempt": "2026-12-23T22:58:22.670729Z",
+  "last_success": "2026-12-24T22:57:14.075163Z",
+  "last_attempt": "2026-12-24T22:57:14.075163Z",
   "last_new_ids": [
-    "2612.35789",
-    "2612.36762",
-    "2612.36967",
-    "2612.37275",
-    "2612.37399"
+    "2612.37910",
+    "2612.38200",
+    "2612.38617",
+    "2612.38648",
+    "2612.38722",
+    "2612.38801",
+    "2612.38862",
+    "2612.39054",
+    "2612.39519",
+    "2612.39630"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -17020,7 +17200,7 @@
   "source": "oai",
   "retrieval_stats": {
     "pages": 11,
-    "records": 13458,
+    "records": 13552,
     "duplicates": 0
   }
 }
