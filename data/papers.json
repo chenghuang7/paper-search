@@ -2,6 +2,407 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.44799",
+      "title": "Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis",
+      "abstract": "Echo State Networks (ESNs) offer a way to model time series data using a recurrent reservoir and a trainable readout. This review examines how ESNs and related reservoir computing methods are represented in time series forecasting research. It combines a taxonomy of model design choices with a literature search on OpenAlex, title and abstract screening, bibliometric analysis, and classification of primary forecasting domains. The search covers publication dates from January 2001 through September 2026. Of 7,616 English-language records with abstracts, 726 meet the screening criteria. Publication activity has expanded substantially: 81.1% of the included records were published from 2020 onward. Synthetic and benchmark data form the largest primary domain, accounting for 35.5% of the corpus, while environmental applications and energy and natural resources account for 12.7% and 9.1%, respectively. Keyword and citation patterns likewise show a strong connection to chaotic prediction and nonlinear dynamics. The literature appears across physics, engineering, and neural-network outlets, with arXiv the most frequent indexed source. Domain information remains insufficient for 13.8% of included records. The review describes how the field has developed and provides a framework for subsequent full-text analysis of reservoir design, training, and forecast evaluation.",
+      "authors": [
+        "Alexander H\\\"au{\\ss}er"
+      ],
+      "published": "2026-12-28T12:58:51Z",
+      "updated": "2026-12-28T12:58:51Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44799",
+      "pdf_url": "https://arxiv.org/pdf/2612.44799",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.44768",
+      "title": "CropYield-Bench: A Benchmark for Multivariate Time Series-Based Crop Yield Forecasting",
+      "abstract": "District yield models are often tested on one to three years and scored with pooled R-squared, which mostly measures how districts differ. We release a German district yield benchmark: a public daily panel for ten field crops in 367 districts (2000-2025) with 69,418 official yields; a strict rolling protocol that predicts each year from 2010 to 2025 with models trained up to two seasons earlier; season-end and in-season tasks; and an evaluator with fixed folds. As the main baseline, YieldFormer-DE, an ensemble of three time-series transformers (iTransformer, Temporal Fusion Transformer, PatchTST) with a district error memory, has a mean absolute percentage error of 11.2% in a retrospective test on 2016-2025, years that also informed the first model versions, against 13.8% for the 5-year average. Gradient boosting on the same inputs is level and an untuned LSTM 0.6 points behind, so the transformers are competitive, not clearly better. About three quarters of the gain over the district normal is the national and state swing between good and poor years. Retrained on the splits of two published German studies and one operational system built on the second, the ensemble leads in five of eight cases. Data, code, models and the evaluator are public.",
+      "authors": [
+        "Roshan Kumar Gupta, Manisha Samal, Sreedeepthi Ramanath, Radu Timofte, and Fayaz Ali Dharejo"
+      ],
+      "published": "2026-12-28T12:35:54Z",
+      "updated": "2026-12-28T12:35:54Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44768",
+      "pdf_url": "https://arxiv.org/pdf/2612.44768",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.44650",
+      "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+      "abstract": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile loss by 2.75% without target recurrence and raised it by 1.83% with recurrence. Scaling the entire cross-series attention output in its original proportions reproduced 91.72% of the contrast in absolute savings. Can earlier observations guide the choice of intervention? In a separate study of 18,432 sets of histories, Chronos-2 always saw 2,048 observations. A learned rule seeing 1,024 beat the best fixed choice among four forecasts on a bounded criterion, yet saved only 0.04% of native loss before clipping. Earlier observations retained value for an ideal chooser. The learned rule showed no clear further gain. At 21 German stations amplification raised loss by 2.74% as issued but lowered it by 4.13% after matched smooth adjustment using the target history mean. Removing two influential stations preserved the adjusted gain and left the issued ranking uncertain.",
+      "authors": [
+        "Lilian Xu, Bertrand Hassani"
+      ],
+      "published": "2026-12-28T11:05:53Z",
+      "updated": "2026-12-28T11:05:53Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44650",
+      "pdf_url": "https://arxiv.org/pdf/2612.44650",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.44630",
+      "title": "HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings",
+      "abstract": "For robots to handle everyday objects as people expect, they need to know how people rate properties of those objects such as hardness and roughness. Human haptic attribute estimation provides this knowledge by predicting human ratings on haptic adjectives from an object's image and haptic signals. However, prior estimators learn how objects feel only from one of the few small rating datasets; their knowledge therefore stays largely confined to that dataset. We present HapCap, a human haptic attribute estimator built on large-scale pretrained models. A frozen time-series foundation model encodes the haptic signals, and a Vision-Language Model (VLM) reads the result together with the object image. Instead of training from scratch, we adapt the VLM with Low-Rank Adaptation (LoRA) on a small number of human ratings, which corrects what the VLM already knows about the feel of objects. We evaluate HapCap on 52 everyday objects from PHAC-2, a public dataset in which a robot touched each object and multiple people rated it on a set of haptic adjectives. On all four metrics, HapCap agrees with these ratings more closely than prior estimators trained only on the rating dataset (e.g., a mean absolute error of 0.42 vs. 0.45 on a 1-5 scale) and performs comparably to the best of them with half the training data. Beyond the ratings, HapCap outputs the rationale for each estimate as text and can thus caption the haptic attributes of objects from the haptic data of robots. The code will be made publicly available upon acceptance.",
+      "authors": [
+        "Michikuni Eguchi, Yuichi Hiroi, Norihisa Miki, and Takefumi Hiraki"
+      ],
+      "published": "2026-12-28T10:47:56Z",
+      "updated": "2026-12-28T10:47:56Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44630",
+      "pdf_url": "https://arxiv.org/pdf/2612.44630",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.44540",
+      "title": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
+      "abstract": "The easiest series to forecast should be those that are almost completely determined by their past. We show that the neural forecasters we tested fail on exactly these series: on simulated autoregressive series of this kind, the avoidable error is larger than the noise itself in 50-95% of the forecasts of 18 public foundation models and in 24% of the forecasts of transformers that we trained on autoregressive processes, while Burg's classical method almost never fails. What these networks lack is precision: their error depends on the power of the input and falls far too slowly when the noise falls. To probe this limit without any training, we fit a short linear filter to the context, let the unchanged network forecast the residual, and invert the filter. This reduces the failures to 1-27% for the public models and to 0.1% for our transformers. The precision of a network, measured once on simulated series, also tells in advance for which recorded signals the filter improves the first step (48 of 49 predicted cases on pulse, breathing, tides, ground motion and simulated chaos). If the filter is used only where this precision is insufficient, an increase of the error by 5% can be ruled out in 89 of the 90 cases on new data in which the filter was used. This safety has a cost: Toto 2.0 then fails on 14% of the nearly deterministic series instead of 1%. The improvement is limited to the first few steps of the forecast, and for autoregressive processes themselves Burg's method remains the better choice.",
+      "authors": [
+        "Yusuf Talha Ba\\c{s}ak (Istanbul Technical University, Istanbul, T\\\"urkiye), Yusuf Faruk G\\\"uldemir (Bo\\u{g}azi\\c{c}i University, Istanbul, T\\\"urkiye), Yousef Alkhanafseh (Istanbul Technical University, Istanbul, T\\\"urkiye), Ahmad Burak Ercan (Bo\\u{g}azi\\c{c}i University, Istanbul, T\\\"urkiye)"
+      ],
+      "published": "2026-12-28T09:31:18Z",
+      "updated": "2026-12-28T09:31:18Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44540",
+      "pdf_url": "https://arxiv.org/pdf/2612.44540",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.44525",
+      "title": "FAME: Factorized Astronomical Multimodal Embeddings",
+      "abstract": "Stellar astrophysics observes the same stars through instruments with vastly different noise, resolution and coverage, and some key properties, like stellar age, are measured by none of them alone. We present FAME, a foundation model for stellar astrophysics that combines seven modalities from six large-scale surveys via pretrained modality-specific encoders and a small alignment module. Its latent space is factorized into a shared and a residual subspace, so that alignment preserves what each modality holds alone, and the shared subspace is trained with a joint-embedding objective extended by a graph-Laplacian penalty over catalogued physical coordinates. Under frozen linear probing, FAME outperforms unaligned features, is more label-efficient than a single-latent alignment baseline, and leads each of four existing astrophysics foundation models on at least five of seven targets. When the surveys that measure activity or $v\\sin i$ are withheld, FAME still recovers them ($R^2=0.53$ and $0.62$), where a supervised model trained under the same schedule retains little ($0.08$ and $0.16$). Rare stellar populations are better decoded from the residual subspace, and the representation supports cross-modal spectral generation. To our knowledge, FAME is the first stellar foundation model to combine time series, spectra and astrometry at the million-star scale. Code: https://github.com/IlayMalinyak/FAME",
+      "authors": [
+        "Ilay Kamai, Hagai B. Perets, Alex M. Bronstein"
+      ],
+      "published": "2026-12-28T09:07:55Z",
+      "updated": "2026-12-28T09:07:55Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44525",
+      "pdf_url": "https://arxiv.org/pdf/2612.44525",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.44358",
+      "title": "Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation",
+      "abstract": "This study investigates the role of strut positional information in data-driven time-series prediction of axial forces during staged excavation. An encoder-only Transformer was trained on simulated axial-force responses, either alone or supplemented with different positional descriptors: installation depth, relative installation depth, and installation order. A numerical database comprising 6,300 finite element analyses covering diverse excavation and support conditions was used for model training and evaluation. Compared with a baseline model trained on the axial-force response alone (R2 = 0.797), the models incorporating installation depth and relative installation depth yielded the largest improvements in predictive accuracy, with R2 increasing to 0.839 and 0.836, respectively, while installation order yielded a smaller improvement (R2 = 0.813). Permutation feature importance analysis confirmed that the models actually relied on these descriptors, rather than simply benefiting form having an extra input. A pairwise similarity analysis further showed that struts at similar positions tend to show similar axial-force response patterns, offering a plausible explanation for these improvements. The improvement became more pronounced at longer prediction horizons and was consistently observed across different time-series prediction architectures. When the numerically trained models were applied to field measurements without additional training or fine-tuning, incorporating installation depth likewise improved R2 from 0.822 to 0.888. These results demonstrate that positional information provides complementary predictive value for improving strut axial-force prediction.",
+      "authors": [
+        "Jihoon Kim and Heejung Youn"
+      ],
+      "published": "2026-12-28T06:57:23Z",
+      "updated": "2026-12-28T06:57:23Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44358",
+      "pdf_url": "https://arxiv.org/pdf/2612.44358",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.44281",
+      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+      "abstract": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both heuristics on validation, leads greedy and evolutionary search, and surpasses random search in a fraction of the rounds while post-training far fewer specialists. On CB-II and fev-bench-mini across three univariate and multivariate generalists (4M--28M), its portfolios achieve modest test gains over the frequency heuristic in five of six settings and remain competitive with large TSFMs. Evaluating all search candidates further shows that validation gains carry over reliably on tasks with many forecasts. On smaller tasks, this analysis clarifies how fitting ensemble weights and searching on the same validation split inflates scores and offers practical guidance for model selection.",
+      "authors": [
+        "Quang Truong and Jiliang Tang and Liang Wu"
+      ],
+      "published": "2026-12-28T05:37:58Z",
+      "updated": "2026-12-28T05:37:58Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.44281",
+      "pdf_url": "https://arxiv.org/pdf/2612.44281",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.43554",
+      "title": "High-dimensional autoregressive time series modeling for realized volatility matrices",
+      "abstract": "Symmetric matrix-valued time series play an important role in economics and finance, where forecasts of realized volatility matrices inform portfolio allocation and risk management. This paper proposes a symmetric matrix autoregressive model with symmetry-preserving bilinear forms, and a low Tucker rank constraint is imposed to the tensor formed by coefficient matrices. The resulting model yields shared low-dimensional response and predictor spaces, and hence a low-dimensional representation of variation across lags. For directly observed matrices, non-asymptotic estimation error bounds are established for the coefficient matrices under the corresponding restricted design conditions. When realized volatility matrices estimated from high-frequency data are used as proxies for latent integrated volatility matrices, the bounds are extended to account for both volatility-estimation and sample-centering errors under a conditional concentration assumption. Simulation experiments evaluate the finite-sample performance of the proposed methodology, and a rolling-window evaluation using data on 200 constituents of the Standard & Poor's 500 index shows that the method achieves lower one-step-ahead mean squared prediction errors than each of the three benchmarks.",
+      "authors": [
+        "Huiling Yuan and Kexin Lu and Lan Li and Guodong Li"
+      ],
+      "published": "2026-12-27T13:39:25Z",
+      "updated": "2026-12-27T13:39:25Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43554",
+      "pdf_url": "https://arxiv.org/pdf/2612.43554",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43323",
+      "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
+      "abstract": "Predicting complete video-engagement trajectories requires choosing an appropriate representation, ranging from independent pointwise neural networks to time-series models. We show that structured curves whose coordinates are learned from evolving video representations outperform these alternatives by combining the geometric structure of engagement trajectories with the predictive power of neural networks. Our framework selects parameterized curve families and jointly optimizes their composition. We model audience occupancy of videos by combining cumulative joining and exiting curves, with a causal GRU predicting exit-curve coordinates from evolving video representations. Our structured representation outperforms pointwise neural networks, shared along-curve predictors, and established time-series and event-time methods. We further demonstrate its effectiveness in online prediction and session-union occupancy settings, and its robustness to cross-audience transfer through watch-style conditioning. Together, these results establish structured curves as an accurate, flexible, and transferable representation of video engagement.",
+      "authors": [
+        "Ashish Kumar, Vasu Sharma, Gang Tan"
+      ],
+      "published": "2026-12-27T07:30:44Z",
+      "updated": "2026-12-27T07:30:44Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43323",
+      "pdf_url": "https://arxiv.org/pdf/2612.43323",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43267",
+      "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
+      "abstract": "When does post-hoc conformal recalibration improve proper scoring rules, and when does finite-sample estimation error or discrimination loss degrade them? We establish a unified theory bridging conformal prediction and proper scoring rules across densities, intervals, distributions, and class probabilities. First, we formalize the exact miscalibration-discrimination (MCB-DSC) criterion: conformal recalibration strictly improves expected proper score $S$ if and only if $\\Delta\\mathrm{MCB} > \\Delta\\mathrm{DSC}$. For fixed location-scale predictors $(\\hat\\mu, \\hat\\sigma)$, locally normalized scores replace the homoscedastic single-shape floor $I(R; X)$ by $I(Z; X)$ and remove parametric misspecification $\\mathrm{KL}(\\bar p_Z \\,\\|\\, h_{\\mathrm{param}})$. Second, global PIT recalibration yields nonnegative log-score gain $\\mathrm{KL}(P_U \\,\\|\\, \\mathrm{Unif}[0,1])$ yet can strictly worsen raw-scale CRPS and every non-median quantile loss ($+1/945$ smooth; $+30.5\\%$ two-regime). Third, for split CQR, we derive the exact break-even law $\\mathcal{G}_{\\mathrm{IS}} = ((b - \\tau)^2 - D_n) / \\alpha$: expected Interval Score improves precisely when initial coverage error exceeds $\\sqrt{D_n}$ (e.g., $n = 9$ CQR yields $\\mathbb{E}[\\mathrm{IS}_{0.2}] = 103/110 < 1$ from $[0,1]$ but worsens $[0.09, 0.91]$), and $n \\ge 33, 222, 899$ ($39, 229, 899$ for integer ranks) for $5, 2, 1$ pp errors at $\\tau = 0.90$. Fourth, we prove a finite-sample Venn-Abers oracle inequality ($\\le 2\\sqrt{2/N}$ log loss, $\\le \\sqrt{2/N}$ Brier) and $O(n^{-2})$ ROC AUC bounds, and introduce ScoreGuidedConformal, preserving exact split validity while preventing $\\Delta\\mathrm{DSC}$ collapse on bimodal laws. Controlled ablations, bimodal CORP audits, 240 tabular cells, TabArena-v0.1, 407 time-series datasets evaluated with multi-level fold AMCE, and 53 Lean 4.35 arithmetic identities accompany the theory.",
+      "authors": [
+        "Valery Manokhin"
+      ],
+      "published": "2026-12-27T06:11:25Z",
+      "updated": "2026-12-27T06:11:25Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43267",
+      "pdf_url": "https://arxiv.org/pdf/2612.43267",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43224",
+      "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
+      "abstract": "Multivariate time series contain variables with different temporal response scales. A fixed temporal filter can underrepresent this variation. A large cross-variable model can also add cost without improving every channel. This paper proposes VarLagNet, a compact forecasting architecture that adapts temporal filtering at the variable level. A bank of depthwise filters samples several fixed dilation scales. A small gate uses the observed input window to assign a separate mixture to each variable. A static low-rank map then shares information across variables. A shared linear head predicts the full future horizon in one pass. Experiments on seven real-world benchmarks show that VarLagNet achieves competitive forecasting accuracy with low computational overhead.",
+      "authors": [
+        "Zihao Lv"
+      ],
+      "published": "2026-12-27T04:30:23Z",
+      "updated": "2026-12-27T04:30:23Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43224",
+      "pdf_url": "https://arxiv.org/pdf/2612.43224",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43044",
+      "title": "Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations",
+      "abstract": "Small errors in the initial condition limit how long chaotic flows can be forecast. Recurrence-free quantum reservoir computers (RF-QRCs) learn low-dimensional chaotic dynamics and their invariant properties from data with few qubits. However, the number of rotations that encode the input in the quantum circuit grows with the dimension of the system. In this paper, we introduce the convolutional autoencoded recurrence-free quantum reservoir computer (CAE-RFQRC) to forecast high-dimensional chaotic dynamics. The CAE-RFQRC nonlinearly compresses the field onto a low-dimensional latent space with a convolutional autoencoder, propagates the latent state in time with an RF-QRC, and decodes the forecast. We test the CAE-RFQRC on the Kuramoto-Sivashinsky equation, simulating the quantum circuits exactly, without sampling noise. First, the autoencoder compresses the field from 512 degrees of freedom to 8 or 10 latent variables, which preserve the Kaplan-Yorke dimension of the attractor. Second, with these latent spaces, the time-accurate forecast in closed loop lengthens as qubits are added, up to approximately 5 Lyapunov times on average with 13 qubits. Third, the RF-QRCs reproduce the long-term statistics and the invariant properties: for each latent space, the leading Lyapunov exponent averaged over the RF-QRCs with the two largest numbers of qubits is within approximately 1% of that of the reference solution, and the Kaplan-Yorke dimension within 0.5%. Even with 10^7 measurements per time step, one RF-QRC trained on exact probabilities loses accuracy within a fraction of a Lyapunov time. This work opens opportunities for forecasting high-dimensional chaotic systems, and inferring their invariant properties, with RF-QRCs of few qubits.",
+      "authors": [
+        "Adrien Venot Marco, Osama Ahmed, Luca Magri"
+      ],
+      "published": "2026-12-26T21:31:31Z",
+      "updated": "2026-12-26T21:31:31Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43044",
+      "pdf_url": "https://arxiv.org/pdf/2612.43044",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43018",
+      "title": "SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting",
+      "abstract": "Forecasting vegetation dynamics over decades requires learning from both seasonal cycles and long-term trends. Accurate forecasting over such timescales is challenging because ecosystems carry legacy effects of past disturbances, climatic variability, and recovery that shape future vegetation responses. However, existing deep learning methods for satellite image time series operate on short temporal windows of weeks to months. They do not capture the multidecadal patterns that encode this ecological memory. We present Seasonal Vision Transformer (SeasonalViT), a transformer-based model that processes 140 seasonal Landsat NDVI observations per location, collected over 35 years. The model separates vegetation dynamics into two temporal scales: within-year phenological transitions and across-year trends spanning decades. Rather than predicting absolute NDVI values, it forecasts deviations from the most recent same-season observation. The prediction horizon is flexible, ranging from one season to multiple years. This anchoring reduces sensitivity to differences among the four Landsat sensors. Training combines masked reconstruction pretraining with self-supervised forecasting fine-tuning, requiring no manual annotations. Alongside the model, we introduce Global Seasonal NDVI Archive, a dataset of 250,000 globally distributed locations with seasonal NDVI composites covering 1990-2024 at 30[m] resolution. We evaluate against eight baselines spanning statistical, machine learning, and deep spatio-temporal methods. SeasonalViT achieves the best performance under spatial, temporal, and combined distribution shift. The advantage is the greatest for land covers with structured interannual dynamics, such as forests and cropland.",
+      "authors": [
+        "Ido Faran, Nathan S. Netanyahu, Maxim Shoshany"
+      ],
+      "published": "2026-12-26T20:14:00Z",
+      "updated": "2026-12-26T20:14:00Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43018",
+      "pdf_url": "https://arxiv.org/pdf/2612.43018",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.43013",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "abstract": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems.",
+      "authors": [
+        "Ido Faran, Nathan S. Netanyahu, Elena Roitberg, Maxim Shoshany, Fadi Kizel"
+      ],
+      "published": "2026-12-26T20:07:58Z",
+      "updated": "2026-12-26T20:07:58Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.43013",
+      "pdf_url": "https://arxiv.org/pdf/2612.43013",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.42950",
+      "title": "Patterns Persist, Expressions Change: Long-Horizon Time-Series Forecasting via Temporal Pattern Deformation",
+      "abstract": "Long-horizon forecasting implicitly relies on temporal patterns observed in history remaining informative beyond the observed window. Under structured non-stationarity, recurring patterns may remain informative even as their future expressions change in amplitude, phase, and cross-channel temporal alignment. We term this variation \\textbf{temporal pattern deformation}. Existing methods model related phenomena through statistical shifts, spectral variation, latent dynamics, or future phase evolution. We focus on structured second-order non-stationarity arising when amplitude--phase modulation makes the variance or fixed-lag autocovariance depend on cycle position. We introduce \\textbf{NSTime}, which applies a recursive moving-average decomposition to form a smoothed background and a hierarchy of detail residuals. Each detail residual is represented by an amplitude--phase component and a residual component. Continuous Circular Temporal Generators (CCTG) map historical and forecast time points onto shared differentiable cyclic coordinates, with learned channel offsets representing persistent channel-level temporal shifts. Along these coordinates, the AM--PM Non-Stationary Forecasting (NSF) module evaluates learned amplitude and phase fields over the historical and forecast intervals, while a residual path captures dynamics beyond the amplitude--phase formulation. Across 11 benchmarks, NSTime ranks first in 16 of 22 dataset--metric comparisons, including ties, and in the top two in 19.",
+      "authors": [
+        "Hao Liu, Lirui Deng, Chun Yang, Bowen Zhang, Xiaobin Zhu, Xucheng Yin"
+      ],
+      "published": "2026-12-26T17:37:24Z",
+      "updated": "2026-12-26T17:37:24Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.42950",
+      "pdf_url": "https://arxiv.org/pdf/2612.42950",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.42882",
+      "title": "Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models",
+      "abstract": "Cryptocurrency forecasting studies increasingly incorporate sentiment information, assuming that textual signals improve predictive performance. However, the independent predictive value of news-derived sentiment remains insufficiently understood. This study examines the predictive utility and limitations of LLM-derived news sentiment for Bitcoin price forecasting. We construct a large-scale cryptocurrency news corpus and use two independent large language models (LLMs), DeepSeek-R1 and a quantized LLaMA 3 8B Instruct model, to generate structured sentiment representations capturing directional impact, expected timeframe, and impact intensity. These representations support qualitative analysis, quantitative classification, source-level reliability assessment, and forecasting experiments. Processed datasets and implementation code are publicly released to support reproducibility. Results show weak predictive utility for short-term Bitcoin price direction. Across 1- to 24-hour horizons, classification performance remains close to chance, with weighted F1-scores of approximately 50-51% and Cohen's kappa values near zero. Predictive reliability varies substantially across news providers, indicating that source identity matters more than model architecture or temporal filtering. Although news-informed adjustments produce modest numerical improvements in Chronos, a pretrained time-series forecasting model, Diebold-Mariano tests reveal no statistically significant forecasting gains. These findings challenge optimistic assumptions about the predictive power of news-derived sentiment in cryptocurrency markets and underscore the need for rigorous statistical validation, reproducibility, and source-aware evaluation.",
+      "authors": [
+        "Maryam Fakhari and Mehran Safayani"
+      ],
+      "published": "2026-12-26T15:24:25Z",
+      "updated": "2026-12-26T15:24:25Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.42882",
+      "pdf_url": "https://arxiv.org/pdf/2612.42882",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.42862",
+      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
+      "abstract": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments.",
+      "authors": [
+        "Ammara Laeeq, Jie Li, Usman Adeel and Muhammad Laeeq Aslam"
+      ],
+      "published": "2026-12-26T15:02:29Z",
+      "updated": "2026-12-26T15:02:29Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.42862",
+      "pdf_url": "https://arxiv.org/pdf/2612.42862",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.42775",
+      "title": "Bursty dynamics reveal hidden coordination without observable links",
+      "abstract": "Coordination in societies, markets and digital platforms is often inferred from observable interaction networks. However, real-world coordination often unfolds across different platforms and partially observed data sources, leaving little or no explicit connectivity to observe. This challenge may intensify as AI agents populate digital environments and pursue shared objectives without forming observable networks. Here, we show that coordination can be inferred from collaborative burstiness: similar bursty activity dynamics among coordinating actors, even when direct links between them are sparse or entirely absent. Across empirical experiments, burstiness-based inference recovers coordinated groups within and across domains, outperforming structural models and time-series foundation models, and predicts 81% of future group membership up to one year ahead despite substantial member turnover. We further introduce a generative model in which shocks propagate across implicitly connected domains through coordinating actors, producing collaborative burstiness. Simulations show that as intra-community structural density decreases, burstiness retrieves communities more accurately than structural models. These results establish shared bursty dynamics as a coordination signal when explicit connectivity is sparse, fragmented, or absent.",
+      "authors": [
+        "Shahar Somin, Tom Cohen, Jeremy Kepner and Alex Pentland"
+      ],
+      "published": "2026-12-26T12:31:32Z",
+      "updated": "2026-12-26T12:31:32Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.42775",
+      "pdf_url": "https://arxiv.org/pdf/2612.42775",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.42063",
+      "title": "From 1D to 4D: A Unified Sequence Prediction Framework with the KUN-v2 Architecture",
+      "abstract": "Sequence completion, predicting the hidden part of a sequence from its visible part, underlies many temporal tasks. General-purpose time-series models are hard to extend to higher dimensionalities, and neural operators such as FNO and U-NO extend only at a comparatively high cost. We propose KUN-v2, an encoder--decoder framework for inputs with any number of temporal and spatial dimensions. It splits each axis into balanced chunks and uses a $spec$ language to set the order and grouping in which the chunks are reduced. Its time complexity is linear in the number of elements $E$ for every valid spec. On masked-half completion over 22 datasets at $N = 1 \\ldots 5$ against eleven learned baselines, KUN-v2 is in the top three on $19$ of the $22$. On synthetic data its measured GPU time grows as $O(E)$, below the $O(E \\log E)$ of FNO and U-NO.",
+      "authors": [
+        "Jiang You, Xiaotang Sun, Wenqing Zhang, Arben Cela"
+      ],
+      "published": "2026-12-25T11:37:09Z",
+      "updated": "2026-12-25T11:37:09Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.42063",
+      "pdf_url": "https://arxiv.org/pdf/2612.42063",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.41993",
+      "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
+      "abstract": "Price shocks in critical minerals, semiconductors and computing power are rare, heavy-tailed and possibly linked. We ask whether PHINN-2, a generative model that separates the size of a shock from its topological shape, forecasts them better than time-series foundation models and classical volatility models, and whether shocks in one asset class are followed by shocks in another. The hypotheses, data splits, scores and decision rules were registered before any model was fitted. We forecast 41 stocks, 10 commodities and 11 GPU spot-price indices 1, 5 and 20 trading days ahead and score 65,648 test forecasts with the threshold-weighted continuous ranked probability score. PHINN-2 scores lower (better) than TimesFM 3.0 in stocks (-1.84%, 95% interval -2.56 to -1.16) and commodities (-1.71%, -3.10 to -0.61). The GPU result is inconclusive (Holm-adjusted p = 0.061). The advantage is not specific to PHINN-2: GARCH, a heterogeneous autoregressive (HAR) model and an exponentially weighted volatility model also score better than TimesFM 3.0 in stocks and commodities, and PHINN-2 does not significantly beat the best validation benchmark in any class. None of twelve ablation tests supports a contribution from an individual component, topology included. In 2012-2026 data, stock shocks are 29% more frequent than under independence in the five days after commodity shocks, against 5% under a null without cross-class lags. The reverse effect is weaker and is not significant once February-June 2020 is left out. We detect no cascade to or from GPU prices. For tail risk at these horizons, current zero-shot foundation models do not replace simple volatility models, and structured generative models have yet to show that their structure is what helps.",
+      "authors": [
+        "Jayabrata Bhaduri, Emre Yusuf"
+      ],
+      "published": "2026-12-25T09:33:44Z",
+      "updated": "2026-12-25T09:33:44Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.41993",
+      "pdf_url": "https://arxiv.org/pdf/2612.41993",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.41920",
+      "title": "Expressivity of Lightweight Decompose-and-Share Time-Series Forecasters: From Error Analysis to Kronecker Lifting",
+      "abstract": "Decompose-and-share forecasters such as SparseTSF and SWIFT split the look-back window into components, forecast each with one shared linear predictor, and recombine them. This paper asks whether their accuracy depends on the decomposition or on how components exchange information. All such linear models share one structured matrix form, which shows that changing the decomposition does not increase expressivity: a transform followed by its inverse, such as the DCT or SWIFT's Haar wavelet, gives the SparseTSF class. The approximation error splits into two parts: cross-phase leakage, the information from other phases that a shared predictor cannot use, and phase dispersion, the cost of sharing. $K$ Kronecker terms remove a known share of the leakage. We propose the Kronecker-lifted shared forecaster (KL-SF), which keeps one shared predictor and learns to combine phases, with variants matched to the budgets of SparseTSF and SWIFT-Linear. On seven benchmarks, leakage dominates dispersion. Fitted by least squares, KL-SF beats the linear cores and SWIFT-Linear in almost all settings. Trained end-to-end, it improves on the SparseTSF and SWIFT cores, is on par with SparseTSF at equal size, matches SWIFT-Linear on three of six datasets, and trails it slightly on the rest. It clearly beats DLinear, matches CycleNet with several times fewer parameters, and trails FITS, mainly on Weather. Gains are largest where leakage is high and at short horizons, and come mostly from a small coupling that links all phases. At a larger budget, several Kronecker terms work better than a single term with a full coupling matrix.",
+      "authors": [
+        "Hoang-Thang Ta"
+      ],
+      "published": "2026-12-25T08:11:19Z",
+      "updated": "2026-12-25T08:11:19Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.41920",
+      "pdf_url": "https://arxiv.org/pdf/2612.41920",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.41593",
+      "title": "Grouped Shrinkage and Sparsification for Time-Varying Parameter Models",
+      "abstract": "Time-varying parameter (TVP) models provide a flexible framework for capturing changes in economic relationships over time, but models with many covariates require effective shrinkage and variance selection. Existing shrinkage approaches, however, typically do not account for group structure among covariates. We extend the TVP framework by developing MCMC algorithms for the grouped horseshoe and adaptive grouped horseshoe priors, allowing economically meaningful and natural time series group structures to be incorporated into posterior shrinkage. We further extend a variable selection procedure called signal adaptive variable selector to perform group selection and selection within groups. Simulation studies show that the proposed priors and selectors can improve selection accuracy while maintaining competitive estimation and forecasting performance. In an empirical application to quarterly U.S. GDP growth, the adaptive grouped horseshoe prior combined with the proposed selector identifies economically relevant predictor groups and provides an interpretable distinction between static and time varying effects.",
+      "authors": [
+        "Yuekun Ma, Luca Maestrini and Robert G. Clark"
+      ],
+      "published": "2026-12-24T23:28:27Z",
+      "updated": "2026-12-24T23:28:27Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.41593",
+      "pdf_url": "https://arxiv.org/pdf/2612.41593",
+      "first_seen": "2026-12-29T18:50:55.043530Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.40863",
       "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
       "abstract": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviations from normal behavioral patterns via trajectory distances, prediction errors, or reconstruction errors; however, normal trajectories often differ substantially across runs, whereas anomalous trajectories may still incur small reconstruction errors. We observe that trajectories of the same system under varying initial states and operating regimes differ in waveform yet obey shared dynamical laws. Based on this observation, we propose CISE (Constrained Initial State Estimation), an unsupervised anomaly detection method that tests whether a single initial state satisfying normal state constraints can simultaneously explain an entire observation window under shared dynamics. Geometrically, we orthogonally decompose the trajectory fitting residual into exterior and interior subspace components measuring departures from shared dynamics and violations of normal state constraints. Local affine approximation of the normal state manifold from finite historical observations reduces estimation to closed-form ridge regression on a CPU without model pretraining or gradient iterations. Under a unified trajectory representation, CISE supports both offline anomaly localization and online detection, achieving strong accuracy and cross-entity generalization across 350 univariate and 180 multivariate time series in TSB-AD.",
@@ -534,8 +935,8 @@
         "Keonvin Park, Yeonseok Lee"
       ],
       "published": "2026-12-21T03:07:19Z",
-      "updated": "2026-12-21T03:07:19Z",
-      "metadata_updated": "2026-12-23T00:00:00Z",
+      "updated": "2026-12-28T10:18:28Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.37399",
       "pdf_url": "https://arxiv.org/pdf/2612.37399",
       "first_seen": "2026-12-23T22:58:22.670729Z",
@@ -3322,13 +3723,13 @@
     {
       "id": "2611.41588",
       "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
-      "abstract": "Current time-series foundation models forecast in value space, following the language-modelling recipe of next-token prediction. Because the observed series is one realisation of a stochastic process, a value-space loss trains the model against targets that carry intrinsic noise that no model can predict. We propose Latent Forecasting, a training framework in which a patch embedding, an encoder and a causal forecaster are trained jointly to predict the next patch in latent space. The forecasts align with the latents of an EMA teacher, a contrastive loss separates the latents of different patches and series, and the SIGReg regulariser prevents the collapse of the latents. The framework is decoupled from the choice of encoder and forecaster architecture. A small head, trained on the frozen model, maps the latent forecasts back to values. We train and evaluate on GIFT-Eval. We demonstrate the feasibility of training a forecasting model in latent space only. The downstream forecast in value space matches the performance of a value-space model trained with the rest of our recipe. After training on about 20% of the GIFT-Eval pretraining corpus, our model scores a GM-MASE of 0.93. A Moirai-style value-space model of a similar size scores 0.94.",
+      "abstract": "Current time-series foundation models forecast in value space, following the language-modelling recipe of next-token prediction. Because the observed series is one realisation of a stochastic process, a value-space loss trains the model against targets that carry intrinsic noise that no model can predict. We propose Latent Forecasting, a training framework in which a patch embedding, an encoder and a causal forecaster are trained jointly to predict the next patch in latent space. The forecasts align with the latents of an EMA teacher, and a contrastive loss separates the latents of different patches and series. The EMA teacher and the SIGReg regulariser prevent the collapse of the latents. The framework is decoupled from the choice of encoder and forecaster architecture. A head, trained on the frozen model, maps each latent forecast back to values. We demonstrate the feasibility of training a forecasting model in latent space only. Our model uses the blocks of Timestral, a value-space model, which we retrain with the same data and schedule. We train and evaluate all the models on GIFT-Eval. After 80,000 steps, our models score a GM-MASE of 0.772 with the alignment loss and 0.773 with a single contrastive loss. Timestral with 6 layers, the depth of one of our two stacks, scores 0.753. The downstream forecast in value space thus comes close to that of a value-space model.",
       "authors": [
         "Jeremy Sylvain Cochoy"
       ],
       "published": "2026-11-30T16:39:58Z",
-      "updated": "2026-11-30T16:39:58Z",
-      "metadata_updated": "2026-12-01T00:00:00Z",
+      "updated": "2026-12-24T19:10:17Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.41588",
       "pdf_url": "https://arxiv.org/pdf/2611.41588",
       "first_seen": "2026-12-01T19:19:51.476271Z",
@@ -3675,8 +4076,8 @@
         "Chibueze Peace Obioma, Youcheng Sun, Edoardo Manino, Mustafa A. Mustafa"
       ],
       "published": "2026-11-26T13:27:44Z",
-      "updated": "2026-11-26T13:27:44Z",
-      "metadata_updated": "2026-11-30T00:00:00Z",
+      "updated": "2026-12-26T23:45:12Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.36079",
       "pdf_url": "https://arxiv.org/pdf/2611.36079",
       "first_seen": "2026-12-01T02:07:47.968733Z",
@@ -5136,8 +5537,8 @@
         "Peng Chen and Yihang Wang and Zhongwen Rao and Yang Shu and Yuying Qiu and Yuxuan Chen and Lujia Pan and Bin Yang and Chenjuan Guo"
       ],
       "published": "2026-11-10T18:49:26Z",
-      "updated": "2026-11-10T18:49:26Z",
-      "metadata_updated": "2026-11-11T00:00:00Z",
+      "updated": "2026-12-25T09:12:11Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.14491",
       "pdf_url": "https://arxiv.org/pdf/2611.14491",
       "first_seen": "2026-11-11T21:59:46.704455Z",
@@ -6012,8 +6413,8 @@
         "Muhan Yeo, Bong Gyun Kang, HyunGi Kim, Sungroh Yoon"
       ],
       "published": "2026-11-02T16:43:03Z",
-      "updated": "2026-11-02T16:43:03Z",
-      "metadata_updated": "2026-11-03T00:00:00Z",
+      "updated": "2026-12-24T23:04:00Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.03420",
       "pdf_url": "https://arxiv.org/pdf/2611.03420",
       "first_seen": "2026-11-03T21:00:13.800454Z",
@@ -11176,8 +11577,8 @@
         "Yu-Cheng Wu, Fan-Keng Sun, Li-Chun Lu, Duane S. Boning"
       ],
       "published": "2026-09-29T01:15:46Z",
-      "updated": "2026-12-17T16:01:00Z",
-      "metadata_updated": "2026-12-18T00:00:00Z",
+      "updated": "2026-12-25T20:35:09Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.36453",
       "pdf_url": "https://arxiv.org/pdf/2609.36453",
       "first_seen": "2026-09-30T00:28:47.401026Z",
@@ -12537,11 +12938,11 @@
       "title": "Q-DEQ: Discrete Solving and Quantization for Deep Equilibrium Models in Time Series Forecasting under Edge Deployment Coding Constraints",
       "abstract": "Edge deployment motivates forecasting models with compact parameter storage and low-bit representations. Deep equilibrium models (DEQs) obtain implicit depth by repeatedly applying a shared layer, reducing the parameter cost of explicit layer stacking. Their usual Anderson solver, however, searches for update coefficients in the continuous real domain. We propose Q-DEQ, which formulates local updates in DEQ forward solving as discrete optimization problems. Candidate directions are constructed from the current state and iteration history, and a local quadratic residual model is used to evaluate their combinations. Binary encoding of the direction coefficients yields a quadratic unconstrained binary optimization (QUBO) problem that can be solved by simulated annealing (SA) or a coherent Ising machine (CIM). After fixed-point solving, a re-forward pass applies W8A8 fake quantization to the shared layer's weights and activations. We evaluate Q-DEQ with an iTransformer backbone on five multivariate time series forecasting datasets. Relative MSE differences from the explicit multi-layer baseline range from $-1.16\\%$ to $+2.90\\%$, with lower MSE on two datasets. DEQ parameter sharing reduces parameter counts by factors of $1.80\\times$--$3.82\\times$; combined with W8A8, static weight storage is reduced by factors of $4.3\\times$--$12.8\\times$. Local QUBO problems solved using CPU-based SA and the Kaiwu CIM physical backend produce closely matching downstream forecasts. These results establish local discrete solving as a viable component of DEQ time series forecasting and provide a route for executing fixed-point updates through different combinatorial optimization backends.",
       "authors": [
-        "Ruotong Yang, Hongdong Zhu, Qi Gao, Yin Ma, Hai Wei, Kai Wen"
+        "Ruotong Yang, Wenxin Li, Hongdong Zhu, Qi Gao, Hai Wei, Yin Ma, Kai Wen"
       ],
       "published": "2026-09-21T03:16:37Z",
-      "updated": "2026-11-26T07:17:10Z",
-      "metadata_updated": "2026-11-30T00:00:00Z",
+      "updated": "2026-12-25T07:04:21Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.24042",
       "pdf_url": "https://arxiv.org/pdf/2609.24042",
       "first_seen": "2026-09-23T01:03:01.516195Z",
@@ -16096,13 +16497,13 @@
     {
       "id": "2608.17284",
       "title": "Rethinking Irregular Time Series Forecasting from the Perspective of Basis Functions",
-      "abstract": "Irregular time series forecasting is crucial in many domains, such as healthcare and meteorological observation. However, due to the inherent characteristics of irregular time series, including sparse observations and non-uniform sampling, accurately predicting future dynamics remains challenging. In light of these two characteristics, many existing methods aggregate irregular observations into fixed-dimensional estimated response coefficients through predefined basis functions and use these coefficients as sequence representations. Nevertheless, this modeling paradigm still suffers from two key limitations: (i) a potential non-vanishing asymptotic bias caused by ignoring the sampling density of timestamps; and (ii) the limited adaptability of predefined basis functions to diverse temporal patterns. In this study, we propose a Debiased Neural Basis-Function Network (DNBNet) to address these challenges. Its core is a debiased neural basis-function response mechanism, which corrects asymptotic bias through importance sampling while parameterizing basis functions with neural networks to adapt to diverse temporal patterns. In addition, considering the sparsity of irregular data, we design a novel multi-scale decomposition module based on average pooling, together with a mass-aware fusion mechanism, to obtain richer representations. Finally, a dual-branch decoder is employed for forecasting. Extensive experiments on multiple real-world datasets demonstrate the effectiveness of DNBNet and its strong generalizability across diverse irregular time series scenarios. Our code can be obtained at https://github.com/hnu-vis/DNBNet.",
+      "abstract": "Irregular time series forecasting is crucial in many domains, such as healthcare and meteorological observation. However, due to the inherent characteristics of irregular time series, including sparse observations and non-uniform sampling, accurately predicting future dynamics remains challenging. In light of these two characteristics, many existing methods aggregate irregular observations into fixed-dimensional estimated response coefficients through predefined basis functions and use these coefficients as sequence representations. Nevertheless, this modeling paradigm still suffers from two key limitations: (i) a potential non-vanishing asymptotic bias caused by ignoring the sampling density of timestamps; and (ii) the limited adaptability of predefined basis functions to diverse temporal patterns. In this study, we propose a Debiased Neural Basis-Function Network (DNBNet) to address these challenges. Its core is a debiased neural basis-function response mechanism, which corrects asymptotic bias through importance sampling while parameterizing basis functions with neural networks to adapt to diverse temporal patterns. In addition, considering the sparsity of irregular data, we design a novel multi-scale decomposition module based on average pooling, together with a mass-aware fusion mechanism, to obtain richer representations. Finally, a dual-branch decoder is employed for forecasting. Extensive experiments on multiple real-world datasets demonstrate the effectiveness of DNBNet and its strong generalizability across diverse irregular time series scenarios.",
       "authors": [
-        "Rongwen Li",
-        "Changjian Chen"
+        "Rongwen Li, Changjian Chen"
       ],
       "published": "2026-08-18T02:27:16Z",
-      "updated": "2026-08-18T02:27:16Z",
+      "updated": "2026-12-28T14:17:48Z",
+      "metadata_updated": "2026-12-29T00:00:00Z",
       "url": "https://arxiv.org/abs/2608.17284",
       "pdf_url": "https://arxiv.org/pdf/2608.17284",
       "first_seen": "2026-09-06T12:17:31.344218Z",
@@ -17300,17 +17701,41 @@
       ]
     }
   ],
-  "last_success": "2026-12-28T19:03:05.474500Z",
-  "last_attempt": "2026-12-28T19:03:05.474500Z",
-  "last_new_ids": [],
+  "last_success": "2026-12-29T18:50:55.043530Z",
+  "last_attempt": "2026-12-29T18:50:55.043530Z",
+  "last_new_ids": [
+    "2612.41593",
+    "2612.41920",
+    "2612.41993",
+    "2612.42063",
+    "2612.42775",
+    "2612.42862",
+    "2612.42882",
+    "2612.42950",
+    "2612.43013",
+    "2612.43018",
+    "2612.43044",
+    "2612.43224",
+    "2612.43267",
+    "2612.43323",
+    "2612.43554",
+    "2612.44281",
+    "2612.44358",
+    "2612.44525",
+    "2612.44540",
+    "2612.44630",
+    "2612.44650",
+    "2612.44768",
+    "2612.44799"
+  ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
   "error_detail": null,
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 1,
-    "records": 5,
+    "pages": 6,
+    "records": 6793,
     "duplicates": 0
   }
 }
