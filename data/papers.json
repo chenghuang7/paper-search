@@ -2,6 +2,74 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.49051",
+      "title": "Self-Normalized Conditional Independence Testing for Time Series with Conditional Generators",
+      "abstract": "Conditional independence testing plays an important role in studying predictive relationships and assessing model assumptions in time series. We propose a nonparametric test that combines conditional generative learning with self-normalization. We construct a residualized kernel process using two conditional mean embeddings estimated from samples drawn from conditional generators. Through temporal sample splitting and a data-dependent projection, we reduce inference on its infinite-dimensional mean to inference on the mean of a scalar process. The resulting self-normalized statistic has a pivotal limiting null distribution without resampling or long-run covariance estimation. We establish the double robustness property of the proposed test under temporal dependence, showing that the test statistic is asymptotically equivalent to its oracle counterpart under the null when both conditional mean embeddings are estimated at polynomial rates and the product of their root mean squared estimation errors is of order $o(n^{-1/2})$. We further characterize its power against Pitman local alternatives. To establish sufficient conditions for the required estimation rates, we develop energy-risk bounds for neural conditional generators under temporal dependence and derive explicit convergence rates in terms of compositional smoothness and mixing coefficients. Simulation studies examine the finite-sample performance of the test in assessing the Markov property, distributional Granger causality, and exogeneity. In real data applications, we assess Markov order in monthly temperature and daily PM$_{2.5}$ series and study predictability between stock index returns and trading volume.",
+      "authors": [
+        "Paizhe Xie, Yi Zhang, Yun Yang, Xiaofeng Shao"
+      ],
+      "published": "2026-12-30T18:31:01Z",
+      "updated": "2026-12-30T18:31:01Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49051",
+      "pdf_url": "https://arxiv.org/pdf/2612.49051",
+      "first_seen": "2026-12-31T18:47:26.624923Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.48837",
+      "title": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
+      "abstract": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences. The extent to which self-supervised learning (SSL) improves downstream performance depends on the task, encoder architecture, and pretraining objective. Even when pretraining is beneficial, the gains are often modest. We further investigate what makes random representations competitive, examining the roles of feature dimensionality, task complexity, and architectural design. We find that random features are particularly competitive in classification tasks with few classes. However, their limitations become apparent when prediction requires capturing relationships within or between inputs, as illustrated by grammatical acceptability judgments and natural language inference. We also find that skip connections can substantially improve downstream performance at initialization. Controlled experiments further demonstrate how SSL can reduce the accessibility of task-relevant features and how skip connections can mitigate this effect. Finally, we show that neither SSL loss nor effective rank reliably identifies the best checkpoint for downstream tasks. Taken together, our findings suggest that the search for the best representation should begin at epoch zero.",
+      "authors": [
+        "Arina Bazukina, Shirokikh Polina, Georgy Mamarin, Egor Surkov, Andrey Savochkin, Aleksei Shestov, and Egor Shvetsov"
+      ],
+      "published": "2026-12-30T16:47:57Z",
+      "updated": "2026-12-30T16:47:57Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.48837",
+      "pdf_url": "https://arxiv.org/pdf/2612.48837",
+      "first_seen": "2026-12-31T18:47:26.624923Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.48031",
+      "title": "Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables",
+      "abstract": "In time series forecasting with exogenous variables (TSF-X), many models encode full covariate histories even when future covariates are known or reliably estimated, although target history may already reflect past exogenous effects. We propose the Selective Conditioning Principle, which prioritizes target history and reliable future covariates. Our two-stage model, FERN (Future Exogenous Residual Network), excludes full covariate histories from trainable feature extraction and retains only their detached scale statistics for alignment. Its global-local future exogenous response module (GL-FER) models interactions among future covariates across the forecast window and adjusts the response at each step using the target-history forecast. FERN combines this response with the target-history forecast into a base forecast and then calibrates it with a residual conditioned on future covariates. Across 12 TSF-X datasets, FERN achieves the best overall forecasting accuracy among ten methods. Further analysis shows that encoding past covariate trajectories reduces FERN's mean squared error more often at ultra-short horizons than at longer ones. Code will be open-sourced upon acceptance.",
+      "authors": [
+        "Chenhao Shi, Chun Zhang, Guozhen Zhang, Wenhao Zhang, Shaoxiong Pang, Yuhan Wu, Wenwei Wang, Qingsong Wen"
+      ],
+      "published": "2026-12-30T08:51:57Z",
+      "updated": "2026-12-30T08:51:57Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.48031",
+      "pdf_url": "https://arxiv.org/pdf/2612.48031",
+      "first_seen": "2026-12-31T18:47:26.624923Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.47692",
+      "title": "A causal residual-state correction framework for industrial time-series forecasting: Coordinating observation feedback and operating-state constraints",
+      "abstract": "Industrial forecasting models may exhibit persistent errors as operating conditions evolve, while the feedback needed for correction becomes available only after forecast issuance. We propose a causal residual-state correction (CRSC) framework that separates residual estimation from correction-strength selection without retraining the baseline forecaster. Newly available observations are matched with archived forecast references to estimate residual offsets through a common estimator interface. Correction strength is adapted by evaluating the realized losses of archived candidate forecasts under their original operating-state constraints. Experiments on oil-well production and wind-power forecasting demonstrate improvements in forecasting accuracy across different baseline forecasters and forecast horizons. Comparative experiments reveal the interplay between residual estimation and correction strength, while future-label counterfactual tests support the temporal non-anticipativity of the implemented procedure. CRSC provides a lightweight approach to industrial forecast correction by coordinating observation feedback, correction decisions, and operating-state information.",
+      "authors": [
+        "Jiaqi Bian, Jian Zou, Yanjiaxin Ding, Tao Zhang, Jiahe Hu, Xiao Li"
+      ],
+      "published": "2026-12-30T03:50:26Z",
+      "updated": "2026-12-30T03:50:26Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.47692",
+      "pdf_url": "https://arxiv.org/pdf/2612.47692",
+      "first_seen": "2026-12-31T18:47:26.624923Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.46883",
       "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
       "abstract": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (an unknown class) for the same trained classifier, on six public datasets of electrocardiograms, human activity and bearing vibration. With a nearest-neighbor score and a threshold calibrated on seen subjects at a nominal false-alarm rate of 5%, frozen MantisV2 embeddings yield false-alarm rates on unseen subjects of 38% on one electrocardiogram dataset and up to 92% on bearings, but the effect is small on a second electrocardiogram dataset. Calibrating on held-out subjects lowers the mean false-alarm rates to between 3% and 9%, but no method then detects more than 26% of unknown-class samples on average. Compared with randomly initialized counterparts, pretraining leads to a significantly larger rise in false alarms in 8 of 18 comparisons and a significantly smaller one in none. Subtracting a short normal reference recording of each subject from its features yields no significant gain in the area under the ROC curve (AUROC) in any of 16 cases. Adding it to the training neighbors significantly improves AUROC in 7 of 16 cases, but not detection at the calibrated threshold. Detectors of unknown classes should therefore be evaluated on unseen subjects, with false-alarm and detection rates reported together.",
@@ -1470,8 +1538,8 @@
         "Kaipeng Xu, Xiang Liu, Yan Wang, Yanyu Chen, Shan Liu"
       ],
       "published": "2026-12-17T15:33:26Z",
-      "updated": "2026-12-17T15:33:26Z",
-      "metadata_updated": "2026-12-18T00:00:00Z",
+      "updated": "2026-12-30T02:49:19Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.28937",
       "pdf_url": "https://arxiv.org/pdf/2612.28937",
       "first_seen": "2026-12-19T02:13:16.231347Z",
@@ -10785,8 +10853,8 @@
         "Kaipeng Xu, Xianli Yan, Yan Wang, Xiang Liu, Shan Liu"
       ],
       "published": "2026-10-03T13:30:53Z",
-      "updated": "2026-10-03T13:30:53Z",
-      "metadata_updated": "2026-10-06T00:00:00Z",
+      "updated": "2026-12-30T02:39:31Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
       "url": "https://arxiv.org/abs/2610.04517",
       "pdf_url": "https://arxiv.org/pdf/2610.04517",
       "first_seen": "2026-10-06T21:38:39.497037Z",
@@ -12797,13 +12865,13 @@
     {
       "id": "2609.27531",
       "title": "Semiparametric Inference for Dynamic Causal Effects from Observational Time Series",
-      "abstract": "In observational time series, statistical inference for dynamic causal effects of a one-time intervention across horizons is complicated by high-dimensional observed pre-treatment information, unmeasured confounding, and serial dependence. To address these challenges, we develop a semiparametric framework for inference from a single serially dependent time series, integrating debiased machine learning with instrumental variables through buffered block cross-fitting. Under geometric beta-mixing, we derive non-asymptotic bounds on estimation error, asymptotic normality at each fixed horizon, and feasible inference that accommodates serial dependence. We further show how learner-specific prediction guarantees under temporal dependence can be used to verify the nuisance-rate conditions required for orthogonal inference. In a monetary-policy application with 468 months and 1464 lagged FRED-MD controls, we show an instrumented policy tightening lowers housing starts at medium horizons, with sensitivity analyses that support the finding.",
+      "abstract": "In observational time series, the causal response at a fixed horizon to a one-time intervention informs scientific and policy decisions. Valid causal inference on this response is complicated by high-dimensional pre-treatment covariates, unmeasured confounding, and serial dependence. We develop debiased LP--IV, a semiparametric local-projection instrumental-variable framework for inference on homogeneous linear causal responses from a single time series. We define the response through potential outcomes in which later treatments follow their natural course, show that it equals the local-projection coefficient, and identify it with a conditionally valid instrument. Debiased LP--IV combines an orthogonal instrumental-variable score with buffered block cross-fitting, which handles validation data that depend on the training data and on each other. We derive a non-asymptotic error bound, asymptotic normality at the parametric rate, and feasible inference at each fixed horizon, allowing serial dependence to strengthen as the number of covariates grows. We further show that a learner's prediction rate under serial dependence carries over to the validation blocks, which verifies the nuisance-rate conditions. In a monetary-policy application with 468 months and 1464 lagged macroeconomic controls, debiased LP--IV finds that a policy tightening lowers housing starts at six and twelve months, and this effect persists in sensitivity analyses.",
       "authors": [
         "Shibo Yu, Yan Chen, Jin-Hong Du and Guodong Li"
       ],
       "published": "2026-09-23T08:26:11Z",
-      "updated": "2026-09-23T08:26:11Z",
-      "metadata_updated": "2026-09-24T00:00:00Z",
+      "updated": "2026-12-30T15:37:21Z",
+      "metadata_updated": "2026-12-31T00:00:00Z",
       "url": "https://arxiv.org/abs/2609.27531",
       "pdf_url": "https://arxiv.org/pdf/2609.27531",
       "first_seen": "2026-09-24T19:11:24.421134Z",
@@ -17876,19 +17944,13 @@
       ]
     }
   ],
-  "last_success": "2026-12-30T22:06:21.959900Z",
-  "last_attempt": "2026-12-30T22:06:21.959900Z",
+  "last_success": "2026-12-31T18:47:26.624923Z",
+  "last_attempt": "2026-12-31T18:47:26.624923Z",
   "last_new_ids": [
-    "2612.45402",
-    "2612.45532",
-    "2612.45617",
-    "2612.45630",
-    "2612.46161",
-    "2612.46232",
-    "2612.46442",
-    "2612.46635",
-    "2612.46637",
-    "2612.46883"
+    "2612.47692",
+    "2612.48031",
+    "2612.48837",
+    "2612.49051"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -17896,8 +17958,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 8,
-    "records": 9713,
+    "pages": 10,
+    "records": 12610,
     "duplicates": 0
   }
 }
