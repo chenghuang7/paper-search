@@ -2,6 +2,111 @@
   "schema_version": 1,
   "papers": [
     {
+      "id": "2612.50713",
+      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+      "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
+      "authors": [
+        "Yusuf Sezer Car, \\c{C}a\\u{g}r{\\i} Diner, Barathan Aslan, Batuhan Kalem, Erdem Ata"
+      ],
+      "published": "2026-12-31T15:35:06Z",
+      "updated": "2026-12-31T15:35:06Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.50713",
+      "pdf_url": "https://arxiv.org/pdf/2612.50713",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-foundation-models",
+        "time-series-foundation-model-enhancement"
+      ]
+    },
+    {
+      "id": "2612.50264",
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "abstract": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then backtest trains a student on these answers, backtests it over decades and corrects the estimate by the score gap between model and student in the window. A bound for a fixed student relates evaluation error to imitation error and the student's capacity to fit the record, motivating two students, a network for precision and a linear map for resistance to hindsight. In registered tests with eight pretrained models across three domains, the network reduces the squared error of estimated performance gaps by 74 to 97% relative to a one-year window, with empirical coverage of 94.9 to 100% for nominal 95% intervals. When models are trained or tuned on the test years, their own backtests get up to 90% of comparisons wrong, while the linear student meets the coverage and sign criteria in 9 of 10 registered domain tests.",
+      "authors": [
+        "Zhiyan Wang, Xinyi Xu"
+      ],
+      "published": "2026-12-31T11:20:14Z",
+      "updated": "2026-12-31T11:20:14Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.50264",
+      "pdf_url": "https://arxiv.org/pdf/2612.50264",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.50186",
+      "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
+      "abstract": "Neural networks forecast time series well because they learn the behaviour of real series from data. We ask whether a large language model (LLM) can write such knowledge down as a program instead. In HeurTS, the LLM reads the past of a dataset and writes a forecaster that contains no trained weights and runs without the LLM. The LLM knows sound methods but not always when they apply, so we let it study its early errors and write down eleven short observations on the behaviour of real series. On seven standard datasets, the average forecast of programs by two LLMs has a 9.0% lower squared error than the best of thirteen models trained on the same data. On data recorded after the knowledge cutoff of both LLMs, it is more accurate than six pretrained models, and the programs improve every one of these models when they correct its forecasts. Since the programs can be read, we also show which of their rules make them accurate.",
+      "authors": [
+        "Du Yin, Yue Tan, Lindong Xie, Jing Du, Xiachong Lin, Ruiyi Yang, Wilson Wongso, Toan Nguyen, Xiaobao Song, Hao Xue, Flora Salim"
+      ],
+      "published": "2026-12-31T10:18:55Z",
+      "updated": "2026-12-31T10:18:55Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.50186",
+      "pdf_url": "https://arxiv.org/pdf/2612.50186",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.50152",
+      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+      "abstract": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
+      "authors": [
+        "Patrick Ebel, Oleg Zlydenko, Amitay Sicherman, Justin Ginnetti, Frederik Kratzert, Grey Nearing, Gila Loike, Deborah Cohen, Shmulik Fronman, Reuven Sayag, Avinatan Hassidim, Yossi Matias, Martin Gauch"
+      ],
+      "published": "2026-12-31T09:53:02Z",
+      "updated": "2026-12-31T09:53:02Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.50152",
+      "pdf_url": "https://arxiv.org/pdf/2612.50152",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
+      "id": "2612.50098",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "abstract": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that \"pay for themselves\" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series are to be forecast. We compare CATS with TimeRouter on GIFT-Eval and fev-bench, using the same set of candidate models. CATS outperforms TimeRouter on CRPS (GIFT-Eval) and on MASE (fev-bench), and ties with the published selectors on the remaining measures, all at a comparatively low running time. When trained on synthetic series only, CATS remains competitive with TimeRouter on both benchmarks.",
+      "authors": [
+        "Bilel Abderrahmane Benziane, Xavier Schepler"
+      ],
+      "published": "2026-12-31T09:07:45Z",
+      "updated": "2026-12-31T09:07:45Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.50098",
+      "pdf_url": "https://arxiv.org/pdf/2612.50098",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-forecasting",
+        "time-series-foundation-models"
+      ]
+    },
+    {
+      "id": "2612.49998",
+      "title": "FuExoMLP: Lightweight state-conditioned mapping of future covariates for time series forecasting",
+      "abstract": "In Time Series Forecasting with Exogenous Variables (TSF-X), future covariates may be known or supplied as forecasts; many models process the full future sequence jointly, leaving open when step-wise covariates suffice and how recent target states shape responses. We propose FuExoMLP, a lightweight Multilayer Perceptron (MLP) forecaster separating historical trajectory projection from horizon-local future mapping: a shared mapper acts step-wise on aligned covariates, optionally conditioned on a compact recent-state summary. This design models non-additive state--exogenous interactions at linear horizon complexity without cross-horizon coupling, supports a selectable time-aware candidate with fixed-weight branch fusion, and transfers as FuExoAdapter to other backbones. Theoretically, we establish conditional sufficiency for horizon-local inputs to preserve Bayes risk, quantify the squared-loss cost of locality, and characterize state-conditioned expressivity. Across 12 TSF-X datasets, FuExoMLP attains the best average ranks against nine baselines; horizon-local mapping outperforms a matched full-window mapper on 22/24 tasks (14/16 non-wind), and FuExoAdapter improves over MLP fusion on four backbones. In provincial day-ahead load forecasting, FuExoMLP cuts mean squared error by 21.7% over the dual-correlation baseline DAG and reduces training step time nearly sevenfold. Code will be open-sourced upon acceptance.",
+      "authors": [
+        "Chenhao Shi, Chun Zhang, Wenhao Zhang, Guozhen Zhang, Shaoxiong Pang, Yuhan Wu, Changxia Gao, Qingsong Wen, Ke Xiong"
+      ],
+      "published": "2026-12-31T07:45:33Z",
+      "updated": "2026-12-31T07:45:33Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.49998",
+      "pdf_url": "https://arxiv.org/pdf/2612.49998",
+      "first_seen": "2027-01-01T23:40:07.285950Z",
+      "topics": [
+        "time-series-forecasting"
+      ]
+    },
+    {
       "id": "2612.49051",
       "title": "Self-Normalized Conditional Independence Testing for Time Series with Conditional Generators",
       "abstract": "Conditional independence testing plays an important role in studying predictive relationships and assessing model assumptions in time series. We propose a nonparametric test that combines conditional generative learning with self-normalization. We construct a residualized kernel process using two conditional mean embeddings estimated from samples drawn from conditional generators. Through temporal sample splitting and a data-dependent projection, we reduce inference on its infinite-dimensional mean to inference on the mean of a scalar process. The resulting self-normalized statistic has a pivotal limiting null distribution without resampling or long-run covariance estimation. We establish the double robustness property of the proposed test under temporal dependence, showing that the test statistic is asymptotically equivalent to its oracle counterpart under the null when both conditional mean embeddings are estimated at polynomial rates and the product of their root mean squared estimation errors is of order $o(n^{-1/2})$. We further characterize its power against Pitman local alternatives. To establish sufficient conditions for the required estimation rates, we develop energy-risk bounds for neural conditional generators under temporal dependence and derive explicit convergence rates in terms of compositional smoothness and mixing coefficients. Simulation studies examine the finite-sample performance of the test in assessing the Markov property, distributional Granger causality, and exogeneity. In real data applications, we assess Markov order in monthly temperature and daily PM$_{2.5}$ series and study predictability between stock index returns and trading volume.",
@@ -354,14 +459,14 @@
     },
     {
       "id": "2612.44281",
-      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+      "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents",
       "abstract": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both heuristics on validation, leads greedy and evolutionary search, and surpasses random search in a fraction of the rounds while post-training far fewer specialists. On CB-II and fev-bench-mini across three univariate and multivariate generalists (4M--28M), its portfolios achieve modest test gains over the frequency heuristic in five of six settings and remain competitive with large TSFMs. Evaluating all search candidates further shows that validation gains carry over reliably on tasks with many forecasts. On smaller tasks, this analysis clarifies how fitting ensemble weights and searching on the same validation split inflates scores and offers practical guidance for model selection.",
       "authors": [
         "Quang Truong and Jiliang Tang and Liang Wu"
       ],
       "published": "2026-12-28T05:37:58Z",
-      "updated": "2026-12-28T05:37:58Z",
-      "metadata_updated": "2026-12-29T00:00:00Z",
+      "updated": "2026-12-31T01:15:56Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.44281",
       "pdf_url": "https://arxiv.org/pdf/2612.44281",
       "first_seen": "2026-12-29T18:50:55.043530Z",
@@ -2683,8 +2788,8 @@
         "Etienne Le Naour, Tahar Nabil, Nicolas Vautier"
       ],
       "published": "2026-12-08T18:02:52Z",
-      "updated": "2026-12-08T18:02:52Z",
-      "metadata_updated": "2026-12-09T00:00:00Z",
+      "updated": "2026-12-31T09:58:39Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2612.13610",
       "pdf_url": "https://arxiv.org/pdf/2612.13610",
       "first_seen": "2026-12-09T21:03:27.701215Z",
@@ -4599,8 +4704,8 @@
         "Yiqi Tang, Zhichen Lai, Yuxuan Yang, Dalin Zhang, Jinpeng Chen, Gang Chen, Huan Li"
       ],
       "published": "2026-11-24T04:04:14Z",
-      "updated": "2026-11-24T04:04:14Z",
-      "metadata_updated": "2026-11-25T00:00:00Z",
+      "updated": "2026-12-31T09:29:59Z",
+      "metadata_updated": "2027-01-01T00:00:00Z",
       "url": "https://arxiv.org/abs/2611.31905",
       "pdf_url": "https://arxiv.org/pdf/2611.31905",
       "first_seen": "2026-11-25T23:38:04.125613Z",
@@ -17944,13 +18049,15 @@
       ]
     }
   ],
-  "last_success": "2026-12-31T18:47:26.624923Z",
-  "last_attempt": "2026-12-31T18:47:26.624923Z",
+  "last_success": "2027-01-01T23:40:07.285950Z",
+  "last_attempt": "2027-01-01T23:40:07.285950Z",
   "last_new_ids": [
-    "2612.47692",
-    "2612.48031",
-    "2612.48837",
-    "2612.49051"
+    "2612.49998",
+    "2612.50098",
+    "2612.50152",
+    "2612.50186",
+    "2612.50264",
+    "2612.50713"
   ],
   "error": null,
   "config_fingerprint": "5b23eae3deca1a6cddd7cce5e799d96db5fbee7f2875c19241b30a1fee161c46",
@@ -17958,8 +18065,8 @@
   "retry_not_before": null,
   "source": "oai",
   "retrieval_stats": {
-    "pages": 10,
-    "records": 12610,
+    "pages": 8,
+    "records": 9144,
     "duplicates": 0
   }
 }
